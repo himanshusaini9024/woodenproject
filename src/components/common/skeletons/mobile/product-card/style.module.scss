@@ -1,0 +1,34 @@
+.product-skeleton-card {
+  width: 250px 0px;
+  padding: 0px 4px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  background: #fff;
+
+  .image-wrapper {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  .image {
+    width: 260px;
+    height: 240px;
+
+    @media screen and (max-width: 768px) {
+      width: 220px;
+      height: 200px;
+    }
+  }
+
+  .text-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    .price-row {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+  }
+}

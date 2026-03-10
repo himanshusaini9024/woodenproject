@@ -1,0 +1,106 @@
+// section download app start
+.section-download-app-hide {
+    display: none;
+}
+
+// section download app start
+
+@media only screen and (max-width: 767px) {
+    .main-wrapper {
+        background-color: #f5f5f5;
+    }
+
+    // download app section start
+
+    .section-download-app-mobile {
+        display: block;
+        background-color: #EBEBEB;
+        padding-right: 20px;
+        min-height: 144px;
+        padding-top: 15px;
+        margin-bottom: 20px;
+        background-image: url('/images/sofa-sets/download-bg.png');
+        background-repeat: no-repeat;
+
+        .section-download-app-details {
+            display: flex;
+            position: relative;
+            align-items: center;
+            // &:before{
+            //     position: absolute;
+            //     background-image: url(../images/download-img1.png);
+            //     content: '';
+            //     bottom: 0;
+            //     left: 0;
+            //     height: 37px;
+            //     width: 30px;
+            //     background-size: cover;
+
+            // }
+            // &:after{
+            //     position: absolute;
+            //     background-image: url(../images/download-img-2.png);
+            //     content: '';
+            //     bottom: 0;
+            //     left: 113px;
+            //     height: 24px;
+            //     width: 48px;
+            //     background-size: contain;
+            //     background-repeat: no-repeat;
+
+            // }
+            .section-download-left {
+                position: relative;
+                z-index: 1;
+                display: none;
+
+                .mobile-img {
+                    margin-left: 40px;
+
+                    img {
+                        height: auto;
+                        width: auto;
+                        display: block;
+                        object-fit: cover;
+                    }
+                }
+            }
+
+            .section-download-right {
+                margin-left: 54%;
+
+                h3 {
+                    font-size: 16px;
+                    font-weight: 500;
+                    color: #ED494E;
+                    line-height: 19px;
+                    margin-bottom: 1px;
+
+                }
+
+                p {
+                    color: #333333;
+                    font-size: 11px;
+                    line-height: 14px;
+                    font-weight: 400;
+                }
+
+                .playstore-btn {
+                    margin-top: 15px;
+                    display: block;
+
+                    img {
+                        width: 118px;
+                        height: 37px;
+                    }
+                }
+            }
+
+        }
+
+
+    }
+
+    // download app section end
+
+}

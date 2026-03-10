@@ -1,0 +1,124 @@
+.findboxsection {
+  padding-top: 40px;
+
+  .findboxinner {
+    background-color: #fff;
+    border: 1px solid #e7e7e7;
+    padding: 15px 15px;
+    align-items: center;
+    margin-bottom: 30px;
+
+    p {
+      display: inline-flex;
+      font-size: 1rem;
+      line-height: 18px;
+      font-weight: 400;
+      font-family: 'pangramregular';
+      color: #333333;
+      margin: 0px;
+      margin-right: 10px;
+      align-items: center;
+
+      img {
+        width: 20px;
+        height: auto;
+        margin-right: 10px;
+      }
+    }
+
+    .selectBox {
+      display: inline-flex;
+      vertical-align: super;
+      margin: 0 0 0 20px;
+
+      label {
+        padding: 0 0 0 20px;
+        position: relative;
+        cursor: pointer;
+        margin: 0 0 0 15px;
+
+        input {
+          position: absolute;
+          opacity: 0;
+          cursor: pointer;
+        }
+
+        .checkmarkbtn {
+          position: absolute;
+          top: 3px;
+          left: 0px;
+          height: 14px;
+          width: 14px;
+          background-color: #fff;
+          border: 1px solid #e57200;
+          border-radius: 50%;
+
+          &:after {
+            content: '';
+            position: absolute;
+            display: none;
+            top: 2px;
+            left: 2px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #e57200;
+          }
+        }
+
+        input:checked~.checkmarkbtn:after {
+          display: block;
+        }
+      }
+    }
+
+    article {
+      margin: 10px 0 15px 0;
+      font-family: 'pangramregular';
+      font-size: 14px;
+      line-height: normal;
+
+      .textDiv {
+        margin-top: 10px;
+      }
+
+      .selectDiv {
+        width: 19%;
+
+        @media (max-width: 1024px) {
+          width: 40%;
+        }
+
+        @media (max-width: 991px) {
+          width: 98%;
+        }
+      }
+
+      textarea {
+        width: 100%;
+        height: 120px;
+        border: 1px solid #e5e5e5;
+        padding: 10px;
+        margin-top: 5px;
+        vertical-align: bottom;
+        font-size: 1rem;
+        resize: none;
+
+        &.textErr {
+          margin-bottom: 20px;
+          border-color: red;
+        }
+      }
+
+      button {
+        background: #e57200;
+        display: inline-block;
+        margin-top: 15px;
+        padding: 10px 40px;
+        border-radius: 3px;
+        font-size: 1rem;
+        cursor: pointer;
+      }
+    }
+  }
+}

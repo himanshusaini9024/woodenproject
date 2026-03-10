@@ -1,0 +1,574 @@
+.clearfix:before,
+.clearfix:after {
+  content: '';
+  display: table;
+}
+.clearfix:after {
+  clear: both;
+}
+body {
+  font-size: 14px;
+}
+.container {
+  padding: 0 10px;
+}
+.container-1200 {
+  padding: 0;
+}
+.how-it-works .banner-top.banner-howit {
+  text-align: center;
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/mobile/images-m/how-it-works/banner-top.jpg')
+    no-repeat 0 0 / cover;
+}
+.how-it-works .call {
+  padding-top: 10px;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+.how-it-works.interior .how-it-work {
+  background: #fff;
+  padding-bottom: 20px;
+}
+.how-it-works .design-philosophy {
+  background: #f8f8f8;
+}
+.how-it-works .monitor-project {
+  padding: 30px 0 0;
+}
+.how-it-works .monitor-project figure {
+  text-align: center;
+  width: 250px;
+  margin: 0 auto;
+}
+.how-it-works .monitor-project img {
+  vertical-align: bottom;
+}
+.how-it-works .monitor-project .heading {
+  color: #fff;
+  font-size: 16px !important;
+  padding: 15px 10px !important;
+}
+.how-it-works .monitor-project .heading p:after {
+  background: #fff;
+}
+.how-it-works .track-monitor {
+  background: #f26f71;
+  padding: 0 10px 15px;
+  text-align: center;
+}
+.how-it-works .track-monitor span {
+  background: #fff;
+  font-size: 0.8125rem;
+  margin-bottom: 5px;
+  padding: 6px 5px;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  display: inline-block;
+}
+.how-it-works .track-monitor .update {
+  color: #42a8a7;
+}
+.how-it-works .track-monitor .tour {
+  color: #b1a80f;
+}
+.how-it-works .track-monitor .timely {
+  color: #f26f71;
+}
+.how-it-works .track-monitor p {
+  text-align: center;
+  color: #fff;
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  line-height: 20px;
+  font-size: 0.8125rem;
+  padding: 10px 0;
+}
+.how-it-works .track-monitor strong {
+  text-align: center;
+  color: #fff;
+  display: inherit;
+  font-weight: normal;
+  font-size: 1rem;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+}
+.how-it-works .how-dreamroom {
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/mobile/images-m/how-it-works/design-dream.jpg')
+    no-repeat 0 0 / cover;
+  padding: 25px 15px;
+}
+.how-it-works article {
+  background: #fff;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  padding: 10px;
+  text-align: center;
+  width: 280px;
+  margin: 0 auto 90px;
+}
+.how-it-works article .title {
+  font-size: 1.0625rem;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+}
+.how-it-works article .title:after {
+  display: block;
+  content: '';
+  width: 125px;
+  height: 1px;
+  background: #b77c44;
+  margin: 5px auto;
+}
+.how-it-works article p {
+  font-size: 0.875rem;
+}
+.how-it-works .philosophy-slide ul li.descraption .call {
+  padding: 10px 0;
+  display: block;
+}
+.how-it-works .philosophy-slide ul li.descraption span {
+  padding-top: 0;
+}
+.how-it-works .philosophy-slide ul li.descraption .step {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  padding: 10px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+.how-it-works .philosophy-slide ul li.descraption .step span {
+  border-bottom: 1px solid #f26f71;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 5px;
+}
+.how-it-works .philosophy-slide ul li.descraption .hide {
+  display: none;
+}
+.how-it-works .philosophy-slide ul li.descraption .btn-more {
+  background: #e57200;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  color: #fff;
+  margin: 0 auto;
+  padding: 7px 30px;
+  font-style: italic;
+  display: inline-block;
+}
+.how-it-works .philosophy-slide ul li.descraption .btn-more:before {
+  content: 'more';
+}
+.how-it-works .philosophy-slide ul li.descraption .btn-more.active:before {
+  content: 'less';
+}
+.category-filter {
+  width: 100%;
+  text-align: center;
+  background: #f3601d;
+  padding: 20px 0 15px;
+  overflow: hidden;
+}
+.category-filter .heading {
+  font-size: 0.9375rem;
+  padding: 0 10px 0;
+  color: #fff;
+  text-align: left;
+}
+.category-filter .more-beds {
+  white-space: nowrap;
+  overflow: scroll;
+  padding: 10px 0px 1.923rem 10px;
+  margin-bottom: -1.923rem;
+  margin-left: 0 !important;
+}
+.category-filter .more-beds li {
+  text-transform: uppercase;
+  border-radius: 3px;
+  display: inline-block;
+  margin: 0 5px 0 0;
+  padding: 6px 10px;
+  border: 1px solid #fff;
+}
+.category-filter .more-beds .active {
+  background: #fff;
+}
+.category-filter .more-beds .active a {
+  color: #000;
+}
+.category-filter .more-beds li a {
+  color: #fff;
+  font-size: 0.75rem;
+  display: block;
+  padding: 2px 8px;
+}
+
+.interior {
+  line-height: normal;
+  background: #fff;
+  padding-bottom: 25px;
+}
+.interior .consultation-btn {
+  padding: 10px 0;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  margin: 20px auto 0;
+  display: block;
+  width: 240px;
+  text-align: center;
+  background: #f3601d;
+  color: #fff;
+  border: 1px solid #f3601d;
+  text-transform: uppercase;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+}
+.interior .banner-top {
+  text-align: center;
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/mobile/images-m/interior-designer/top-banner.jpg')
+    no-repeat;
+  background-size: cover;
+  color: #fff;
+  padding: 65px 0 50px;
+}
+.interior .banner-top .title {
+  text-align: center;
+  font-size: 1rem;
+  padding-bottom: 5px;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  border-bottom: 1px solid #fff;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+.interior .banner-top .heading {
+  font-family: 'robotobold', Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  line-height: 35px;
+}
+.interior .banner-top .pera {
+  font-size: 1rem;
+}
+.interior .banner-top .pera h1 {
+  display: inline-block;
+  font-size: 1rem;
+  font-weight: normal;
+}
+.interior .banner-top .pera strong {
+  font-weight: normal;
+  display: block;
+}
+.interior .banner-top .consultation-btn {
+  background: #fff;
+  color: #e57200;
+  border-color: #fff;
+}
+.interior .in .heading {
+  font-size: 1.125rem;
+  text-align: center;
+  padding: 20px 15px 15px;
+}
+.interior .in .heading p {
+  font-size: 0.875rem;
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  position: relative;
+  text-align: center;
+}
+.interior .in .heading p:before {
+  width: 120px;
+  height: 1px;
+  content: '';
+  background: #a8a8a8;
+  margin: 8px auto;
+  display: block;
+}
+.interior .design-philosophy {
+  text-align: center;
+  padding-bottom: 35px;
+}
+.interior .philosophy-slide {
+  overflow: hidden;
+}
+.interior .philosophy-slide ul {
+  overflow: auto;
+  white-space: nowrap;
+  padding-bottom: 15px;
+  padding-left: 10px;
+  margin: 0 !important;
+}
+.interior .philosophy-slide ul li {
+  display: inline-block;
+  vertical-align: top;
+  width: 250px;
+  margin-right: 15px;
+}
+.interior .philosophy-slide ul li span {
+  display: block;
+  font-size: 0.9375rem;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  padding: 8px 0;
+  white-space: normal;
+}
+.interior .philosophy-slide ul li p {
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  text-overflow: ellipsis;
+  white-space: normal;
+}
+.interior .how-it-work {
+  background: #f8f8f8;
+  text-align: center;
+  padding-bottom: 30px;
+}
+.interior .how-it-slide {
+  overflow: hidden;
+  padding: 15px 0;
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+}
+.interior .how-it-slide ul {
+  overflow: auto;
+  white-space: nowrap;
+  padding-bottom: 30px;
+  margin-bottom: -30px;
+}
+.interior .how-it-slide ul li {
+  display: inline-block;
+  vertical-align: top;
+  width: 190px;
+  border-right: 1px solid #e5e5e5;
+}
+.interior .how-it-slide ul li img {
+  width: 50px;
+  height: 50px;
+}
+.interior .how-it-slide ul li span {
+  display: block;
+  font-size: 0.9375rem;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  padding: 15px 0 8px;
+}
+.interior .how-it-slide ul li p {
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  text-overflow: ellipsis;
+  white-space: normal;
+  padding: 0 10px;
+}
+.interior .portfolio-glimpse {
+  text-align: center;
+  padding-bottom: 20px;
+}
+.interior .portfolio-glimpse .heading p {
+  height: auto;
+}
+.interior .portfolio-glimpse span {
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  padding: 15px 0 10px;
+  display: block;
+  font-size: 0.9375rem;
+}
+.interior .portfolio-glimpse p {
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  height: 75px;
+  overflow: auto;
+  padding: 0 5px;
+}
+.interior .slick-prev,
+.interior .slick-next {
+  z-index: 1;
+  top: 25%;
+  position: absolute;
+  background: rgba(111, 112, 107, 0.8);
+  width: 30px;
+  height: 45px;
+  -moz-border-radius: 0 3px 3px 0;
+  -webkit-border-radius: 0 3px 3px 0;
+  -khtml-border-radius: 0 3px 3px 0;
+  border-radius: 0 3px 3px 0;
+  font-size: 0;
+}
+.interior .slick-prev:before,
+.interior .slick-next:before {
+  border: solid #fff;
+  border-width: 0 3px 3px 0;
+  padding: 4px;
+  content: '';
+  position: inherit;
+  top: 16px;
+  left: 10px;
+}
+.interior .slick-prev {
+  left: 0;
+}
+.interior .slick-prev:before {
+  -webkit-transform: rotate(-220deg);
+  -moz-transform: rotate(-220deg);
+  -ms-transform: rotate(-220deg);
+  -o-transform: rotate(-220deg);
+  transform: rotate(-220deg);
+}
+.interior .slick-next {
+  -moz-border-radius: 3px 0 0 3px;
+  -webkit-border-radius: 3px 0 0 3px;
+  -khtml-border-radius: 3px 0 0 3px;
+  border-radius: 3px 0 0 3px;
+  right: 0;
+  left: initial;
+}
+.interior .slick-next:before {
+  -webkit-transform: rotate(-48deg);
+  -moz-transform: rotate(-48deg);
+  -ms-transform: rotate(-48deg);
+  -o-transform: rotate(-48deg);
+  transform: rotate(-48deg);
+}
+.interior .common-text {
+  margin: 20px 10px !important;
+}
+.furniture-store {
+  padding: 30px 0;
+  background: #f5f5f5;
+}
+.furniture-store .heading {
+  text-align: center;
+  padding: 0 15px !important;
+}
+.furniture-store .all-store {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  margin-top: 20px;
+  background: #434343;
+  color: #fff;
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  padding: 5px 40px;
+  display: inline-block;
+}
+.store-slider {
+  margin-top: 30px;
+  display: none;
+}
+.store-slider li {
+  width: 305px;
+  background: #fff;
+  margin: 0 10px;
+  padding: 0 15px 20px;
+  position: relative;
+}
+.store-slider figure {
+  margin: 0 -15px 15px;
+}
+.store-slider figure:before {
+  padding-top: 55%;
+}
+.store-slider a {
+  color: #000;
+  display: block;
+}
+.store-slider span {
+  font-size: 1.125rem;
+  display: block;
+}
+.store-slider p {
+  margin: 10px 0;
+  height: 22px;
+  padding: 3px 10px;
+  border: 1px solid #e5e5e5;
+  display: inline-block;
+}
+.store-slider p a {
+  border: 1px solid #e5e5e5;
+  padding: 3px 10px;
+  display: inline-block;
+  font-size: 0.8125rem;
+}
+.store-slider p a:not(last-child) {
+  margin-right: 5px;
+}
+.store-slider p a:hover {
+  background: #f5f5f5;
+  -webkit-transition: all 0.3s;
+  -moz-transition: all 0.3s;
+  -o-transition: all 0.3s;
+  transition: all 0.3s;
+}
+.store-slider .btn-detail {
+  margin: 0px;
+  color: #f3601d;
+  border: 1px solid #f3601d;
+  padding: 3px 15px;
+  width: 104px;
+  display: block;
+  font-size: 0.8125rem;
+}
+.store-slider .setop {
+  position: absolute;
+  bottom: 42px;
+  left: 15px;
+  padding: 0px;
+  border: none;
+  background: #fff;
+}
+.across-line {
+  text-align: center;
+  font-size: 1.0625rem;
+  margin-top: 20px;
+}
+.accordion_example1 .accordion_in .acc_head {
+  position: relative;
+  background: #fff;
+  padding: 8px 10px 8px 50px;
+  font-size: 14px;
+  color: #000;
+  display: block;
+  cursor: pointer;
+  border: 1px solid #eeecec;
+  border-bottom: none;
+}
+.accordion_example1 .accordion_in .acc_icon_expand {
+  width: 22px;
+  height: 22px;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  background: none;
+  border: 1px solid #a89f9a;
+  line-height: normal;
+  left: 10px;
+  top: 9px;
+  position: absolute;
+}
+.accordion_example1 .accordion_in .acc_icon_expand:before {
+  content: '+';
+  color: #000;
+  position: absolute;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 20px;
+  top: -3px;
+  line-height: 26px;
+  font-size: 14px;
+}
+.accordion_example1 .accordion_in .acc_content {
+  border: 0;
+  line-height: 22px;
+  padding: 0 10px 10px 50px;
+  display: none;
+  background: none;
+}
+.accordion_example1 .accordion_in ul {
+  list-style: disc;
+  padding: 5px 0;
+}
+.accordion_example1 .acc_active > .acc_head .acc_icon_expand {
+  background: #e9833a;
+  border: none;
+  color: #fff;
+}
+.accordion_example1 .acc_active > .acc_head .acc_icon_expand:before {
+  color: #fff;
+  content: '-';
+}
+/*# sourceMappingURL=how-it-works.css.map */

@@ -1,0 +1,14 @@
+.scrollButton {
+    position: fixed;
+    bottom: 150px;
+    right: 20px;
+    z-index: 90;
+    cursor: pointer;
+    padding: 10px;
+    transition: opacity 0.3s ease-in-out;
+    width: 64px;
+    height: 64px;
+    background: #fff;
+    border: 1px solid #acacac;
+    cursor: pointer;
+}

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2304 438 43 39">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #000;
+      }
+
+      .cls-2 {
+        fill: #ffad41;
+      }
+
+      .cls-3 {
+        stroke: none;
+      }
+
+      .cls-4 {
+        fill: none;
+      }
+    </style>
+  </defs>
+  <g id="Group_202" data-name="Group 202" transform="translate(2240)">
+    <g id="Rectangle_259" data-name="Rectangle 259" class="cls-1" transform="translate(71 468)">
+      <rect class="cls-3" width="30" height="4"/>
+      <rect class="cls-4" x="0.5" y="0.5" width="29" height="3"/>
+    </g>
+    <g id="Rectangle_260" data-name="Rectangle 260" class="cls-2" transform="translate(64 451)">
+      <rect class="cls-3" width="43" height="5"/>
+      <rect class="cls-4" x="0.5" y="0.5" width="42" height="4"/>
+    </g>
+    <g id="Rectangle_268" data-name="Rectangle 268" class="cls-1" transform="translate(73 441)">
+      <rect class="cls-3" width="8" height="11"/>
+      <rect class="cls-4" x="0.5" y="0.5" width="7" height="10"/>
+    </g>
+    <g id="Rectangle_261" data-name="Rectangle 261" class="cls-1" transform="translate(73 444)">
+      <rect class="cls-3" width="8" height="4"/>
+      <rect class="cls-4" x="0.5" y="0.5" width="7" height="3"/>
+    </g>
+    <rect id="Rectangle_262" data-name="Rectangle 262" width="1" height="3" transform="translate(75 438)"/>
+    <rect id="Rectangle_263" data-name="Rectangle 263" width="1" height="2" transform="translate(93 438)"/>
+    <rect id="Rectangle_264" data-name="Rectangle 264" width="1" height="1.7" transform="translate(92 442)"/>
+    <rect id="Rectangle_265" data-name="Rectangle 265" width="1" height="1.5" transform="translate(96 441)"/>
+    <path id="Path_121" data-name="Path 121" class="cls-1" d="M1251.563,231.875s2.125-.187,2.313,1.688-2.937,1.688-2.937,1.688Z" transform="translate(-1153 214)"/>
+    <g id="Rectangle_266" data-name="Rectangle 266" class="cls-1" transform="translate(70 455)">
+      <rect class="cls-3" width="5" height="22"/>
+      <rect class="cls-4" x="0.5" y="0.5" width="4" height="21"/>
+    </g>
+    <g id="Rectangle_267" data-name="Rectangle 267" class="cls-1" transform="translate(96 455)">
+      <rect class="cls-3" width="5" height="22"/>
+      <rect class="cls-4" x="0.5" y="0.5" width="4" height="21"/>
+    </g>
+    <g id="Rectangle_269" data-name="Rectangle 269" class="cls-1" transform="translate(91 445)">
+      <rect class="cls-3" width="8" height="7"/>
+      <rect class="cls-4" x="0.5" y="0.5" width="7" height="6"/>
+    </g>
+  </g>
+</svg>

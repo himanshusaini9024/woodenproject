@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1873 4754 20 20">
+  <g id="menu" transform="translate(1873 4754)">
+    <g id="Group_168" data-name="Group 168">
+      <g id="Group_167" data-name="Group 167">
+        <path id="Path_56" data-name="Path 56" d="M5.556,0H.37A.37.37,0,0,0,0,.37V5.556a.37.37,0,0,0,.37.37H5.556a.37.37,0,0,0,.37-.37V.37A.37.37,0,0,0,5.556,0Zm-.37,5.185H.741V.741H5.185Z"/>
+      </g>
+    </g>
+    <g id="Group_170" data-name="Group 170" transform="translate(7.037)">
+      <g id="Group_169" data-name="Group 169">
+        <path id="Path_57" data-name="Path 57" d="M70.409,0H65.224a.37.37,0,0,0-.37.37V5.556a.37.37,0,0,0,.37.37H70.41a.37.37,0,0,0,.37-.37V.37A.37.37,0,0,0,70.409,0Zm-.37,5.185H65.595V.741h4.444Z" transform="translate(-64.854)"/>
+      </g>
+    </g>
+    <g id="Group_172" data-name="Group 172" transform="translate(14.074)">
+      <g id="Group_171" data-name="Group 171">
+        <path id="Path_58" data-name="Path 58" d="M135.263,0h-5.185a.37.37,0,0,0-.37.37V5.556a.37.37,0,0,0,.37.37h5.185a.37.37,0,0,0,.37-.37V.37A.37.37,0,0,0,135.263,0Zm-.37,5.185h-4.444V.741h4.444V5.185Z" transform="translate(-129.707)"/>
+      </g>
+    </g>
+    <g id="Group_174" data-name="Group 174" transform="translate(0 7.037)">
+      <g id="Group_173" data-name="Group 173">
+        <path id="Path_59" data-name="Path 59" d="M5.556,64.853H.37a.37.37,0,0,0-.37.37v5.185a.37.37,0,0,0,.37.37H5.556a.37.37,0,0,0,.37-.37V65.223A.37.37,0,0,0,5.556,64.853Zm-.37,5.185H.741V65.594H5.185Z" transform="translate(0 -64.853)"/>
+      </g>
+    </g>
+    <g id="Group_176" data-name="Group 176" transform="translate(7.037 7.037)">
+      <g id="Group_175" data-name="Group 175">
+        <path id="Path_60" data-name="Path 60" d="M70.409,64.853H65.224a.37.37,0,0,0-.37.37v5.185a.37.37,0,0,0,.37.37H70.41a.37.37,0,0,0,.37-.37V65.223A.371.371,0,0,0,70.409,64.853Zm-.37,5.185H65.595V65.594h4.444Z" transform="translate(-64.854 -64.853)"/>
+      </g>
+    </g>
+    <g id="Group_178" data-name="Group 178" transform="translate(14.074 7.037)">
+      <g id="Group_177" data-name="Group 177">
+        <path id="Path_61" data-name="Path 61" d="M135.263,64.853h-5.185a.37.37,0,0,0-.37.37v5.185a.37.37,0,0,0,.37.37h5.185a.37.37,0,0,0,.37-.37V65.223A.37.37,0,0,0,135.263,64.853Zm-.37,5.185h-4.444V65.594h4.444v4.444Z" transform="translate(-129.707 -64.853)"/>
+      </g>
+    </g>
+    <g id="Group_180" data-name="Group 180" transform="translate(0 14.074)">
+      <g id="Group_179" data-name="Group 179">
+        <path id="Path_62" data-name="Path 62" d="M5.556,129.707H.37a.37.37,0,0,0-.37.37v5.185a.37.37,0,0,0,.37.37H5.556a.37.37,0,0,0,.37-.37v-5.185A.37.37,0,0,0,5.556,129.707Zm-.37,5.185H.741v-4.444H5.185Z" transform="translate(0 -129.707)"/>
+      </g>
+    </g>
+    <g id="Group_182" data-name="Group 182" transform="translate(7.037 14.074)">
+      <g id="Group_181" data-name="Group 181">
+        <path id="Path_63" data-name="Path 63" d="M70.409,129.707H65.224a.37.37,0,0,0-.37.37v5.185a.37.37,0,0,0,.37.37H70.41a.37.37,0,0,0,.37-.37v-5.185A.37.37,0,0,0,70.409,129.707Zm-.37,5.185H65.595v-4.444h4.444Z" transform="translate(-64.854 -129.707)"/>
+      </g>
+    </g>
+    <g id="Group_184" data-name="Group 184" transform="translate(14.074 14.074)">
+      <g id="Group_183" data-name="Group 183">
+        <path id="Path_64" data-name="Path 64" d="M135.263,129.707h-5.185a.37.37,0,0,0-.37.37v5.185a.37.37,0,0,0,.37.37h5.185a.37.37,0,0,0,.37-.37v-5.185A.37.37,0,0,0,135.263,129.707Zm-.37,5.185h-4.444v-4.444h4.444v4.444Z" transform="translate(-129.707 -129.707)"/>
+      </g>
+    </g>
+  </g>
+</svg>

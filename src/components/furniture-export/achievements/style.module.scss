@@ -1,0 +1,118 @@
+.container {
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+.boxTitle {
+  text-align: center;
+  width: 100%;
+  h2 {
+    font-size: 1.25rem;
+    line-height: 24px;
+    padding-bottom: 25px;
+    color: #000;
+    font-weight: 400;
+    font-family: "robotoregular";
+    margin: 0;
+    strong {
+      font-family: "robotomedium";
+      font-weight: 400;
+      margin: 0;
+    }
+  }
+  p {
+    color: #646464;
+    font-size: 14px;
+    line-height: 25px;
+    font-family: "robotoregular";
+    margin: 0;
+  }
+}
+.achievementSection {
+  margin: 60px 0;
+  .achievementBox {
+    border-radius: 5px;
+    -webkit-box-shadow: 0 0 5px rgba(0, 0, 0, 0.22);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.22);
+    background-color: #f8f8f8;
+
+    .achievementTop {
+      width: 100%;
+      background-color: #fff;
+      padding: 20px;
+      a {
+        display: block;
+        width: 100%;
+        img {
+          display: block;
+          margin: 0 auto;
+          width: 100%;
+          min-height: 137px;
+          // object-fit: scale-down;
+        }
+      }
+    }
+    .achievementBottom {
+      background-color: #f8f8f8;
+      padding: 25px 0;
+      a {
+        display: block;
+        max-width: 735px;
+        width: 100%;
+        margin: 0 auto;
+        img {
+          display: block;
+          margin: 0 auto;
+          width: 100%;
+          min-height: 145px;
+          object-fit: scale-down;
+          height: 100%;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1099px) {
+  .container {
+    max-width: 960px;
+  }
+}
+@media (max-width: 992px) {
+  .container {
+    max-width: 750px;
+  }
+}
+
+@media (max-width: 575px) {
+  .sectionTitle {
+    h2 {
+      font-size: 20px;
+    }
+  }
+  .achievementSection {
+    margin: 20px 0;
+    .achievementBox {
+      .achievementTop {
+        padding: 20px 0;
+        a {
+          img {
+            min-height: auto;
+            height: 100%;
+          }
+        }
+      }
+      .achievementBottom {
+        background-color: #f8f8f8;
+        padding: 25px 0;
+        a {
+          img {
+            min-height: auto;
+            height: 100%;
+          }
+        }
+      }
+    }
+  }
+}

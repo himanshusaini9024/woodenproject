@@ -1,0 +1,311 @@
+// breadcrumbs
+.breadcrumb-section {
+    .breadcrumbs {
+        background: #fff;
+        padding: 10px 5px;
+
+        // max-width: 1170px;
+        // margin: auto;
+        li {
+            font-size: 12px;
+            display: inline-block;
+            text-transform: capitalize;
+
+            &:last-child {
+                .bread-link {
+                    &:after {
+                        content: none;
+                    }
+                }
+            }
+
+            .bread-link {
+                font-size: 12px;
+                line-height: 16px;
+                font-weight: 400;
+                color: #333333;
+                font-weight: normal;
+                display: inline-block;
+                transition: all .3s ease;
+                letter-spacing: 0.5px;
+                // font-family: "robotoregular";
+                font-family: "pangramregular";
+
+                &:after {
+                    content: "\f105";
+                    margin: 0px 5px 0px 5px;
+                    color: #333333;
+                    font-family: FontAwesome;
+                }
+
+                &.active {
+                    color: #515151;
+                }
+
+                &:hover {
+                    color: #515151;
+                }
+            }
+        }
+
+
+    }
+}
+
+// cust-banner
+.cust-banner-section {
+    padding: 55px 0px;
+    background-image: url("https://images.woodenstreet.de/wsnew2024/static-webmedia/images/customer/cust-banner.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+
+    .cust-banner-content {
+        h3 {
+            font-size: 22px;
+            line-height: 24px;
+            font-weight: 400;
+            color: #333333;
+            letter-spacing: 0.5px;
+            margin: 0px 0px 15px;
+            font-family: "pangramregular";
+
+        }
+
+        h2 {
+            font-size: 45px;
+            line-height: 50px;
+            font-weight: 800;
+            color: #333333;
+            letter-spacing: 0.5px;
+            margin: 0px 0px 20px;
+            font-family: "Abhay-Libre Extra Bold";
+        }
+
+        .rating-div {
+            display: flex;
+            align-items: center;
+            margin-bottom: 35px;
+
+            h4 {
+                font-size: 16px;
+                line-height: 38px;
+                font-weight: 400;
+                color: #333333;
+                margin: 0px 0px 15px;
+                font-family: "pangramregular";
+                margin: 0px 0px 0px 16px;
+            }
+
+            .ratReview {
+                font-size: 16px;
+                line-height: 38px;
+                font-weight: 400;
+                color: #333333;
+                margin: 0px 0px 15px;
+                font-family: "pangramregular";
+                margin: 0px 0px 0px 16px;
+            }
+        }
+
+        .rating {
+            li {
+                display: inline-block;
+                margin-right: 3px;
+
+                span {
+
+                    img {
+                        width: 18px;
+                        margin-right: 1px;
+                    }
+                }
+            }
+        }
+
+    }
+
+    .cust-video-card {
+        position: relative;
+        z-index: 1;
+
+        &:after {
+            background-image: url("/images/customer/cust-banner-circle.svg");
+            background-repeat: no-repeat;
+            content: '';
+            position: absolute;
+            width: 247px;
+            height: 240px;
+            top: 21px;
+            left: -46px;
+            z-index: -1;
+            background-size: contain;
+            transform: translate(0, 3%);
+        }
+    }
+
+    .cust-video {
+        display: inline-block;
+        overflow: hidden;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+
+        .cust-video-img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+
+        .cust-video-play {
+            background-color: rgba(255, 255, 255, 50%);
+            border-radius: 50%;
+            width: 85px;
+            height: 85px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            z-index: 1;
+
+            img {
+                width: 32px;
+            }
+        }
+    }
+}
+
+.btn-primary {
+    font-size: 18px;
+    line-height: 24px;
+    padding: 12px 20px;
+    border-radius: 3px;
+    font-family: "pangrammedium";
+}
+
+@media(max-width:1280px) {
+    .breadcrumb-section {
+        padding: 0px 35px;
+    }
+}
+
+@media(max-width:1024px) {
+    .cust-banner-section {
+        .cust-video-card {
+            &:after {
+                width: 235px;
+                height: 235px;
+                top: 13px;
+                left: -46px;
+            }
+        }
+    }
+
+}
+
+@media(max-width:991px) {
+    .btn-primary {
+        font-size: 16px;
+        line-height: 20px;
+        padding: 11px 15px;
+    }
+
+    .cust-banner-section {
+        padding: 45px 0px;
+
+        .cust-video-card {
+            &:after {
+                top: -8px;
+                left: -46px;
+            }
+        }
+
+        .cust-banner-content {
+            h3 {
+                font-size: 20px;
+                line-height: 22px;
+                margin: 0px 0px 10px;
+            }
+
+            h2 {
+                font-size: 40px;
+                line-height: 45px;
+                margin: 0px 0px 12px;
+            }
+
+            .rating-div {
+                margin-bottom: 22px;
+            }
+        }
+
+    }
+
+    .customer-video {
+        height: 300px !important;
+    }
+
+}
+
+@media(max-width:767px) {
+    .breadcrumb-section {
+        padding: 0px;
+
+        .breadcrumbs {
+            padding: 10px 0px;
+
+            li {
+                .bread-link {
+                    font-size: 12px;
+                    line-height: 14px;
+                }
+            }
+        }
+    }
+
+    .cust-banner-section {
+        padding: 25px 0px 40px;
+
+        .cust-banner-content {
+            text-align: center;
+            margin: 0px;
+
+            h3 {
+                font-size: 16px;
+                line-height: 18px;
+                margin: 0px 0px 10px;
+            }
+
+            h2 {
+                font-size: 28px;
+                line-height: 32px;
+                margin: 0px 0px 20px;
+            }
+
+            .rating-div {
+                margin-bottom: 40px;
+                justify-content: center;
+
+            }
+
+            .rating {
+                li {
+                    img {
+                        width: 18px;
+                    }
+                }
+            }
+        }
+
+        .cust-video {
+            display: none;
+        }
+        .cust-video-card {
+            &:after {
+               display: none;
+            }
+        }
+    
+    }
+}

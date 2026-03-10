@@ -1,0 +1,357 @@
+.choose-set {
+    padding: 30px 0;
+    border-bottom: 1px solid #e5e5e5;
+
+    .heading-product {
+        font-size: 1.3125rem;
+        line-height: 28px;
+        margin: 0 0 18px;
+        font-weight: 500;
+        text-align: left;
+        color: #333;
+        font-family: "pangrammedium";
+        text-transform: capitalize;
+    }
+
+    .choose {
+        // display: flex;
+        padding: 15px 0 13px;
+    }
+
+    .list.createSets {
+        width: 100%;
+
+        // max-width: 780px;
+        .own-set {
+            display: inline-block;
+            text-align: center;
+            margin-right: 12px;
+            border: 1px solid #e5e5e5;
+            padding: 5px 5px 15px;
+            transition: .3s all ease;
+            margin-bottom: 12px;
+            max-width: 248px;
+            width: 100%;
+
+            img {
+                display: block;
+                height: auto;
+            }
+
+            .heading {
+                font-size: .875rem;
+                line-height: 20px;
+                font-weight: 400;
+                font-family: "pangramregular";
+                margin: 10px 0 0;
+                color: #646464;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                white-space: nowrap;
+
+                .price {
+                    display: block;
+                    font-family: 'pangramregular';
+                    font-size: 15px;
+                    color: #333;
+                }
+            }
+        }
+
+        .active {
+            border-color: #E27A34;
+        }
+    }
+
+    .choose-price {
+        // width: 35%;
+        // margin-left: 40px;
+        text-align: center;
+
+        .title-set {
+            font-size: 1.1875rem;
+            line-height: 20px;
+            color: #515151;
+            margin: 0 0 15px;
+            font-family: "pangramregular";
+            display: block;
+            font-weight: 500;
+        }
+
+        .lead {
+            font-size: 1.0625rem;
+            line-height: 22px;
+            padding: 10px;
+            color: #333;
+            display: block;
+            border: 1px dashed #d1d1d1;
+            font-weight: 400;
+            font-family: 'pangramregular';
+        }
+
+        .retail-price {
+            font-size: 1.25rem;
+            font-family: 'pangrammedium';
+            color: #333;
+            line-height: normal;
+            padding: 15px 0 0;
+
+            .offprice {
+                color: #646464;
+                font-family: 'pangramregular';
+                font-size: .9375rem;
+                margin: 0 4px;
+            }
+        }
+
+        .green-text {
+            color: #4caf4f;
+            font-family: 'pangramregular';
+            font-size: 14px;
+            line-height: normal;
+        }
+
+        .BuyTogether {
+            display: block;
+            margin-top: 15px;
+
+            .total-combo {
+                text-align: center;
+                flex-direction: column-reverse;
+               display: inline-flex;
+
+                .buy-now {
+                    padding: 10px 20px;
+                    display: inline-block;
+                    font-size: 16px;
+                    margin-top: 0;
+                    cursor: pointer;
+                    background: #E37A34;
+                    border-radius: 3px;
+                    text-transform: uppercase;
+                    font-family: "pangrammedium";
+                    text-align: center;
+                    color: #fff;
+                    transition: .3s all ease;
+                    margin-top: 15px;
+
+                    &.disabled {
+                        background: #8b8b8b !important;
+                        color: #fff !important;
+                        cursor: not-allowed;
+                    }
+
+                    &:hover {
+                        background: linear-gradient(45deg, #EA5039, #EE7120);
+                        transition: .3s all ease;
+                    }
+                }
+
+                .EMIFrom {
+                    cursor: pointer;
+                    font-family: "pangramregular";
+                    list-style: none;
+                    font-size: 14px;
+                    line-height: normal;
+
+                    small {
+                        color: #E27A34;
+                        cursor: pointer;
+                        font-size: 14px;
+                    }
+
+                    span {
+                        margin-left: 5px;
+                        display: inline-block;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width:1280px) {
+    .choose-set {
+        .heading-product {
+            font-size: 1.125rem;
+            line-height: 21px;
+        }
+    }
+}
+
+@media (max-width:1070px) {
+    .choose-set {
+        .list {
+            &.createSets {
+                .own-set {
+                    max-width: 228px;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width:991px) {
+    .choose-set {
+        .heading-product {
+            font-size: 1.0625rem;
+        }
+
+        .choose {
+            padding: 10px 0 20px;
+        }
+
+        .choose-price {
+            margin-top: 20px;
+
+            .title-set {
+                font-size: 1rem;
+                margin-bottom: 10px;
+            }
+
+            .lead {
+                font-size: .9375rem;
+                line-height: 20px;
+                padding: 8px;
+                max-width: 400px;
+                margin: 0 auto;
+            }
+
+            .retail-price {
+                font-size: 1.125rem;
+            }
+
+            .BuyTogether {
+                .total-combo {
+                    .buy-now {
+                        font-size: .9375rem;
+                        font-family: 'pangramregular';
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width:767px) {
+    .choose-set-section {
+        background: #fff;
+        padding: 20px 12px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, .1);
+        margin-bottom: 10px;
+        overflow: hidden;
+
+        .heading-product {
+            font-size: .9375rem;
+            margin: 0 0 10px;
+                    text-transform: inherit;
+        }
+    }
+
+    .choose-set {
+        padding: 0px;
+        border-bottom: 0px;
+
+        .choose {
+            padding: 0px;
+            padding-left: 12px;
+        }
+
+        .list {
+            display: block;
+            white-space: nowrap;
+            margin-right: -12px;
+            overflow: auto;
+
+            &::-webkit-scrollbar {
+                width: 0px;
+                height: 0px;
+                display: none;
+            }
+
+            /* Track */
+            &::-webkit-scrollbar-track {
+                background: transparent;
+            }
+
+            /* Handle */
+            &::-webkit-scrollbar-thumb {
+                background: transparent;
+            }
+
+            &.createSets {
+
+                .own-set {
+                    max-width: 100%;
+                  width: 45%;
+                    margin-right: 10px;
+                    margin-bottom: 10px;
+                        padding: 5px 8px 10px;
+
+                    img {
+                        margin: auto;
+                        width: 100%;
+                    }
+
+                    .heading {
+                        font-size: .8125rem;
+                        line-height: 18px;
+                        color: #333;
+
+                        .price {
+                            margin: 3px 0 0;
+                            font-size: .875rem;
+                        }
+                    }
+                }
+            }
+        }
+
+        .choose-price {
+            margin-top: 20px;
+            padding-right: 12px;
+
+            .title-set {
+                display: none;
+            }
+
+            .lead {
+                padding: 5px;
+                font-size: 18px;
+                line-height: 25px;
+                color: #515151;
+                max-width: 100%;
+                font-family: 'pangrammedium';
+            }
+
+            .retail-price {
+                    font-size: 1.25rem;
+                   line-height: 24px;
+                padding: 14px 0 0;
+                margin-bottom: 10px;
+            }
+
+            .BuyTogether {
+                margin-top: 7px;
+                .total-combo {
+                        display: block;
+                    .buy-now {
+                          font-size: 1.0625rem;
+                          line-height: 21px;
+                              font-family: 'pangrammedium';
+                                  border-radius: 2px;
+                        width: 100%;
+                        display: block;
+                    }
+
+                    .EMIFrom {
+                        margin-top: 10px;
+                    }
+                }
+            }
+        }
+    }
+
+
+
+}

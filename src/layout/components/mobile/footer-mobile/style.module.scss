@@ -1,0 +1,275 @@
+.footermobsection {
+  background: #fff;
+  padding: 20px 0px;
+
+  .border0 {
+    border: 0px !important;
+  }
+
+  .footerTop {
+    padding: 0px 10px 20px;
+    border-bottom: 1px solid #e7e7e7;
+  }
+
+  .footermenu {
+    border-right: 1px solid #e7e7e7;
+    margin: 0px 6px;
+
+    li {
+      display: block;
+
+      .subheading {
+        color: #333333;
+        font-size: 16px;
+        line-height: 20px;
+        font-weight: 500;
+        margin: 0 0 6px;
+        display: block;
+        font-family: 'pangrammedium';
+      }
+
+      h3 {
+        color: #333333;
+        font-size: 16px;
+        line-height: 20px;
+        font-weight: 500;
+        margin: 0 0 6px;
+        display: block;
+        font-family: 'pangrammedium';
+      }
+
+      .footermenuLink {
+        font-size: 13px;
+        line-height: 32.5px;
+        font-family: 'pangramregular';
+        color: #000000;
+        display: block;
+        font-weight: 400;
+        transition: 0.3s all ease;
+        margin: 1px 0px;
+
+        &:hover {
+          color: #e57200;
+        }
+      }
+    }
+  }
+
+  .footerBottom {
+    padding: 18px 0 0px;
+    text-align: center;
+
+    span {
+      color: #333333;
+      font-size: 12px;
+      line-height: 19px;
+      font-weight: 400;
+      margin: 0 0 12px;
+      display: block;
+      font-family: 'pangrammedium';
+      padding: 0px;
+    }
+
+    p {
+      color: #333333;
+      font-size: 11px;
+      line-height: 19px;
+      font-weight: 400;
+      margin: 0px;
+      display: block;
+      font-family: 'pangramregular';
+    }
+
+    .footersocial {
+      margin-bottom: 15px;
+
+      li {
+        margin: 0px 7px;
+        display: inline-block;
+
+        a {
+          img {
+            height: auto;
+            width: 26px;
+          }
+        }
+      }
+    }
+
+    .footerRegisteredOffice {
+      line-height: 20px;
+      font-size: 13px;
+      padding: 18px 0 30px;
+      border-top: 1px solid #e7e7e7;
+      b {
+        font-family: 'pangrammedium';
+        margin: 0 0 5px;
+        color: #222;
+        font-weight: normal;
+        line-height: 20px;
+      }
+      span {
+        font-family: 'pangramregular';
+        color: #333;
+        line-height: 18px;
+        font-weight: normal;
+      }
+    }
+  }
+
+  .footer-middle {
+    background: #fff;
+    padding: 10px 10px;
+    border-bottom: 1px solid #e5e5e5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .footer-name {
+      font-size: 15px;
+      font-family: pangrammedium;
+      color: #333;
+      letter-spacing: 0.02em;
+      margin: 0;
+    }
+
+    .footer-name-logo {
+      margin-left: 20px;
+
+      .footer-logo-link {
+        display: inline-block;
+
+        img {
+          max-width: 50px;
+          height: auto;
+        }
+      }
+
+      .footer-uk-link {
+        margin-left: 10px;
+      }
+    }
+  }
+}
+
+// filter-mobile
+.filter-links-bottom {
+  position: fixed;
+  left: 0;
+  bottom: 0px;
+  box-shadow: 0 13px 9px 12px rgba(0, 0, 0, 0.5);
+  width: 100%;
+  transition: all 0.2s;
+  z-index: 11;
+  background: #fff;
+
+  .filter-links {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    width: 100%;
+    padding: 15px 10px;
+
+    .filter-list {
+      border-right: 1px solid #d1d1d1;
+      padding: 0 25px;
+      width: 33%;
+      text-align: center;
+      position: relative;
+
+      &:last-child {
+        border-right: 0px;
+      }
+
+      .filter_btn {
+        color: #333333;
+        font-size: 14px;
+        line-height: 18px;
+        font-weight: 400;
+        font-family: 'pangramregular';
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        img {
+          margin-right: 2px;
+        }
+      }
+
+      .gridicon {
+        display: none;
+      }
+    }
+
+    .view {
+      .listicon {
+        display: none;
+      }
+
+      .gridicon {
+        display: flex;
+      }
+    }
+  }
+}
+
+.sortfilter-box {
+  width: 100%;
+  z-index: 999;
+  background: #ffffff;
+  position: fixed;
+  // bottom: -100%;
+  padding: 0 0 10px 0;
+  z-index: 4;
+  left: 0px;
+  right: 0px;
+  bottom: 0px;
+
+  .close-filter-sort {
+    position: absolute;
+    right: 5px;
+    top: -35px;
+    padding: 8px;
+
+    img {
+      filter: invert(1);
+    }
+  }
+
+  .sort-head {
+    color: #333333;
+    font-size: 14px;
+    font-family: 'pangrammedium';
+    line-height: 16px;
+    padding: 15px 18px;
+    display: block;
+    border-bottom: 1px solid #e7e7e7;
+    margin: 0 0 5px 0;
+    text-align: left;
+  }
+
+  .sorting-filter-list {
+    .sorting-filter {
+      padding: 10px 20px;
+
+      label {
+        color: #000000;
+        font-size: 14px;
+        line-height: 20px;
+        font-weight: 400;
+        font-family: 'pangramregular';
+        display: block;
+        width: 100%;
+        text-align: left;
+        padding: 0px;
+        margin: 0px;
+
+        span {
+          right: 0px;
+          left: auto;
+        }
+      }
+    }
+  }
+}

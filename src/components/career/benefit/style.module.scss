@@ -1,0 +1,282 @@
+.mainWrapper{
+    background-color: #E7E7E7;
+}
+
+// section benefit start
+.sectionBenefit{
+    padding: 50px 0;
+    .sectionBenefitTitle{
+        text-align: center;        
+        h2{
+            font-size: 36px;
+            line-height: 40px;
+            font-weight: 800;
+            color: #333333;
+            letter-spacing: 0.5px;
+            font-family: "Abhaya Libre", serif;
+            margin-top: 0;
+            margin-bottom: 0;
+        }
+        .benefiTitleMob{
+            display: none;
+        }
+    }
+    .benefitInner{
+        grid-template-columns: repeat(3, 1fr) ;
+        display: grid;
+        text-align: center;        
+        gap: 15px;
+        max-width: 1110px;
+        margin: 40px auto 40px;
+
+        .card{
+            padding: 27px 26px 28px;
+            background-color: #fff;
+            box-shadow: 0px 2px 4px 0px #0000001A;
+            border-radius: 4px;
+            transition: 0.5s ease-in-out;
+            &:hover{
+                background-color: #e57200;
+                .cardImg{
+                    img{
+                        filter: brightness(0) invert(1);
+                    }
+                }
+                .cardContent{
+                    h5{
+                        color: #fff;
+                    }
+                    .title {
+                        color: #fff;
+                    }
+                    p{
+                        color: #fff;
+                    }
+                }
+                
+            }
+
+            .cardimg{
+                text-align: center;
+                margin-bottom: 10px;
+                img{
+                    display: block;
+                    margin: 0 auto;
+                    transition: 0.5s ease-in-out;
+                    width: 70px;
+                    height: 56px;
+                }
+            }
+            .cardContent{
+                h5{
+                    font-size: 18px;
+                    line-height: 24px;
+                    letter-spacing: 0.5px;
+                    font-weight: 500;
+                    color: #333333;
+                    margin-bottom: 8px;
+                    transition: 0.5s ease-in-out;
+                    margin-top: 0;
+                }
+                p{
+                    color: #646464;
+                    font-weight: 400;
+                    font-size: 14px;
+                    line-height: 20px;
+                    letter-spacing: 0.5px;
+                    transition: 0.5s ease-in-out;
+                }
+            }
+        }
+
+    }
+    .benefitBottomBtn{
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        .benefitView{
+            background-color: #E27A34;
+            border-radius: 3px;
+            font-size: 22px;
+            font-weight: 500;
+            line-height: 20px;
+            letter-spacing: 0.5px;         
+            text-decoration: none;
+            color: #fff;
+            padding: 14px 22px 13px;   
+            transition: 0.5s ease-in-out;
+            &:hover{
+                background-color: #e57200;
+            }
+        }
+    }
+
+
+
+}
+// section benefit end
+
+@media only screen and (max-width: 1366px) {
+// section-benefit start
+.sectionBenefit{
+    padding: 45px 0;   
+    .sectionBenefitTitle{
+        h2{
+            font-size: 34px;
+            line-height: 38px;
+            
+        }
+    } 
+    .benefitInner{
+        margin: 35px auto 35px;
+        .card{
+            padding: 25px;
+        }
+    }
+}
+// section-benefit end
+
+
+
+}
+
+@media only screen and (max-width: 1199px) {
+
+//  section benefit start
+.sectionBenefit{
+    padding: 40px 0;
+    .sectionbenefitTitle{
+        h2{
+            font-size: 30px;
+            line-height: 34px;
+        }
+    }
+    .benefitInner{
+        margin: 25px auto 25px;
+        .card{
+            padding: 20px;
+            .cardImg{
+                img{
+                    height: 50px;
+                }
+            }
+            .cardContent{
+                h5{
+                    font-size: 17px;
+                }
+            }
+        }
+    }
+    .benefitBottomBtn{        
+            .benefitView{
+                padding: 12px 20px 11px;
+                font-size: 18px;
+            }        
+    }
+}
+//  section benefit end
+
+    
+}
+@media only screen and (max-width: 991px) {
+// section-benefit start
+.sectionBenefit {
+    padding: 30px 0;
+    .sectionBenefitTitle{
+        h2{
+            font-size: 28px;
+            line-height: 32px;
+        }
+    }
+    .benefitInner{
+        margin: 20px auto 25px;
+        .card{
+            padding: 15px;
+            .cardImg{
+                img{
+                    height: 40px;
+                }
+            } 
+            .cardContent{
+                h5{
+                    margin-bottom: 5px;
+                }
+            } 
+        }
+    }
+    .benefitBottomBtn{
+        .benefitView{
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    }
+
+
+}
+
+// section-benefit end
+
+
+    
+}
+@media only screen and (max-width: 767px) {
+
+// section-benefit start
+
+.sectionBenefit{
+    .sectionBenefitTitle{
+        .benefitTitleWeb{
+            display: none;
+        }
+        .benefitTitleMob{
+            display: block;
+            font-size: 26px;
+            line-height: 28px;
+        }
+    }
+    .benefitInner{
+        display: flex;
+        flex-wrap: nowrap;
+        // overflow: hidden;
+        flex-direction: row;
+        margin: 20px 0 32px;
+        gap: 10px;
+        .card{
+            min-width: 248px;
+            padding: 22px 12px 18px 13px;
+            .cardimg{
+                margin-bottom: 5px;
+            }
+            .cardContent{
+                h5{
+                    font-size: 16px;
+                    line-height: 18px;
+                }
+                p{
+                    font-size: 13px;
+                    line-height: 18px;
+                }
+            }
+            
+        }
+    }
+    .benefitBottomBtn{
+        .benefitView{
+            font-size: 16px;
+            line-height: 18px;
+            border-radius: 100px;
+            padding: 11px 32px;
+        }
+    }
+} 
+
+// section-benefit end
+
+    
+}
+
+@media only screen and (max-width: 767px) {
+    .sectionBenefitActive .benefitInner{
+        overflow: auto;
+    }
+  }

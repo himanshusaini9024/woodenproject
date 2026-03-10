@@ -1,0 +1,61 @@
+.store-looks-section {
+    background-color: #F5F5F5;
+    padding: 22px 0px 26px;
+
+    .store-looks-btn {
+        margin-top: 17px;
+        text-align: center;
+    }
+
+    .btn-primary {
+        font-size: 17px;
+        line-height: 20px;
+        padding: 13px 29px;
+        background-color: #E27A34;
+        border-color: #E27A34;
+         &:hover {
+                background-color: #E27A34;
+                border-color: #E27A34;
+            }
+    }
+
+    .heading {
+        margin-bottom: 23px;
+        text-align: center;
+
+        h2 {
+            font-size: 26px;
+            line-height: 30px;
+            font-weight: 800;
+            font-family: "Abhay-Libre Extra Bold";
+            letter-spacing: 0.05px;
+            color: #131313;
+            margin: 0 0px 1px;
+            text-transform: capitalize;
+        }
+
+        p {
+            font-size: 14px;
+            line-height: 18px;
+            color: #333333;
+            font-weight: 400;
+            font-family: "pangramregular";
+            margin: 0px;
+        }
+    }
+
+    .store-looks-card {
+        display: block;
+        margin-bottom: 10px;
+        width: 100%;
+
+        .store-looks-img {
+            img {
+                width: 100%;
+                height: auto;
+                display: block;
+                border-radius: 4px;
+            }
+        }
+    }
+}

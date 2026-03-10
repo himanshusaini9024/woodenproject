@@ -1,0 +1,151 @@
+.container {
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+.sectionTitle {
+  text-align: center;
+  width: 100%;
+  margin-bottom: 30px;
+  h2 {
+    font-size: 1.5rem;
+    padding-bottom: 5px;
+    color: #000;
+    padding: 0 18px;
+    font-weight: 400;
+    font-family: "robotoregular";
+    margin: 0;
+    strong {
+      font-family: "robotomedium";
+      font-weight: 400;
+      margin: 0;
+    }
+  }
+  p {
+    color: #646464;
+    font-size: 14px;
+    line-height: 25px;
+    font-family: "robotoregular";
+    margin: 0;
+  }
+}
+.workPhilosophySection {
+  margin: 60px 0;
+  .workPhilosophyRow {
+    display: flex;
+    flex-wrap: wrap;
+    // align-items: center;
+    justify-content: space-between;
+    .workPhilosophyImg {
+      max-width: 263px;
+      width: 100%;
+      img {
+        max-width: 263px;
+        width: 100%;
+        min-height: 263px;
+        max-height: 263px;
+        display: block;
+
+        border-radius: 50%;
+      }
+    }
+    .Tabs {
+      max-width: 770px;
+      width: 75%;
+      padding-top: 30px;
+      .TabBtns {
+        display: flex;
+        align-items: center;
+        .tabButton {
+          font-size: 0.9375rem;
+          color: #000;
+          border-bottom: 4px solid #fff;
+          padding: 8px 5px;
+          display: block;
+          cursor: pointer;
+          font-family: "robotoregular";
+          &:not(:last-child) {
+            margin-right: 30px;
+          }
+        }
+      }
+      .tabContent{
+        margin-top: 20px;
+        font-family: "robotoregular";
+        .tabContentCont{
+          p{
+            font-size: 14px;
+            line-height: 25px;
+            font-family: "robotoregular";
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1099px) {
+  .container {
+    max-width: 960px;
+  }
+  .workPhilosophySection {
+    .workPhilosophyRow {
+      justify-content: center;
+      .workPhilosophyImg {
+     margin: 0 auto;
+       
+      }
+      .Tabs {
+        max-width: 100%;
+        width: 100%;
+        .TabBtns {
+          flex-direction: column;
+          text-align: center;
+          .tabButton {
+            padding: 8px 5px;
+            width: 100%;
+            font-family: "Segoe UI";
+
+            &:not(:last-child) {
+              margin-right: 0;
+            }
+            &.active{
+              background: #f9f8f4;
+            }
+          }
+        
+        }
+        .tabContent{
+          margin-top: 0;
+          padding-top: 20px;
+          border-top: 2px solid #f9f8f4;
+          .tabContentCont{
+            text-align: center;
+            p{
+              font-size: 14px;
+              line-height: 25px;
+              font-family: "Segoe UI";
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@media (max-width: 992px) {
+  .container {
+    max-width: 750px;
+  }
+}
+
+@media (max-width: 767px) {
+  .sectionTitle {
+    h2 {
+      font-size: 20px;
+    }
+  }
+  .workPhilosophySection {
+    margin: 20px 0;
+  }
+}

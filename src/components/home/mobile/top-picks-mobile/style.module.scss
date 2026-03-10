@@ -1,0 +1,127 @@
+.top-picks-mobile-section {
+    padding: 15px 10px 10px;
+    background: #fff;
+
+    .top-picks-content {
+        overflow: auto;
+        white-space: nowrap;
+        margin-right: -12px;
+
+        &::-webkit-scrollbar {
+            width: 0px;
+            height: 0px;
+            display: none;
+        }
+
+        &::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        &::-webkit-scrollbar-thumb {
+            background: transparent;
+        }
+    }
+
+    .top-picks-box {
+        text-align: center;
+    }
+
+    .top-pickshe-card {
+        text-align: center;
+        width: 30%;
+        display: inline-block;
+        margin: 0px 6px 15px 0;
+        vertical-align: top;
+        white-space: normal;
+
+        &:hover {
+            figure {
+                img {
+                    transform: scale(1.03);
+                }
+            }
+        }
+
+        figure {
+            display: block;
+            overflow: hidden;
+            position: relative;
+            margin-bottom: 5px;
+
+            &:before {
+                content: '';
+                display: block;
+                padding-top: 86%;
+            }
+
+            img {
+                position: absolute;
+                top: 0;
+                right: 0;
+                bottom: 0;
+                left: 0;
+                margin: 0 auto;
+                transform: scale(1);
+                transition: 0.3s all ease-in-out;
+            }
+        }
+
+        .category-name {
+            font-size: 13px;
+            line-height: 18px;
+            letter-spacing: 0.02em;
+            color: #333;
+            font-weight: normal;
+            font-family: "pangramregular";
+            text-transform: capitalize;
+            transition: 0.3s all ease-in-out;
+        }
+    }
+}
+
+@media screen and (max-width:1280px) {}
+
+@media screen and (max-width:1024px) {
+    .top-picks-mobile-section {
+        .top-pickshe-card {
+
+            figure {
+                &:before {
+                    padding-top: 80%;
+                }
+            }
+        }
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 992px) {
+    .top-picks-mobile-section {
+        .top-pickshe-card {
+            width: 17%;
+        }
+    }
+}
+
+@media screen and (max-width:767px) {
+    .top-picks-mobile-section {
+        .top-pickshe-card {
+            width: 28%;
+            margin: 0 6px 8px 0;
+
+            figure {
+                &:before {
+                    padding-top: 86%;
+                }
+
+                img {
+                    width: auto;
+                    height: auto;
+                }
+            }
+
+            .category-name {
+                font-size: 12px;
+            }
+        }
+    }
+}

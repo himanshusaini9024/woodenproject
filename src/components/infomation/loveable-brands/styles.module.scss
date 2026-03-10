@@ -1,0 +1,74 @@
+.loveableBrands {
+    padding-bottom: 20px;
+    padding-top: 30px;
+    margin-top: 20px;
+
+    .decorHeading {
+        margin-bottom: 20px;
+        text-align: center;
+
+        .title {
+            font-size: 28px;
+            line-height: 32px;
+            color: #333333;
+            letter-spacing: 0.5px;
+            font-weight: 400;
+            font-family: "pangrammedium";
+            margin: 0px 0px 2px;
+            text-transform: capitalize;
+        }
+
+        .sub-title {
+            font-size: 14px;
+            line-height: 20px;
+            font-family: "pangramregular";
+            color: #515151;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+            margin: 0px;
+        }
+    }
+
+    .brand-flex {
+        display: flex;
+        justify-content: center !important;
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+        margin-top: 15px;
+
+        a {
+            width: 18%;
+            display: inline-block;
+            margin: 0 5px 20px;
+        }
+
+        img {
+            max-width: 100%;
+        }
+    }
+}
+
+@media screen and (max-width:767px) {
+    .loveableBrands {
+        .decorHeading {
+            .title {
+                font-size: 20px;
+            }
+        }
+
+        .brand-flex {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-row-gap: 10px;
+
+            a {
+                width: 100%;
+
+                img {
+                    width: auto;
+                    height: auto;
+                }
+            }
+        }
+    }
+}

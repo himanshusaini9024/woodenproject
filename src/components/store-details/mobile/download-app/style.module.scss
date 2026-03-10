@@ -1,0 +1,14 @@
+.download-app-section{
+    .download-app-card{
+        display: block;
+         overflow: hidden;
+         width: 100%;
+        .download-app-img{
+            img{
+                width: 100%;
+                height: auto;
+            }
+        }
+    }
+}
+

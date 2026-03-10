@@ -1,0 +1,111 @@
+// career inner banner start
+.careerInnerBanner {
+    // images/career-banner1.png
+    background-image: url('/images/about/career-banner1.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+    height: 634px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .careerInnerBannerContent {
+        position: relative;
+        text-align: center;
+
+        img {
+            height: 411px;
+        }
+
+    }
+}
+
+// career inner banner end
+
+@media only screen and (max-width: 1366px) {
+    // career inner banner start    
+
+    .careerInnerBanner {
+        height: 580px;
+
+        .careerInnerBannerContent {
+            img {
+                height: 400px;
+            }
+        }
+    }
+
+    // career inner banner end   
+}
+
+@media only screen and (max-width: 1199px) {
+    // career inner banner start    
+
+    .careerInnerBanner {
+        height: 500px;
+
+        .careerInnerBannerContent {
+            img {
+                height: 320px;
+            }
+        }
+    }
+
+    // career inner banner end 
+
+}
+
+@media only screen and (max-width: 991px) {
+    // career inner banner start    
+
+    .careerInnerBanner {
+        height: 450px;
+
+        .careerInnerBannerContent {
+            img {
+                height: 280px;
+            }
+        }
+    }
+
+    // career inner banner end 
+
+
+}
+
+@media only screen and (max-width: 767px) {
+
+
+    // career inner banner start    
+
+    .careerInnerBanner {
+        height: 290px;
+        padding-top: 60px;
+
+        .careerInnerBannerContent {
+            img {
+                height: 168px;
+            }
+        }
+    }
+
+    // career inner banner end 
+}
+
+@media only screen and (max-width: 359px) {
+
+    // career banner start
+    .careerInnerBanner {
+        .careerInnerBannerContent {
+            img {
+                height: 135px;
+            }
+        }
+    }
+
+    // career banner end
+
+
+}

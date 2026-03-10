@@ -1,0 +1,868 @@
+.cust-reviews-section {
+  padding: 30px 0;
+
+  .heading-product {
+    p {
+      font-size: 1.3125rem;
+      line-height: 28px;
+      margin: 0 0 18px;
+      text-align: left;
+      color: #333;
+      font-family: 'pangrammedium';
+      text-transform: capitalize;
+      margin-bottom: 28px;
+    }
+
+  }
+
+  .flexSection {
+    display: flex;
+    justify-content: space-between;
+
+    .leftReviews {
+      width: 24%;
+      border-right: 1px solid #e5e5e5;
+      padding-right: 5%;
+      position: sticky;
+      height: 100%;
+      top: 80px;
+
+      .ratingsBox {
+        margin-bottom: 20px;
+
+        i {
+          color: #f9763a;
+          font-size: 21px;
+          margin-right: 5px;
+          display: inline-block;
+        }
+
+        span {
+          font-size: 20px;
+          // margin-left: 5px;
+          display: inline-block;
+          color: #333;
+          line-height: 22px;
+          font-family: 'pangrammedium';
+        }
+
+        p {
+          font-size: 14px;
+          color: #333;
+          padding: 4px 0 0;
+          font-family: "pangramregular";
+          line-height: 18px;
+        }
+      }
+
+      .side {
+        float: left;
+        width: 15%;
+        color: #707070;
+        white-space: nowrap;
+
+        i {
+          color: #707070;
+        }
+      }
+
+      .right {
+        text-align: right;
+        color: #515151;
+      }
+
+      .middle {
+        float: left;
+        width: 70%;
+        margin-top: 7px;
+      }
+
+      .bar-container {
+        width: 100%;
+        background-color: #f1f1f1;
+        text-align: center;
+        color: #fff;
+        border-radius: 10px;
+        overflow: hidden;
+        margin: 0px 2px;
+      }
+
+      .btnbx {
+        margin-top: 20px;
+        display: inline-block;
+        width: 100%;
+
+        .btnNew {
+          margin-top: 0px;
+        }
+      }
+    }
+
+    .rightReviews {
+      width: 70%;
+
+      .reviewimages {
+        margin-bottom: 25px;
+        border-bottom: 1px solid #e5e5e5;
+        padding-bottom: 20px;
+        color: #515151;
+
+        span {
+          display: block;
+          margin-bottom: 12px;
+          font-size: 15px;
+          font-family: 'pangrammedium';
+        }
+
+        .reviewImg {
+          display: flex;
+
+          .custimage {
+            width: 25%;
+            height: 170px;
+            display: inline-block;
+            margin-right: 8px;
+            background-size: cover !important;
+            background-position: center center !important;
+            cursor: pointer;
+            overflow: hidden;
+
+            &:last-child {
+              margin-right: 0px;
+              position: relative;
+            }
+          }
+
+          label {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            color: #fff;
+            text-align: center;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.5);
+          }
+        }
+      }
+
+      .MoreviewPopup {
+        padding: 15px;
+        width: 950px;
+        position: fixed;
+        left: 0;
+        right: 0;
+        margin: auto;
+        top: 0;
+        bottom: 0;
+        z-index: 1;
+        background: #fff;
+        height: 362px;
+        overflow: hidden;
+        display: none;
+        justify-content: space-between;
+        -webkit-box-pack: justify;
+      }
+
+      .custmReview {
+        li {
+          padding-bottom: 10px;
+          margin-bottom: 10px;
+          border-bottom: 1px solid #e5e5e5;
+        }
+
+        strong {
+          font-size: 15px;
+          font-family: 'pangrammedium';
+          line-height: normal;
+          color: #000;
+        }
+
+        p {
+          color: #707070;
+          line-height: 20px;
+          font-size: 14px;
+          font-family: "pangramregular";
+        }
+
+        .custm1 {
+          width: 25%;
+          height: 170px;
+          background-size: cover !important;
+          background-position: center center !important;
+          display: inline-block;
+          margin-right: 5px;
+          margin-top: 10px;
+          margin-bottom: 10px;
+          cursor: pointer;
+        }
+
+        .nameFlex {
+          color: #707070;
+          font-size: 13px;
+          line-height: normal;
+          display: flex;
+          justify-content: space-between;
+          flex-wrap: wrap;
+          margin-top: 10px;
+          font-family: "pangramregular";
+
+          label {
+            font-family: 'pangramregular';
+            color: #707070;
+            margin-left: 10px;
+          }
+
+          .checkmark {
+            position: relative;
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            background-color: #dfdfdf;
+            border-radius: 11px;
+            vertical-align: text-top;
+            margin-right: 5px;
+
+            &:after {
+              content: '';
+              display: block;
+              width: 5px;
+              height: 8px;
+              border: solid #707070;
+              border-width: 0 2px 2px 0;
+              -webkit-transform: rotate(45deg);
+              transform: rotate(45deg);
+              position: absolute;
+              left: 5px;
+              top: 3px;
+            }
+          }
+
+          .date {
+            font-family: 'robotolight';
+            font-size: 12px;
+            margin-left: 10px;
+          }
+
+          .helpBtn {
+            font-size: 14px;
+            border: 1px solid #e5e5e5;
+            padding: 5px 10px;
+            line-height: 16px;
+            border-radius: 20px;
+            display: inline-block;
+            cursor: pointer;
+
+            i {
+              &:before {
+                content: '\f164';
+                display: inline-block;
+                color: #707070;
+                font-size: 15px;
+              }
+            }
+
+            &:hover {
+              background: #E27A34;
+              border-color: #E27A34;
+              color: #fff;
+
+              i {
+                &:before {
+                  color: #fff;
+                }
+              }
+            }
+
+            &.active {
+              background: #E27A34;
+              border-color: #E27A34;
+              color: #fff;
+
+              i {
+                &:before {
+                  color: #fff;
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .custmreview-str {
+        svg {
+          width: 15px;
+        }
+      }
+    }
+  }
+
+  .read-review-btn {
+    text-align: right;
+  }
+
+  .readall-btn {
+    display: inline-block;
+    width: 185px;
+    margin-left: auto;
+    margin-top: 15px;
+    font-size: 15px;
+  }
+}
+
+.btnNew {
+  background-color: #333 !important;
+  border-color: #333 !important;
+  margin-top: 10px;
+  display: block;
+  color: #fff;
+  padding: 10px;
+  border-radius: 3px;
+  font-size: 16px;
+  line-height: normal;
+  font-family: "pangramregular";
+  position: relative;
+  text-align: center;
+  width: 100%;
+
+  &:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    opacity: 0;
+    background-color: rgba(255, 255, 255, 0.15);
+    transition: all 0.4s;
+    transform: scale(0.5, 1);
+  }
+
+  &:hover {
+    background-color: #333;
+    border-color: #333;
+
+    &:before {
+      opacity: 1;
+      transform: scale(1, 1);
+    }
+  }
+}
+
+.view-all-reviews {
+  display: none !important;
+  font-family: 'pangrammedium';
+  color: #333;
+  font-size: 0.9375rem;
+  display: block;
+  padding-top: 2px;
+  position: relative;
+  text-align: left;
+  width: 100%;
+
+  &:after {
+    content: '';
+    border-top: 2px solid #515151;
+    border-right: 2px solid #515151;
+    -webkit-transform: rotate(45deg);
+    transform: rotate(45deg);
+    display: inline-block;
+    position: absolute;
+    right: 10px;
+    top: 9px;
+    width: 10px;
+    height: 10px;
+  }
+}
+
+.emptyRevewBx {
+  padding: 40px;
+  text-align: center;
+  background: #f5f5f5;
+  margin: 30px auto;
+
+  .title {
+    font-size: 24px;
+  }
+
+  p {
+    margin: 5px 0 10px;
+    color: #515151;
+  }
+
+  .btnNew {
+    width: 207px;
+    margin: 0 auto;
+  }
+}
+
+.customer-reviews-modal {
+  background: #f5f5f5;
+  padding: 30px !important;
+
+  .heading-product {
+    display: none;
+  }
+
+  .flexSection {
+    .leftReviews {
+      .ratingsBox {
+        text-align: center;
+
+        span {
+          svg {
+            fill: #f9763a;
+            stroke: #f9763a;
+          }
+        }
+
+      }
+    }
+
+    .rightReviews {
+      .custmReview {
+        p {
+          font-size: 14px;
+          line-height: 20px;
+          color: #333;
+        }
+
+        .custmreview-str {
+          span {
+            svg {
+              fill: #e88616;
+              stroke: #e88616;
+              width: 14px;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .btnNew {
+    width: auto;
+    margin: auto;
+  }
+
+  .read-review-btn {
+    text-align: center;
+    margin-top: 20px;
+
+    .btnNew {
+      width: 185px;
+    }
+  }
+}
+
+
+
+
+@media (max-width: 1280px) {
+  .cust-reviews-section {
+    .heading-product {
+      p {
+        font-size: 1.125rem;
+        line-height: 21px;
+      }
+    }
+  }
+}
+
+@media (max-width: 991px) {
+  .cust-reviews-section {
+    .heading-product {
+      p {
+        font-size: 1.0625rem;
+        margin-bottom: 15px;
+      }
+    }
+
+    .flexSection {
+      .leftReviews {
+        width: 28%;
+        padding-right: 2%;
+      }
+
+      .rightReviews {
+        .reviewimages {
+          .reviewImg {
+            display: block;
+            white-space: nowrap;
+            overflow: auto;
+
+            &::-webkit-scrollbar {
+              width: 0px;
+              height: 0px;
+              display: none;
+            }
+
+            &::-webkit-scrollbar-track {
+              background: transparent;
+            }
+
+            &::-webkit-scrollbar-thumb {
+              background: transparent;
+            }
+
+            .custimage {
+              height: 145px;
+
+              img {
+                height: 100%;
+              }
+            }
+          }
+        }
+
+        .custmReview {
+          .custm1 {
+            height: 145px;
+
+            img {
+              height: 100%;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 767px) {
+
+  .view-all-reviews {
+    display: block !important;
+  }
+
+  .cust-reviews-section {
+    background: #fff;
+    margin: 10px auto;
+    padding: 20px 0px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: relative;
+
+    .readall-btn {
+      display: none;
+    }
+
+    .heading-product {
+      padding: 0 0 30px;
+
+      p {
+        font-size: 15px;
+        line-height: 20px;
+        margin-bottom: 0px;
+      }
+    }
+
+    .btnbx {
+      margin-top: 0px !important;
+      position: absolute;
+      right: 0px;
+      width: auto !important;
+      top: -50px;
+
+      .btnNew {
+        background: #515151;
+        border-color: #515151;
+        width: auto;
+        font-size: 14px;
+        padding: 7px 10px;
+        border-radius: 3px;
+        line-height: 19px;
+      }
+    }
+
+    .flexSection {
+      display: block;
+
+      .leftReviews {
+        width: 100%;
+        display: flex;
+        border-right: 0px;
+        padding-right: 0px;
+        justify-content: center;
+        align-items: center;
+        padding-bottom: 15px;
+        position: relative;
+        top: 0px;
+
+        .ratingsBox {
+          width: 30%;
+          text-align: center;
+          border-right: 1px solid #e8e8e8;
+          padding-right: 15px;
+
+          .ratings {
+            display: flex;
+            flex-flow: row-reverse;
+            align-items: center;
+            justify-content: flex-end;
+
+            .rating-no {
+              margin-right: 4px;
+            }
+          }
+
+          p {
+            font-size: 13px;
+            line-height: 17px;
+            margin-top: 5px;
+            color: #646464;
+            padding-top: 0px;
+            max-width: 100px;
+            margin-left: 0;
+            margin-right: auto;
+            text-align: left;
+          }
+
+          span {
+            font-size: 26px;
+            display: inline-block;
+          }
+
+          svg {
+            stroke: rgb(232, 134, 22);
+
+            path {
+              color: rgb(232, 134, 22);
+            }
+          }
+        }
+
+        .ratingbar {
+          width: 62%;
+          text-align: right;
+          padding-left: 25px;
+        }
+
+        .side {
+          text-align: center;
+          font-size: 13px;
+        }
+
+        .right {
+          text-align: right;
+        }
+      }
+
+      .rightReviews {
+        width: 100%;
+
+        .reviewimages {
+          border-bottom: 0px;
+          padding-bottom: 0px;
+          margin-bottom: 0px;
+
+          span {
+            font-size: 15px;
+            line-height: 17px;
+            margin-bottom: 0px;
+            text-align: left;
+            letter-spacing: 0.02em;
+          }
+
+          .reviewImg {
+            padding: 20px 0 10px;
+            border-bottom: 1px solid #e5e5e5;
+            margin-bottom: 30px;
+            margin-right: -12px;
+
+            .custimage {
+              margin-right: 10px;
+              height: 130px;
+              width: 150px;
+              min-width: 150px;
+            }
+          }
+        }
+
+        .custmReview {
+          strong {
+            font-size: 14px;
+            line-height: 18px;
+            letter-spacing: 0.02em;
+            margin-bottom: 5px;
+            display: block;
+          }
+
+          .right {
+            span {
+              svg {
+                width: 14px;
+                margin-right: 2px;
+                fill: #E27A34;
+                stroke: #E27A34;
+              }
+            }
+          }
+
+          p {
+            font-size: 13px;
+            line-height: 20px;
+            letter-spacing: 0.02em;
+          }
+
+          .boximg {
+            margin: 10px 0;
+            overflow-x: scroll;
+            overflow-y: hidden;
+            margin-right: -12px;
+            white-space: nowrap;
+
+            &::-webkit-scrollbar {
+              width: 0px;
+              height: 0px;
+            }
+
+            /* Track */
+            &::-webkit-scrollbar-track {
+              background: #f1f1f1;
+            }
+
+            /* Handle */
+            &::-webkit-scrollbar-thumb {
+              background: #f1f1f1;
+            }
+
+            .custm1 {
+              margin: 0px 10px 0px 0px;
+              height: 130px;
+              width: 150px;
+              min-width: 150px;
+            }
+          }
+
+          .nameFlex {
+            .date-mon {
+              padding-bottom: 6px;
+            }
+
+            .checkmark {
+              &:after {
+                border-color: #fff;
+              }
+            }
+
+            .helpBtn {
+              font-size: 13px;
+              color: #000;
+
+              i {
+                &:before {
+                  color: #000;
+                }
+              }
+
+              &:hover {
+                background: #26416e;
+                border-color: #26416e;
+                color: #fff;
+
+                i {
+                  &:before {
+                    color: #fff;
+                  }
+                }
+              }
+
+              &.active {
+                background: #26416e;
+                border-color: #26416e;
+                color: #fff;
+
+                i {
+                  &:before {
+                    color: #fff;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .customer-reviews-modal {
+    padding: 10px 0px 30px !important;
+    box-shadow: none;
+    background: #fff;
+
+    .flexSection {
+      .leftReviews {
+        .btnbx {
+          .btnNew {
+            display: none;
+          }
+        }
+
+        .ratingsBox {
+          svg path {
+            fill: rgb(232, 134, 22);
+            stroke: rgb(232, 134, 22);
+          }
+        }
+      }
+
+      .rightReviews {
+        .reviewimages {
+          text-align: center;
+        }
+
+        .custmReview {
+          .custmreview-str {
+            span {
+              svg {
+                fill: #E27A34;
+                stroke: #E27A34;
+              }
+            }
+          }
+
+        }
+      }
+    }
+
+    // .custmReview {
+    //   padding: 0px 10px;
+    // }
+
+    .read-review-btn {
+      display: flex;
+      justify-content: center;
+
+      .view-all-reviews {
+        text-align: center;
+        padding: 10px 32px 10px 32px;
+        background-color: #E57200;
+        width: 50%;
+        color: #fff;
+        border-radius: 46px;
+        margin-top: 8px;
+        white-space: nowrap;
+        position: relative;
+        font-size: 0px;
+        text-align: center;
+
+        &:after {
+          content: 'Load More';
+          border: 0px;
+          transform: none;
+          position: revert;
+          font-size: 14px;
+          height: auto;
+          width: auto;
+        }
+      }
+    }
+  }
+}

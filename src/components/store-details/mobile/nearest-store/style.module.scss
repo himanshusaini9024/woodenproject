@@ -1,0 +1,20 @@
+.nearest-store-section{
+    background: #fff;
+    border-top: 1px solid #e5e5e5;
+       border-bottom: 2px solid #e5e5e5;
+    padding: 25px 0px;
+    .nearest-store-card{
+        display: block;
+         overflow: hidden;
+         width: 100%;
+        .nearest-store-img{
+            img{
+                width: 100%;
+                height: auto;
+                transition: all .3s ease;
+                border-radius: 4px;
+            }
+        }
+    }
+}
+

@@ -1,0 +1,36 @@
+.cart-footer {
+    background: #fff;
+    position: fixed;
+    left: 0;
+    right: 0px;
+    bottom: 0;
+    width: 100%;
+    overflow: hidden;
+    padding: 15px 0;
+    overflow-x: 2;
+    border-top: 1px solid #e5e5e5;
+    .cart-footer-content{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+
+    }
+    .left{
+        span{
+            font-size: 14px;
+            color: #8b8b8b;
+            font-family: robotoregular;
+            line-height: 17px;
+            font-weight: 400;
+            display: inline-block;
+        }
+    }
+    .right {
+        img{
+            height: auto;
+            width: auto;
+        }
+    }
+}
+

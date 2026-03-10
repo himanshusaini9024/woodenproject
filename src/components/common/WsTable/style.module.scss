@@ -1,0 +1,29 @@
+
+.ws-table{
+    background: #f7f7f7;
+    text-align: center;
+    border-spacing: 0;
+    border-collapse: collapse;
+}
+.ws-table thead{
+    background: #ededed;
+}
+.ws-table thead th{
+    padding: 12px 0;
+    font-family: robotoregular;
+    font-weight: 400;
+    font-size: .875rem;
+}
+.ws-table tr{
+    border-bottom: 1px solid #ededed;
+}
+
+
+.ws-table td{
+    font-size: .8125rem;
+    padding: 13px 0;
+    &.noCost{
+        color: #e20000 !important;
+        font-size: 15px;
+    }
+}

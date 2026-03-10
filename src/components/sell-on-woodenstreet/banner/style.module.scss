@@ -1,0 +1,160 @@
+.sellon-banner-section {
+    .sellon-banner {
+        background: url('/images/sell-on-wooden/banner.jpg');
+
+        background-repeat: no-repeat;
+        box-sizing: border-box;
+        height: 420px;
+        background-size: cover;
+        margin-top: 0;
+        text-align: center;
+        color: #fff;
+        padding-top: 60px;
+        padding-left: 15px;
+        padding-right: 15px;
+
+        .wrapper {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .banner-box {
+            float: right;
+            padding-top: 60px;
+            box-sizing: border-box;
+
+            span {
+                border-bottom: 4px solid #e57200;
+                font-size: 1.25rem;
+                display: inline-block;
+                padding-bottom: 12px;
+                margin-bottom: 10px;
+                font-family: 'robotolight';
+            }
+
+            .heading {
+                font-size: 2.5rem;
+                line-height: normal;
+                font-family: 'robotomedium';
+                font-weight: 400;
+            }
+
+            p {
+                font-size: .9375rem;
+                padding: 5px 0;
+            }
+
+            .btn-selling {
+                background: #e57200;
+                font-size: .9375rem;
+                margin-top: 20px;
+                color: #fff;
+                display: inline-block;
+                padding: 12px 40px;
+                -moz-border-radius: 3px;
+                -webkit-border-radius: 3px;
+                -khtml-border-radius: 3px;
+                border-radius: 3px;
+                box-sizing: border-box;
+
+                &:hover {
+                    background: #cb661d;
+                }
+            }
+        }
+    }
+
+}
+
+
+.sellon-banner-mobile {
+    display: none;
+}
+
+
+// Banner Mobile =========================
+@media (max-width:991px) {
+    .sellon-banner-section {
+        .sellon-banner {
+            padding: 40px 10px 25px;
+            height: auto;
+
+            .banner-box {
+                float: none;
+                max-width: 687px;
+                margin-left: auto;
+                padding-top: 0px;
+
+                .heading {
+                    margin: 0px;
+                    font-size: 22px;
+                    line-height: 26px;
+                }
+
+                p {
+                    font-size: 12px;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width:767px) {
+
+    .sellon-banner-section {
+        display: none;
+    }
+
+    .sellon-banner-mobile {
+        display: block;
+        background: url('/images/sell-on-wooden/top-banner.jpg');
+        padding: 35px 10px 30px;
+        text-align: center;
+        color: #fff;
+        background-repeat: no-repeat;
+        background-size: cover;
+
+        .sellon-banner {
+            .banner-box {
+                span {
+                    text-decoration: underline;
+                    font-family: 'pangramregular';
+                }
+
+                .heading {
+                    font-size: 1.875rem;
+                    font-family: 'robotobold';
+                    margin: 0;
+                    padding-top: 5px;
+                }
+
+                p {
+                    font-size: 14px;
+                    line-height: 18px;
+                    letter-spacing: 0.02em;
+                    font-family: 'robotoregular';
+                }
+
+                .btn-selling {
+                    background: #f4611e;
+                    padding: 10px 0;
+                    margin: 18px auto 0;
+                    display: block;
+                    width: 160px;
+                    text-align: center;
+                    color: #fff;
+                    border-radius: 3px;
+                    text-transform: uppercase;
+                    font-family: 'robotomedium';
+                    background-image: linear-gradient(to right, #f0931a 0%, #fe5430 41%, #f0931a 100%);
+                    background-size: 200% auto;
+                    box-sizing: border-box;
+
+                    &:hover {
+                        background: #cb661d;
+                    }
+                }
+            }
+        }
+    }
+}

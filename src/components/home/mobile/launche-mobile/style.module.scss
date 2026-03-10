@@ -1,0 +1,118 @@
+.launchesmobsection{
+  padding: 30px 10px 25px;
+  background-color: #f2f7ff;
+  overflow: hidden;
+
+  .launchesmobheading{
+    text-align: center;
+    margin-bottom: 20px;
+    h2{
+        font-size: 23px;
+        line-height: 26px;
+        color: #333333;
+        font-weight: 800;
+        font-family: "Abhay-Libre Extra Bold";
+        text-transform: capitalize;
+        margin: 0px;
+    }
+    p{
+        font-size: 12px;
+        line-height: 16px;
+        font-family: "pangramregular";
+        color: #646464;
+        font-weight: 400;
+        letter-spacing: 0.03em;
+        margin: 0px;
+    }
+
+}
+    .launchesmobcontent{
+        overflow: auto;
+       white-space: nowrap;
+       margin-right: -10px;
+       &::-webkit-scrollbar {
+        width: 0px;
+        height: 0px;
+        display: none;
+      }
+      
+      &::-webkit-scrollbar-track {
+        background: transparent; 
+      }
+      &::-webkit-scrollbar-thumb {
+        background: transparent; 
+      }
+    }
+    .launchesmobcard{
+        display: inline-grid;
+        width: 56%;
+        margin-right: 10px;
+        margin-bottom: 15px;
+        .shoproomimg{
+            position: relative;
+            overflow: hidden;
+            img{
+                width: 100%;
+                height: auto;
+                border-radius: 3px;
+            }
+
+        }
+        .shoproomtext{
+            padding: 4px 0px 0px;
+            .categoryname{
+                font-size: 12px;
+                line-height: 15px;
+                color: #E27A34;
+                font-weight: 400;
+                font-family: "pangramregular";
+                text-transform: uppercase;
+                letter-spacing: 0.03em;
+                margin: 0px;
+                transition: 0.3s all ease-in-out;
+                white-space: normal;
+            }
+            h4{
+                font-size: 14px;
+                line-height: 17px;
+                color: #333333;
+                font-weight: 500;
+                margin: 0px 0px 3px;
+                white-space: normal;
+                font-family: "pangrammedium";
+            }
+        }
+        .bestbtnimg{
+            position: absolute;
+            left: 4px;
+            top: 4px;
+            background-color: #4CAF4F;
+            padding: 2px 10px ;
+            font-size: 11px;
+            line-height: 18px;
+            font-weight: 500;
+            color: #fff;
+            text-transform: capitalize;
+            border-radius: 3px;
+        }
+    }
+    .viewmorebtndiv{
+        text-align: center;
+        margin-top: 5px;
+    }
+}
+@media(max-width:320px){
+    .launchesmobsection{
+        .launchesmobheading{
+            margin-bottom: 12px;
+            h2{
+                        font-size: 22px;
+        line-height: 25px;
+            }
+        }
+        .launchesmobcontent{
+            margin-right: 0px;
+        }
+    }
+}
+

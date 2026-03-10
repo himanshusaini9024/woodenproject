@@ -1,0 +1,1316 @@
+.hide {
+    display: none;
+}
+
+/*Fashion Website*/
+/*//Border Radius
+  @mixin border-radius($border-radius){
+      -moz-border-radius: $border-radius;
+      -webkit-border-radius: $border-radius;
+      -khtml-border-radius: $border-radius;
+      border-radius: $border-radius;
+  }*/
+/*@function calculateRem($size) {
+    $remSize: $size / 16px;
+    @return $remSize * 1rem;
+  }
+  
+  @mixin font-size($size) {
+    font-size: calculateRem($size);
+  } */
+/*@mixin placeholder {
+      &.placeholder { @content }
+      &:-moz-placeholder { @content }
+      &::-moz-placeholder{@content}
+      &:-ms-input-placeholder{@content}
+      &::-webkit-input-placeholder { @content }
+  }*/
+/*@mixin size($width, $height: $width){ 
+      width: $width;
+      height: $height;  
+  }*/
+/*
+  //Keyframes auto smooth animated arrow
+  @include keyframes(bounce) {
+      0%, 20%, 50%, 80%, 100% {
+      @include transform(translateY(0));
+    }
+      40% {
+      @include transform(translateY(-30px));
+    }
+      60% {
+      @include transform(translateY(-15px));
+    }
+  }*/
+.noscroll {
+    overflow: hidden;
+}
+
+.figure,
+.workspace-slider figure,
+.bannerSlider figure,
+.Ws-workspace .wrokspace-list .single-box figure,
+.workstation-banner .rightBanner figure,
+.workstation-banner .MainSlider figure {
+    position: relative;
+    overflow: hidden;
+}
+
+.figure::before,
+.workspace-slider figure::before,
+.bannerSlider figure::before,
+.Ws-workspace .wrokspace-list .single-box figure::before,
+.workstation-banner .rightBanner figure::before,
+.workstation-banner .MainSlider figure::before {
+    content: "";
+    padding-top: 100%;
+    display: block;
+}
+
+.figure img,
+.workspace-slider figure img,
+.bannerSlider figure img,
+.Ws-workspace .wrokspace-list .single-box figure img,
+.workstation-banner .rightBanner figure img,
+.workstation-banner .MainSlider figure img {
+    position: absolute;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+    -webkit-transition: 0.3s all ease-in-out;
+    transition: 0.3s all ease-in-out;
+    right: 0;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    width: auto;
+    mix-blend-mode: darken;
+}
+
+.workstation-banner .Topsection {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -ms-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+}
+
+.workstation-banner .MainSlider {
+    width: 73%;
+    margin: 0 auto;
+    margin-right: 10px;
+}
+
+.workstation-banner .MainSlider figure:before {
+    padding-top: 49% !important;
+}
+
+.workstation-banner .MainSlider .slick-track {
+    overflow: hidden;
+}
+
+.workstation-banner .MainSlider .slick-arrow {
+    background: rgba(255, 255, 255, 0.631372549);
+    width: 30px;
+    height: 30px;
+}
+
+.workstation-banner .MainSlider .slick-prev {
+    left: 0;
+    z-index: 1;
+}
+
+.workstation-banner .MainSlider .slick-next {
+    right: 0;
+}
+
+.workstation-banner .MainSlider .slick-prev:before,
+.workstation-banner .MainSlider .slick-next:before {
+    font-size: 16px;
+    color: #333333;
+}
+
+.workstation-banner .MainSlider a {
+    display: inline-block;
+}
+
+.workstation-banner .rightBanner {
+    width: 26%;
+}
+
+.workstation-banner .rightBanner figure {
+    margin: 0;
+}
+
+.workstation-banner .rightBanner figure:before {
+    padding-top: 137% !important;
+}
+
+.headingflex {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+}
+
+.headingflex .title {
+    line-height: 26px;
+    text-align: left;
+    letter-spacing: 0.02em;
+    text-transform: capitalize;
+}
+
+.headingflex .title .subtitle {
+    font-size: 15px;
+    line-height: 21px;
+}
+
+.headingflex h1,
+.headingflex h2,
+.headingflex h3,
+.headingflex h4,
+.headingflex h5 {
+    margin: 0;
+}
+
+.headingflex .view-link {
+    color: #333333;
+    font-family: "pangrammedium";
+    padding: 10px 0 0;
+    font-size: 15px;
+    display: block;
+}
+
+.headingflex .view-link svg {
+    vertical-align: sub;
+    margin-left: 3px;
+}
+
+.common-btn {
+    color: #fff;
+    background: #F3601E;
+    font-size: 1.0625rem;
+    line-height: 23px;
+    text-transform: uppercase;
+    padding: 8px 38px;
+    border-radius: 50px;
+    display: inline-block;
+    border: 2px solid transparent;
+    -webkit-transition: 0.3s all ease-in-out;
+    transition: 0.3s all ease-in-out;
+    font-family: "pangrammedium";
+    letter-spacing: 0.03em;
+}
+
+.common-btn:hover {
+    border: 2px solid #F3601E;
+    color: #F3601E;
+    background: #fff;
+}
+
+.common-btn.loadr {
+    position: relative;
+}
+
+.common-btn.loadr:after {
+    content: "";
+    display: inline-block;
+    border: 3px solid #f5f5f5;
+    border-top: 3px solid #F3601E;
+    border-radius: 50%;
+    width: 12px;
+    height: 12px;
+    vertical-align: bottom;
+    margin-left: 6px;
+    -webkit-animation: spin 2s linear infinite;
+    animation: spin 2s linear infinite;
+    vertical-align: sub;
+}
+
+@-webkit-keyframes spin {
+    0% {
+        -webkit-transform: rotate(0deg);
+        transform: rotate(0deg);
+    }
+
+    100% {
+        -webkit-transform: rotate(360deg);
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes spin {
+    0% {
+        -webkit-transform: rotate(0deg);
+        transform: rotate(0deg);
+    }
+
+    100% {
+        -webkit-transform: rotate(360deg);
+        transform: rotate(360deg);
+    }
+}
+
+.common-space {
+    margin: 25px auto !important;
+    padding: 35px 0;
+}
+
+.title {
+    font-size: 1.375rem;
+    line-height: 30px;
+    color: #333333;
+    font-family: "pangrammedium";
+    letter-spacing: 0.03em;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.title .subtitle {
+    font-size: 1.125rem;
+    line-height: 23px;
+    color: #333333;
+    font-family: "pangramregular";
+    display: block;
+}
+
+.Ws-workspace .more-content {
+    position: relative;
+    height: 22px;
+    max-width: 880px;
+    margin: 0px auto 20px;
+    text-align: center;
+    overflow: hidden;
+    font-size: 0.875rem;
+    line-height: 20px;
+    color: #646464;
+    font-family: "pangramregular";
+    letter-spacing: 0.02em;
+}
+
+.Ws-workspace .more-content b,
+.Ws-workspace .more-content strong,
+.Ws-workspace .more-content a {
+    font-family: "pangrammedium";
+    color: #333333;
+}
+
+.Ws-workspace .more-content.show {
+    height: auto;
+}
+
+.Ws-workspace .more-content.show .show-more {
+    position: unset;
+}
+
+.Ws-workspace .more-content.show .show-more::before {
+    content: "-";
+    line-height: 20px;
+}
+
+.Ws-workspace .more-content .show-more {
+    bottom: 0px;
+    right: 0px;
+    cursor: pointer;
+    color: #E57200;
+    padding-left: 10px;
+    background: #fff;
+    position: absolute;
+}
+
+.Ws-workspace .more-content .show-more:before {
+    content: "+";
+    font-size: 24px;
+}
+
+.Ws-workspace .wrokspace-list {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    text-align: left;
+}
+
+.Ws-workspace .wrokspace-list .single-box {
+    width: 24%;
+    margin: 0 0 35px;
+    display: block;
+}
+
+.Ws-workspace .wrokspace-list .single-box figure:before {
+    padding-top: 76%;
+}
+
+.Ws-workspace .wrokspace-list .single-box img {
+    -webkit-transition: 0.3s all ease-in-out;
+    transition: 0.3s all ease-in-out;
+}
+
+.Ws-workspace .wrokspace-list .single-box:hover img {
+    -webkit-filter: brightness(0.8);
+    filter: brightness(0.8);
+}
+
+.Ws-workspace figure {
+    margin-bottom: 6px;
+}
+
+.Ws-workspace figure img {
+    border-radius: 2px;
+}
+
+.Ws-workspace .name {
+    font-size: 1.0625rem;
+    line-height: 22px;
+    color: #333333;
+    font-family: "pangramregular";
+    letter-spacing: 0.03em;
+    text-transform: capitalize;
+}
+
+.Ws-workspace .price {
+    font-size: 0.875rem;
+    line-height: 20px;
+    letter-spacing: 0.03em;
+    color: #333333;
+    padding: 3px 0 0;
+    display: inline-block;
+    font-family: "pangramregular";
+}
+
+.Ws-workspace .price b {
+    font-family: "pangrammedium";
+    font-weight: normal;
+}
+
+.talk-designer-form {
+    background: #fff;
+    padding: 25px;
+    -webkit-box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+    width: 30%;
+}
+
+.talk-designer-form .title {
+    margin-bottom: 15px;
+    line-height: 28px;
+    letter-spacing: 0.01em;
+}
+
+.talk-designer-form .title small {
+    border-bottom: 1px solid #dddddd;
+    display: block;
+    width: 30%;
+    margin: 0 auto;
+    padding-top: 10px;
+}
+
+.talk-designer-form .field {
+    margin-bottom: 15px;
+}
+
+.talk-designer-form .field .field__input {
+    border-color: #dedede;
+    height: 50px;
+}
+
+.talk-designer-form .font-14 {
+    font-size: 0.8125rem;
+    color: #707070;
+}
+
+.talk-designer-form .consultation-btn {
+    font-size: 1.0625rem;
+    padding: 10px 12px;
+    display: block;
+    text-align: center;
+}
+
+.talk-designer-popup {
+    position: relative;
+}
+
+.talk-designer-popup .close-popup {
+    text-align: right;
+    cursor: pointer;
+}
+
+.talk-designer-popup .inner-wrpr {
+    display: -ms-grid;
+    display: grid;
+    -ms-grid-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    background: #fff;
+}
+
+.talk-designer-popup .inner-wrpr .talk-designer-form {
+    width: auto;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+
+.talk-designer-popup .inner-wrpr .talk-designer-form .common-btn {
+    display: block;
+    text-align: center;
+    margin-top: 30px;
+    border-radius: 0;
+}
+
+.talk-designer-popup .inner-wrpr .talk-designer-form .common-btn:hover {
+    background-color: #ff6f3c;
+    color: #fff;
+    border-color: #ff6f3c;
+}
+
+.talk-designer-popup .inner-wrpr .left {
+    width: 412px;
+}
+
+.talk-designer-popup .inner-wrpr .left img {
+    display: block;
+}
+
+.workplace-planning {
+    background: url("../images/office-furniture/workplace-design.jpg") no-repeat;
+    background-size: cover;
+    padding: 50px 0;
+}
+
+.workplace-planning .container-fluid {
+    max-width: 90%;
+}
+
+.workplace-planning .title {
+    text-align: left;
+    font-size: 2.25rem;
+    line-height: 45px;
+    margin-bottom: 20px;
+}
+
+.workplace-planning .title .subtitle {
+    font-size: 15px;
+    line-height: 20px;
+    margin: 10px 0 0;
+}
+
+.workplace-planning .common-btn {
+    padding: 8px 18px;
+    font-size: 17px;
+    text-transform: capitalize;
+}
+
+.rectangle figure img {
+    height: 100%;
+}
+
+.top-selling,
+.sliderSection {
+    position: relative;
+}
+
+.top-selling.no-bg::before,
+.sliderSection.no-bg::before {
+    display: none;
+}
+
+.top-selling:before,
+.sliderSection:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 45%;
+    background: #F1F9F9;
+}
+
+.top-selling .workspace-box,
+.sliderSection .workspace-box {
+    display: block;
+    margin: 0 7px;
+    color: #333333;
+    font-family: "pangramregular";
+}
+
+.top-selling .workspace-box:hover img,
+.sliderSection .workspace-box:hover img {
+    -webkit-transform: scale(1.04);
+    transform: scale(1.04);
+}
+
+.top-selling .workspace-box .name,
+.sliderSection .workspace-box .name {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 95%;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.02em;
+}
+
+.top-selling .workspace-box .price,
+.sliderSection .workspace-box .price {
+    font-size: 14px;
+    margin: 4px 0 0;
+    letter-spacing: 0.02em;
+    font-family: "pangrammedium";
+}
+
+.top-selling .workspace-box .price .offprice,
+.sliderSection .workspace-box .price .offprice {
+    margin: 0 4px;
+    color: #646464;
+    font-size: 13px;
+    font-family: "pangramregular";
+    text-transform: uppercase;
+}
+
+.top-selling .discount-tag,
+.sliderSection .discount-tag {
+    font-size: 0.8125rem;
+    font-family: "pangrammedium";
+    color: #4CAF4F;
+}
+
+.sliderSection figure:before {
+    padding-top: 69%;
+}
+
+.sliderSection:before {
+    display: none;
+}
+
+.emi-banner {
+    background: #f5f5f5;
+    padding: 30px 0;
+    text-align: center;
+    position: relative;
+}
+
+.emi-banner img {
+    padding: 0 30px;
+    max-width: 490px;
+    vertical-align: middle;
+    margin: 0 auto;
+}
+
+.emi-banner small {
+    border: 1px solid #eee;
+    height: 90px;
+    display: inline-block;
+    position: absolute;
+    top: 25px;
+    bottom: 0;
+}
+
+.mb-view {
+    display: none;
+}
+
+.workspace-slider .slick-next,
+.workspace-slider .slick-prev,
+.bannerSlider .slick-next,
+.bannerSlider .slick-prev {
+    width: 35px;
+    height: 35px;
+    background: #fff;
+    top: 44%;
+}
+
+.workspace-slider .slick-prev,
+.bannerSlider .slick-prev {
+    left: 6px;
+    z-index: 1;
+}
+
+.workspace-slider .slick-next,
+.bannerSlider .slick-next {
+    right: 6px;
+}
+
+.workspace-slider figure,
+.bannerSlider figure {
+    background: #f5f5f5;
+    margin-bottom: 6px;
+}
+
+.NewArrivals {
+    position: relative;
+}
+
+.NewArrivals:before {
+    position: absolute;
+    content: "";
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 45%;
+    background: #F1F9F9;
+}
+
+.NewArrivals span {
+    display: block;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    width: 90%;
+    font-family: "pangramregular";
+    font-size: 15px;
+    line-height: 20px;
+    color: #333333;
+    letter-spacing: 0.02em;
+}
+
+.NewArrivals p {
+    color: #333333;
+}
+
+.NewArrivals p strike {
+    font-size: 0.875rem;
+    margin: 0 3px;
+}
+
+.NewArrivals .container-1200 {
+    max-width: 96%;
+}
+
+.NewArrivals label {
+    font-family: "pangrammedium";
+}
+
+.bannerSlider a {
+    margin-right: 10px;
+    display: inline-block;
+}
+
+.bannerSlider figure:before {
+    padding-top: 150%;
+}
+
+@media only screen and (min-width: 1400px) and (max-width: 1550px) {
+    .workstation-banner {
+        height: 500px;
+    }
+}
+
+@media screen and (max-width: 1366px) {
+    .workstation-banner {
+        height: 470px;
+    }
+
+    .Ws-workspace {
+        padding: 20px 0;
+    }
+}
+
+@media screen and (max-width: 1280px) {
+    .workstation-banner {
+        height: 442px;
+    }
+
+    .workstation-banner .heading {
+        font-size: 26px;
+        line-height: 36px;
+    }
+
+    .workstation-banner .heading .subheading {
+        font-size: 16px;
+        line-height: 20px;
+    }
+
+    .common-space {
+        padding: 20px 0;
+    }
+
+    .common-btn {
+        font-size: 17px;
+        line-height: 20px;
+        padding: 8px 30px;
+    }
+
+    .title {
+        font-size: 20px;
+        line-height: 26px;
+        letter-spacing: 0.02em;
+    }
+
+    .title .subtitle {
+        font-size: 16px;
+        line-height: 20px;
+    }
+
+    .Ws-workspace .wrokspace-list .single-box {
+        margin: 0 0 28px;
+    }
+
+    .Ws-workspace .name {
+        font-size: 16px;
+        line-height: 20px;
+    }
+
+    .workspace-slider .slick-next {
+        right: 2px;
+    }
+
+    .headingflex .title .subtitle {
+        font-size: 14px;
+        line-height: 18px;
+        color: #646464;
+    }
+
+    .headingflex .view-link svg {
+        vertical-align: sub !important;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .common-space {
+        margin: 10px auto !important;
+    }
+
+    .workstation-banner {
+        height: 355px;
+    }
+
+    .Ws-workspace .name {
+        font-size: 15px;
+    }
+
+    .Ws-workspace .price {
+        padding: 0;
+    }
+
+    .talk-designer-popup .inner-wrpr {
+        width: 700px;
+    }
+
+    .talk-designer-popup .inner-wrpr .left {
+        background: url(../images/office-furniture/banner-form.jpg) no-repeat;
+        background-size: cover;
+    }
+
+    .talk-designer-popup .inner-wrpr .left img {
+        display: none;
+    }
+
+    .talk-designer-popup .inner-wrpr .talk-designer-form {
+        width: 100%;
+    }
+
+    .talk-designer-popup .inner-wrpr .talk-designer-form .title {
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+
+    .workplace-planning {
+        padding: 35px 0;
+    }
+
+    .workplace-planning .title {
+        font-size: 28px;
+        line-height: 32px;
+    }
+
+    .slick-dots {
+        text-align: center;
+        margin: 10px auto 0;
+    }
+
+    .slick-dots li.slick-active button:before {
+        background: #F3601E;
+    }
+
+    .slick-dots li button:before {
+        background: #8B8B8B;
+        border-radius: 100%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .workstation-banner {
+        height: 267px;
+    }
+
+    .workstation-banner .heading {
+        font-size: 22px;
+        line-height: 31px;
+    }
+
+    .workstation-banner .heading .subheading {
+        font-size: 15px;
+        line-height: 18px;
+    }
+
+    .common-btn {
+        font-size: 15px !important;
+        line-height: 18px;
+    }
+
+    .title {
+        font-size: 20px !important;
+        line-height: 26px;
+    }
+
+    .title .subtitle {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .Ws-workspace .wrokspace-list .single-box {
+        width: 48%;
+        margin: 0 auto 20px;
+    }
+
+    .workplace-planning .title {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .emi-banner {
+        padding: 20px 0;
+    }
+
+    .emi-banner img {
+        padding: 0 15px;
+        max-width: 330px;
+        display: inline-block;
+    }
+
+    .emi-banner small {
+        height: 40px;
+        top: 20px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .gray-bg {
+        background: #fff;
+    }
+
+    .main-slider figure {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .main-slider figure::before {
+        content: "";
+        display: block;
+        padding-top: 78%;
+    }
+
+    .main-slider figure img {
+        display: block;
+        margin: auto;
+        position: absolute;
+        top: 0;
+        right: 0;
+        left: 0;
+        bottom: 0;
+    }
+
+    .main-slider .carousel__nav {
+        display: none;
+    }
+
+    .main-slider .carousel__slide {
+        display: inline-block;
+    }
+
+    .title {
+        font-size: 18px !important;
+        line-height: 23px;
+        margin-bottom: 20px;
+    }
+
+    .title h2,
+    .title h1,
+    .title h3,
+    .title h4,
+    .title h5 {
+        margin: 0;
+    }
+
+    .title .subtitle {
+        font-size: 13px !important;
+    }
+
+    .workstation-banner {
+        padding: 30px 10px 210px;
+        background-position: 87%;
+    }
+
+    .workstation-banner .heading {
+        font-family: "pangrammedium";
+        text-align: left;
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    .workstation-banner .heading .subheading {
+        font-family: "pangramregular";
+        font-size: 14px;
+    }
+
+    .workstation-banner .common-btn {
+        display: block;
+        max-width: 145px;
+        padding: 8px 10px;
+    }
+
+    .common-space {
+        margin: 0 auto !important;
+        padding: 25px 10px;
+    }
+
+    .talk-designer-popup {
+        position: fixed;
+        right: 0;
+        left: 0;
+        bottom: 0;
+    }
+
+    .talk-designer-popup .close-popup {
+        position: absolute;
+        right: 8px;
+        top: 8px;
+        padding: 5px;
+    }
+
+    .talk-designer-popup .close-popup svg path {
+        fill: #333333;
+    }
+
+    .talk-designer-popup .left {
+        display: none;
+    }
+
+    .talk-designer-popup .inner-wrpr {
+        display: block;
+        width: auto;
+        padding: 0;
+    }
+
+    .talk-designer-popup .inner-wrpr .talk-designer-form {
+        padding: 35px 20px 20px;
+    }
+
+    .talk-designer-popup .inner-wrpr .talk-designer-form .common-btn {
+        margin-top: 20px;
+        line-height: 20px;
+        border-radius: 3px;
+    }
+
+    .talk-designer-popup .inner-wrpr .talk-designer-form .font-14 {
+        line-height: 18px;
+        margin-top: 2px;
+        font-family: "pangramregular";
+    }
+
+    .talk-designer-popup .inner-wrpr .talk-designer-form .title {
+        line-height: 20px;
+    }
+
+    .talk-designer-popup .inner-wrpr .talk-designer-form .title small {
+        display: none;
+    }
+
+    .talk-designer-popup .inner-wrpr .talk-designer-form .field .field__input {
+        height: 45px;
+    }
+
+    .NewArrivals .container-1200 {
+        max-width: 100%;
+    }
+
+    .NewArrivals {
+        margin-right: -10px;
+        margin-top: 10px;
+    }
+
+    .NewArrivals::before {
+        display: none;
+    }
+
+    .NewArrivals .headingType {
+        margin-bottom: 20px;
+        text-transform: capitalize;
+    }
+
+    .NewArrivals span {
+        font-size: 0.875rem;
+    }
+
+    .NewArrivals p {
+        font-size: 14px;
+        margin-top: 3px;
+        color: #333333;
+        font-family: "pangramregular";
+    }
+
+    .NewArrivals p strike {
+        color: #646464;
+        font-size: 0.8125rem;
+    }
+
+    .Ws-workspace .more-content {
+        font-size: 0.78125rem;
+    }
+
+    .Ws-workspace .name {
+        font-size: 0.8125rem;
+        line-height: 18px;
+        letter-spacing: 0.01em;
+        font-family: "pangrammedium";
+    }
+
+    .Ws-workspace .price {
+        font-size: 0.8125rem;
+        line-height: 18px;
+        color: #515151;
+        letter-spacing: 0.01em;
+    }
+
+    .Ws-workspace .more-content b,
+    .Ws-workspace .more-content strong,
+    .Ws-workspace .more-content a {
+        font-weight: normal;
+    }
+
+    .Ws-workspace .wrokspace-list .single-box:nth-last-child(-n+2) {
+        margin-bottom: 0;
+    }
+
+    .thanku-success-msg {
+        background: #fff;
+        position: relative;
+    }
+
+    .thanku-success-msg .swpmodal-close {
+        position: absolute;
+        right: 10px;
+        top: 0px;
+        font-size: 1.5rem;
+        cursor: pointer;
+        padding: 0;
+        background: none;
+        color: #000;
+    }
+
+    .mb-view {
+        text-align: center;
+        margin: 25px auto 0;
+        display: block;
+    }
+
+    .mb-view .view-link {
+        display: inline-block;
+        color: #fff;
+        background: #F3601E;
+        padding: 8px 20px;
+        border-radius: 3px;
+        font-size: 0.875rem;
+        font-family: "pangramregular";
+    }
+
+    .mb-view .view-link svg {
+        vertical-align: sub;
+    }
+
+    .mb-view .view-link svg path {
+        stroke: #fff;
+    }
+
+    .workplace-planning {
+        background-position: 10%;
+    }
+
+    .workplace-planning .title {
+        text-align: center;
+        font-size: 24px !important;
+    }
+
+    .workplace-planning .title .subtitle {
+        font-size: 14px !important;
+    }
+
+    .workplace-planning .title .subtitle br {
+        display: none;
+    }
+
+    .workplace-planning .common-btn {
+        display: block;
+        text-align: center;
+        max-width: 220px;
+        margin: 0 auto;
+    }
+
+    .top-selling::before {
+        display: none;
+    }
+
+    .top-selling.mb-flow {
+        background: #f5f5f5;
+    }
+
+    .top-selling.mb-flow .workspace-slider.office-chair li {
+        margin-right: 10px;
+        width: 65%;
+    }
+
+    .top-selling.mb-flow .workspace-slider.office-chair li a {
+        width: 100%;
+    }
+
+    .top-selling .workspace-slider {
+        display: block;
+        white-space: nowrap;
+        overflow: auto;
+        margin-right: -10px;
+    }
+
+    .top-selling .workspace-slider::-webkit-scrollbar {
+        display: none;
+    }
+
+    .top-selling .workspace-slider li {
+        display: inline-block;
+        width: 75%;
+    }
+
+    .top-selling .workspace-slider li .name {
+        font-size: 0.8125rem;
+        line-height: 18px;
+        letter-spacing: 0.01em;
+    }
+
+    .top-selling .workspace-slider li .price {
+        font-size: 0.8125rem;
+        margin: 2px 0 0;
+        letter-spacing: 0;
+        font-family: "pangrammedium";
+    }
+
+    .top-selling .workspace-slider li .price .offprice {
+        font-size: 0.75rem;
+    }
+
+    .emi-banner {
+        background: #fff;
+        border-bottom: 1px solid #e5e5e5;
+    }
+
+    .emi-banner small {
+        display: none;
+    }
+
+    .emi-banner img {
+        padding: 0 10px;
+        max-width: 100%;
+    }
+
+    .emi-banner img:last-child {
+        display: none;
+    }
+
+    .sliderSection .workspace-box,
+    .top-selling .workspace-box {
+        margin: 0 10px 15px 0px;
+        display: inline-block;
+        width: 56%;
+    }
+
+    .sliderSection .workspace-box figure:before,
+    .top-selling .workspace-box figure:before {
+        padding-top: 86%;
+    }
+
+    .sliderSection .workspace-box .price,
+    .top-selling .workspace-box .price {
+        font-size: 0.8125rem;
+        margin: 2px 0 0;
+    }
+
+    .sliderSection .workspace-box .price .offprice,
+    .sliderSection .workspace-box .price .discount-tag,
+    .top-selling .workspace-box .price .offprice,
+    .top-selling .workspace-box .price .discount-tag {
+        font-size: 0.75rem;
+    }
+
+    .sliderSection .discount-tag,
+    .top-selling .discount-tag {
+        font-size: 0.75rem;
+    }
+
+    .bannerSlider {
+        display: block;
+        white-space: nowrap;
+        overflow: auto;
+        background: #fff;
+    }
+
+    .bannerSlider::-webkit-scrollbar {
+        display: none;
+    }
+
+    .bannerSlider a {
+        width: 75%;
+    }
+}
+
+.hide {
+    display: none;
+}
+
+/*Fashion Website*/
+/*//Border Radius
+  @mixin border-radius($border-radius){
+      -moz-border-radius: $border-radius;
+      -webkit-border-radius: $border-radius;
+      -khtml-border-radius: $border-radius;
+      border-radius: $border-radius;
+  }*/
+/*@function calculateRem($size) {
+    $remSize: $size / 16px;
+    @return $remSize * 1rem;
+  }
+  
+  @mixin font-size($size) {
+    font-size: calculateRem($size);
+  } */
+/*@mixin placeholder {
+      &.placeholder { @content }
+      &:-moz-placeholder { @content }
+      &::-moz-placeholder{@content}
+      &:-ms-input-placeholder{@content}
+      &::-webkit-input-placeholder { @content }
+  }*/
+/*@mixin size($width, $height: $width){ 
+      width: $width;
+      height: $height;  
+  }*/
+/*
+  //Keyframes auto smooth animated arrow
+  @include keyframes(bounce) {
+      0%, 20%, 50%, 80%, 100% {
+      @include transform(translateY(0));
+    }
+      40% {
+      @include transform(translateY(-30px));
+    }
+      60% {
+      @include transform(translateY(-15px));
+    }
+  }*/
+/*# sourceMappingURL=office-furniture.css.map */

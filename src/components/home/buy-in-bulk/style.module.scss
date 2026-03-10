@@ -1,0 +1,57 @@
+.buybulksection {
+    .buybulkinner {
+        padding: 50px 0 30px;
+        border-top: 1px solid #e5e5e5;
+    }
+
+    .buybulkheading {
+        margin-bottom: 30px;
+        text-align: center;
+
+        h2 {
+            font-size: 38px;
+            line-height: 40px;
+            color: #333333;
+            font-family: "Abhay-Libre Bold";
+            text-transform: capitalize;
+            margin: 0px;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 20px;
+            font-family: "pangramregular";
+            color: #646464;
+            font-weight: normal;
+            letter-spacing: 0.02em;
+            margin: 0px;
+        }
+
+    }
+
+    .buybulkcard {
+        display: block;
+        overflow: hidden;
+        margin-bottom: 20px;
+
+        .buybulkimg {
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+        }
+    }
+}
+@media(max-width:1280px){
+    .buybulksection{
+        .buybulkheading{
+                margin-bottom: 20px;
+            h2{
+                        font-size: 32px;
+        line-height: 36px;
+            }
+        }
+    }
+}
+

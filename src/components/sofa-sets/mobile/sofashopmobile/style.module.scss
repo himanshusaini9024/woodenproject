@@ -1,0 +1,331 @@
+
+
+.categories-section {
+padding-bottom: 30px;
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 66%;
+
+
+    h2 {
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 32px;
+        letter-spacing: 0.5px;
+        color: #333333;
+        margin-bottom: 2px;
+        margin-top: 0;
+        font-family: "pangrammedium";
+    }
+
+    p {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        letter-spacing: 0.5px;
+        color: #515151;
+        font-family: "pangramregular";
+
+        .read-more {
+            color: #E27A34;
+        }
+    }
+
+}
+
+.categories-inner {
+    grid-template-columns: repeat(5, 1fr);
+    display: grid;
+    max-width: 1070px;
+    margin: 0 auto;
+    gap: 10px;
+
+    .categories-card {
+        text-align: center;
+        margin-bottom: 25px;
+        &:hover{
+            .categories-card-text{
+                h6{
+                    color: #E27A34;
+                }
+            }
+        }
+
+        .categories-card-img {
+            width: 100%;
+            height: 168px;
+            overflow: hidden;
+
+            img {
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+                transition: 0.3s ease-in-out;
+                transform: scale(1);
+                &:hover{
+                    transform: scale(1.1);
+                }
+            }
+        }
+
+        .categories-card-text {
+            padding: 8px 12px;
+            h6 {
+                font-weight: 400;
+                line-height: 20px;
+                font-size: 15px;
+                color: #333333;
+                letter-spacing: 0.5px;
+                transition: 0.5s ease-in-out;
+                margin-top: 0;
+                font-family: "pangramregular";
+            }
+        }
+    }
+}
+}
+
+
+.sofasize-section{
+
+.categories-inner{
+    max-width: unset;
+    margin: 0;
+    grid-template-columns: repeat(4, 1fr);
+    .categories-card{
+        .categories-card-img{
+            width: 100%;
+            height: 247px;
+            img{
+                border-radius: 2px 2px 0px 0px;
+            }
+            
+        }
+        .categories-card-text{
+            h6{
+                margin-bottom: 3px;
+            }
+            p{
+                font-size: 14px;
+                line-height: 20px;
+                font-weight: 400;
+                letter-spacing: 0.5px;
+                color: #646464;
+                font-family: "pangramregular";
+            }
+        }
+    }
+}
+
+
+}
+.sofashop-section{
+background-color: #FAE9E6;
+padding: 40px 0 15px;
+.categories-card-text{
+    background-color: #fff;
+}
+}
+.category-mobile{
+    display: none;
+}
+
+@media only screen and (max-width: 1366px) {
+
+.sofashop-section{
+    padding: 30px 0 5px;
+    .section-title{
+        margin-bottom: 25px;
+    }
+}
+
+
+}
+@media only screen and (max-width: 1199px) {
+
+.sofashop-section{
+padding: 25px 0 5px;
+.section-title{
+    margin-bottom: 20px;
+    max-width: 90%;
+    h2{
+        font-size: 22px;
+        line-height: 28px;
+    }
+}
+.categories-inner{
+    // grid-template-columns: repeat(3, 1fr);
+    .categories-card{
+        margin-bottom: 20px;
+        .categories-card-img{
+            width: 100%;
+            height: 200px;
+            img{
+                object-fit: cover;
+            }
+        }
+        .categories-card-text{
+            padding: 6px 4px;
+        }
+    }
+}
+}
+
+
+}
+@media only screen and (max-width: 991px) {
+
+.sofashop-section{
+    padding: 20px 0 5px;
+    .section-title{
+        margin-bottom: 15px;
+        max-width: 100%;
+        h2{
+            font-size: 20px;
+            line-height: 26px;
+        }
+        p{
+            line-height: 18px;
+            font-size: 13px;
+        }
+    }
+    .categories-inner{
+        // grid-template-columns: repeat(3, 1fr);
+        .categories-card{
+            margin-bottom: 15px;
+            .categories-card-img{
+                width: 100%;
+                height: 160px;
+                
+            }
+            .categories-card-text{
+                padding: 6px 4px;
+                h6{
+                    font-size: 14px;
+                    line-height: 18px;
+                }
+                p{
+                    line-height: 18px;
+                    font-size: 13px;
+                }
+            }
+        }
+    }
+}
+}
+
+@media only screen and (max-width: 767px) {
+
+.categories-inner-desktop{
+    display: none !important;
+}
+
+.sofashop-section{  
+    padding: 20px 10px 25px;
+    
+    .section-title{     
+        padding-right: 0px;                   
+        h2{
+            font-size: 18px;
+            line-height: 20px;
+        }
+        p{
+            line-height: 20px;
+            font-size: 13px;
+        }
+    }
+    .categories-inner{
+        grid-template-columns: unset;
+        display: flex;
+        flex-wrap: nowrap;
+        // overflow-x: auto;
+        .categories-card{
+            text-align: left;
+            width: 100%;
+            margin-bottom: 5px;
+            .categories-card-img{                    
+                height: 157px;
+                width: 100%;
+                
+            }
+            .categories-card-text{
+                padding: 4px 10px 4px 0;
+                background-color: transparent;
+                h6{
+                    font-size: 15px;
+                    line-height: 20px;
+                }
+                p{
+                    line-height: 20px;
+                    font-size: 13px;
+                }
+            }
+        }
+    }
+    .category-mobile{
+        display: block;
+        white-space: nowrap;
+        overflow-x: auto;
+        margin-right: -10px;
+        .categories-inner{
+            &:first-child{
+                margin-bottom: 10px;
+            }
+        }
+
+    }
+    .category-mobile::-webkit-scrollbar {
+        display: none;
+      }
+}
+}
+
+@media only screen and (max-width: 480px) {
+
+
+.sofashop-section{  
+    
+    .section-title{     
+        // padding-right: 10px;                   
+        h2{
+            font-size: 18px;
+            line-height: 20px;
+        }
+        p{
+            line-height: 20px;
+            font-size: 13px;
+        }
+    }
+    .categories-inner{
+        
+        .categories-card{
+            text-align: left;
+            width: 100%;
+            margin-bottom: 5px;
+            .categories-card-img{                    
+                height: 157px;
+                
+            }
+            .categories-card-text{
+                padding: 4px 10px 4px 0;
+                background-color: transparent;
+                h6{
+                    font-size: 15px;
+                    line-height: 20px;
+                }
+                p{
+                    line-height: 20px;
+                    font-size: 13px;
+                }
+            }
+        }
+    }
+}
+
+
+}
+

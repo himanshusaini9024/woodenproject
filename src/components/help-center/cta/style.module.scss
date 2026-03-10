@@ -1,0 +1,52 @@
+.titleHead {
+    font-size: 18px !important;
+    line-height: 22px;
+    color: #444;
+    margin-bottom: 10px;
+    font-family: "robotomedium";
+   }
+  
+  .btnbox {
+    background: #fff;
+    margin-top: 25px;
+    padding: 15px 10px;
+    text-align: center;
+    font-size: 16px;
+    border: 1px solid #eee;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .1);
+  }
+
+  .btnbox span {
+    font-size: 13px;
+    line-height: 18px;
+    color: #646464;
+    max-width: 380px;
+    margin: 5px auto;
+    display: block;
+}
+
+
+.btnbox .btn {
+    display: inline-block;
+    font-size: 16px;
+    background: #e57200;
+    padding: 10px 20px;
+    color: #fff;
+    margin: 10px auto;
+    border-radius: 3px;
+    text-transform: capitalize;
+    letter-spacing: .02em;
+}
+
+.btnbox .btn:hover {
+    background: #e27a34;
+    transition: .3s all ease-in-out;
+}
+
+@media (max-width:768px) {
+ .titleHead {
+  font-size: 16px !important;
+  line-height: 20px;
+  color: #515151;
+}
+}

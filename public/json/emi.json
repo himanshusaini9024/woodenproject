@@ -1,0 +1,250 @@
+{
+    "hdfcBank": [
+        {
+            "tenure": "3 Months",
+            "interest": 0
+        },
+        {
+            "tenure": "6 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "9 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "12 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "18 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "24 Months",
+            "interest": 16
+        }
+    ],
+    "iciciBank": [
+        {
+            "tenure": "3 Months",
+            "interest": 0
+        },
+        {
+            "tenure": "6 Months",
+            "interest": 15.99
+        },
+        {
+            "tenure": "9 Months",
+            "interest": 15.99
+        },
+        {
+            "tenure": "12 Months",
+            "interest": 15.99
+        },
+        {
+            "tenure": "18 Months",
+            "interest": 15.99
+        },
+        {
+            "tenure": "24 Months",
+            "interest": 15.99
+        }
+    ],
+    "axisBank": [
+        {
+            "tenure": "3 Months",
+            "interest": 0
+        },
+        {
+            "tenure": "6 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "9 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "12 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "18 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "24 Months",
+            "interest": 16
+        }
+    ],
+    "kotakBank": [
+        {
+            "tenure": "3 Months",
+            "interest": 0
+        },
+        {
+            "tenure": "6 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "9 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "12 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "18 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "24 Months",
+            "interest": 16
+        }
+    ],
+    "yesBank": [
+        {
+            "tenure": "3 Months",
+            "interest": 0
+        },
+        {
+            "tenure": "6 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "9 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "12 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "18 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "24 Months",
+            "interest": 16
+        }
+    ],
+    "BankOfBaroda": [
+        {
+            "tenure": "3 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "6 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "9 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "12 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "18 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "24 Months",
+            "interest": 16
+        }
+    ],
+    "standardChartered": [
+        {
+            "tenure": "3 Months",
+            "interest": 12
+        },
+        {
+            "tenure": "6 Months",
+            "interest": 13
+        },
+        {
+            "tenure": "9 Months",
+            "interest": 14
+        },
+        {
+            "tenure": "12 Months",
+            "interest": 14
+        }
+    ],
+    "hsbc": [
+        {
+            "tenure": "3 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "6 Months",
+            "interest": 15
+        },
+        {
+            "tenure": "9 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "12 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "18 Months",
+            "interest": 16
+        },
+        {
+            "tenure": "24 Months",
+            "interest": 16
+        }
+    ],
+    "induslndBank": [
+        {
+            "tenure": "6 Months",
+            "interest": 14
+        },
+        {
+            "tenure": "9 Months",
+            "interest": 15
+        },
+        {
+            "tenure": "12 Months",
+            "interest": 15
+        },
+        {
+            "tenure": "18 Months",
+            "interest": 15
+        },
+        {
+            "tenure": "24 Months",
+            "interest": 15
+        }
+    ],
+    "rblBank": [
+        {
+            "tenure": "3 Months",
+            "interest": 13
+        },
+        {
+            "tenure": "6 Months",
+            "interest": 14
+        },
+        {
+            "tenure": "9 Months",
+            "interest": 15
+        },
+        {
+            "tenure": "12 Months",
+            "interest": 15
+        },
+        {
+            "tenure": "18 Months",
+            "interest": 15
+        },
+        {
+            "tenure": "24 Months",
+            "interest": 15
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+/* components/FullPageLoader.module.css */
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    /* Center horizontally */
+    align-items: center;
+    /* Center vertically */
+    background: rgba(255, 255, 255, 0.8);
+    /* Adjust opacity as needed */
+    z-index: 9999;
+    /* Ensure it appears above other content */
+}
+
+.loader {
+    width: fit-content;
+    font-weight: bold;
+    font-family: monospace;
+    font-size: 30px;
+    color: #0000;
+    background: linear-gradient(90deg, #C02942 calc(50% + 0.5ch), #000 0) right/calc(200% + 1ch) 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    animation: l7 2s infinite steps(11);
+}
+
+.loader:before {
+    content: "Loading...";
+}
+
+@keyframes l7 {
+    to {
+        background-position: left;
+    }
+}

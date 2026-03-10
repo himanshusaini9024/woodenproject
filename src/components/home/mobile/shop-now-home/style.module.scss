@@ -1,0 +1,30 @@
+.shop-now-home {
+    padding: 25px 0px;
+    .shop-now-home-inner {
+        display: flex;
+          overflow: auto;
+            white-space: nowrap;
+            
+            &::-webkit-scrollbar {
+                width: 0px;
+                height: 0px;
+                display: none;
+            }
+
+            &::-webkit-scrollbar-track {
+                background: transparent;
+            }
+
+            &::-webkit-scrollbar-thumb {
+                background: transparent;
+            }
+    }
+    .shop-now-home-img {
+        width: 100%;
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    }
+}

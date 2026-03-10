@@ -1,0 +1,258 @@
+.detail-form-section {
+  margin-top: 80px;
+
+  .detail-form-main {
+    background: #f4f4f4;
+
+    .heading {
+      padding-top: 25px;
+
+      .common-text {
+        font-size: 24px;
+        color: #000;
+        text-align: center;
+        display: block;
+        font-family: 'robotolight';
+        font-weight: 400;
+        margin: 0;
+
+        strong {
+          font-family: 'robotomedium';
+          font-weight: 400;
+        }
+      }
+
+      p {
+        color: #333;
+        text-align: center;
+        padding: 10px 45px 25px;
+        border-bottom: 1px solid #e5e5e5;
+        font-family: 'robotolight';
+      }
+    }
+
+    .form-main {
+      margin: 0;
+      padding: 0;
+      background: none;
+      -webkit-box-shadow: none;
+      -moz-box-shadow: none;
+      box-shadow: none;
+      width: 585px;
+      margin: 20px auto 0;
+      padding-bottom: 80px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+
+      .form-title {
+        font-size: 16px;
+        color: #000000;
+        font-family: 'robotomedium';
+        display: block;
+        width: 100%;
+        font-weight: normal;
+      }
+
+      .form-detail {
+        width: 100%;
+      }
+      .errorMsg {
+        padding: 6px 0 0 0;
+        color: #ff0000;
+        text-align: left;
+        font-size: 12px;
+      }
+      .errorfont {
+        font-size: 14px;
+      }
+      .input-group {
+        .form-select {
+          width: 100%;
+          color: #6b6b6b;
+          background: #fff url('/images/sell-on-wooden/down-arrow.png')
+            no-repeat right center;
+          height: 42px;
+          margin-top: 15px;
+          font-size: 13px;
+          border: 1px solid #b7b7b7;
+          padding: 0px 12px;
+          box-sizing: border-box;
+          border-radius: 3px;
+          appearance: none;
+          white-space: normal;
+          font-family: 'robotoregular';
+        }
+        .text-error {
+          border-bottom: 1px solid red !important;
+        }
+        .form-control {
+          border: 1px solid #b7b7b7;
+          height: 42px;
+          border-radius: 3px;
+          margin-top: 20px;
+          padding: 10px;
+          margin-top: 15px;
+          background: #fff;
+          width: 100%;
+          font-family: 'robotoregular';
+        }
+      }
+      .formFeild {
+        width: 49%;
+        margin-bottom: 15px;
+        margin-top: 20px;
+        input,
+        textarea {
+          width: 100%;
+          font-size: 0.875rem;
+          line-height: 1.15;
+          appearance: none;
+          border: 1px solid #c8c8c8;
+          padding: 10px;
+          border-radius: 3px;
+          background: #fff;
+          margin-bottom: 10px;
+          &:focus {
+            border-color: #000;
+          }
+        }
+        .text-error {
+          border-bottom: 1px solid red;
+        }
+        &.captca {
+          max-width: 309px;
+          width: 100%;
+          position: relative;
+          canvas {
+            border: 1px solid;
+          }
+          canvas,
+          img {
+            position: absolute;
+            top: 0;
+            right: 40px;
+            max-width: 150px;
+            width: 100%;
+            min-height: 37px;
+            max-height: 37px;
+            display: block;
+            object-fit: scale-down;
+          }
+          button {
+            position: absolute;
+            top: 0;
+            right: 0;
+            max-width: 35px;
+            width: 100%;
+            min-height: 37px;
+            max-height: 37px;
+            img {
+              right: 0;
+              max-width: 35px;
+              width: 100%;
+              cursor: pointer;
+            }
+          }
+          input {
+            height: 37px;
+            padding-right: 210px;
+            &.text-error {
+              border: 1px solid red !important;
+            }
+          }
+        }
+        &.inquireBtn {
+          max-width: 264px;
+          width: 100%;
+          .inquireBtnInput {
+            border: 0;
+            border-radius: 3px;
+            padding: 5px 25px;
+            cursor: pointer;
+            margin: 0 14px 15px 0;
+            line-height: 27px;
+            background-color: #e57200;
+            color: #fff;
+          }
+        }
+      }
+      .category-content {
+        border: 1px solid #b7b7b7;
+        background: #fff;
+        padding: 5px 20px;
+        margin: 15px 0px 25px;
+        width: 100%;
+        height: 180px;
+        border-radius: 3px;
+        overflow: auto;
+
+        .title {
+          font-size: 13px;
+          color: #616161;
+          font-family: 'robotoregular';
+        }
+
+        label {
+          display: block;
+          font-size: 13px;
+          color: #000;
+          font-family: 'robotolight';
+
+          input {
+            vertical-align: middle;
+            margin-right: 10px;
+            width: 15px;
+            height: 15px;
+          }
+        }
+      }
+
+      .submit-box {
+        display: flex;
+        align-items: center;
+
+        .input-group {
+          width: 60%;
+          margin-left: auto;
+
+          input {
+            height: 37px;
+          }
+        }
+
+        .btn-main {
+          margin-bottom: 5px;
+
+          .submit-btn {
+            padding: 5px 15px;
+            font-size: 0.9375rem;
+            color: #fff;
+            height: 37px;
+            display: inline-block;
+            transition: all 0.5s ease;
+            background: #e57200;
+            border-radius: 3px;
+            margin-left: 14px;
+            padding: 5px 25px;
+            cursor: pointer;
+            font-family: 'robotoregular';
+
+            &:hover,
+            &:active {
+              background: #bc5e00;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// Mobile
+
+@media (max-width: 767px) {
+  .detail-form-section {
+    display: none;
+  }
+}

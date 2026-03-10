@@ -1,0 +1,237 @@
+.essentftursection {
+    padding: 50px 0px 30px;
+    border-top: 1px solid #e5e5e5;
+
+    .essentfturheading {
+        margin-bottom: 30px;
+        text-align: center;
+
+        .headingNew {
+            font-size: 38px;
+            line-height: 40px;
+            color: #333333;
+            font-family: "Abhay-Libre Extra Bold";
+            letter-spacing: 0.02em;
+            text-transform: capitalize;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 20px;
+            font-family: "pangramregular";
+            color: #515151;
+            letter-spacing: 0.02em;
+            margin: 0px;
+        }
+
+    }
+
+    .essentfturcard {
+        display: block;
+        margin-bottom: 20px;
+
+        figure {
+            border-radius: 4px;
+            position: relative;
+            overflow: hidden;
+            background: #f5f5f5;
+
+            &:before {
+                content: "";
+                display: block;
+                padding-top: 86%;
+            }
+
+            img {
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                top: 0;
+                margin: auto;
+                width: auto;
+                height: auto;
+                transform: scale(1);
+                transition: 0.3s ease-in-out;
+            }
+        }
+
+        &:hover {
+            img {
+                transform: scale(1.04);
+            }
+
+            .essentfturtext {
+                .productname {
+                    color: #E27A34;
+                }
+            }
+        }
+
+        .essentfturtext {
+            padding: 5px 0px 10px;
+
+            .productname {
+                font-size: 1.0625rem;
+                line-height: 24px;
+                color: #333333;
+                margin: 0px 0px 0px;
+                white-space: nowrap;
+                letter-spacing: 0.02rem;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                font-family: "pangrammedium";
+                display: block;
+                transition: 0.3s all ease-in-out;
+            }
+
+            .price {
+                font-family: "pangrammedium";
+                font-size: 0.9375rem;
+                line-height: 20px;
+                font-weight: 400;
+                color: #515151;
+                letter-spacing: 0.02rem;
+                margin: 0px;
+                display: block;
+
+            }
+        }
+    }
+
+    .tabs-nav {
+        padding: 20px 0;
+        text-align: center;
+
+        .tabs-item {
+            display: inline-block;
+
+            .tabs-btn {
+                font-size: 0.9375rem;
+                line-height: 20px;
+                color: #515151;
+                font-family: "pangrammedium";
+                letter-spacing: 0.02em;
+                border: 1px solid #8B8B8B;
+                background-color: #fff;
+                display: inline-block;
+                margin-right: 10px;
+                padding: 8px 20px;
+                border-radius: 50px;
+                transition: 0.3s all ease-in-out;
+
+                &:hover {
+                    background-color: #f5f5f5;
+                }
+
+            }
+
+            &.active {
+                .tabs-btn {
+                    color: #fff;
+                    background-color: #E27A34;
+                    border: 1px solid #E27A34;
+                }
+            }
+
+
+
+        }
+    }
+}
+
+@media (max-width:1280px) {
+    .essentftursection {
+        .essentfturheading {
+            margin-bottom: 20px;
+
+            .headingNew {
+                font-size: 32px;
+                line-height: 36px;
+            }
+
+        }
+    }
+
+}
+
+@media (max-width:767px) {
+    .essentftursection {
+        padding: 20px 0px;
+
+        .essentfturheading {
+
+            .headingNew {
+                font-size: 23px;
+                line-height: 26px;
+                letter-spacing: 0.01em;
+            }
+
+            p {
+                font-size: 13px;
+                line-height: 16px;
+            }
+
+        }
+
+        .row {
+            overflow: auto;
+            white-space: nowrap;
+            margin-right: -10px;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+
+            .col {
+                margin-right: 10px;
+                width: 45%;
+                display: inline-block;
+
+            }
+
+
+        }
+
+        .essentfturcard {
+            margin-bottom: 10px;
+
+            .essentfturtext {
+                padding: 5px 0px;
+
+                .productname {
+                    font-size: 0.8125rem;
+                    line-height: 16px;
+                }
+
+                .price {
+                    font-family: "pangramregular";
+                    font-size: 12px;
+                    color: #646464;
+                }
+            }
+        }
+
+        .tabs-nav {
+            padding: 0px 0 15px;
+            overflow: auto;
+            white-space: nowrap;
+            margin-right: -10px;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+
+            .tabs-item {
+                margin-top: 5px;
+                .tabs-btn {
+                    font-size: 14px;
+                    line-height: 18px;
+                    font-family: "pangramregular";
+                    padding: 6px 15px;
+                }
+            }
+        }
+    }
+
+}

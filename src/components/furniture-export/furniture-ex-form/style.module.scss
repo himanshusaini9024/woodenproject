@@ -1,0 +1,207 @@
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  // padding: 0 10px;
+}
+
+.furniturExFormSection {
+  .thanku-success-msg {
+    width: 100%;
+    text-align: center;
+    background: #fff;
+    border-radius: 4px;
+    padding: 30px 25px;
+    margin: 0 auto;
+    position: relative;
+    span {
+      display: block !important;
+      font-size: 1.5625rem;
+      font-family: 'robotomedium';
+      padding: 15px 0 0 !important;
+      text-transform: capitalize;
+    }
+    p {
+      font-size: 0.9375rem;
+      color: #000;
+      padding: 10px 0;
+      line-height: 25px;
+    }
+  }
+  .formWrp {
+    max-width: 668px;
+    width: 100%;
+    margin: -30px auto 0;
+    -webkit-box-shadow: 2px 3px 21px rgba(0, 0, 0, 0.17);
+    box-shadow: 2px 3px 21px rgba(0, 0, 0, 0.17);
+    border-radius: 3px;
+    position: relative;
+    background: #fff;
+    padding: 40px 40px 10px 40px;
+  }
+  .formHeader {
+    h2 {
+      font-size: 1.5rem;
+      width: 100%;
+      padding-bottom: 5px;
+      font-family: 'robotoregular';
+      font-weight: normal;
+      text-align: center;
+      margin: 0;
+      strong {
+        font-weight: 500;
+      }
+    }
+  }
+}
+.formFeildWrp {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  .formFeild {
+    width: 49%;
+    margin-bottom: 15px;
+    margin-top: 0px;
+    input,
+    textarea {
+      width: 100%;
+      font-size: 0.875rem;
+      line-height: 1.15;
+      appearance: none;
+      -moz-appearance: none;
+      -webkit-appearance: none;
+      border: 1px solid #c8c8c8;
+      padding: 10px;
+      border-radius: 3px;
+      background: #fff;
+      margin-bottom: 10px;
+      &:focus {
+        border-color: #000;
+      }
+    }
+    // .text-error {border-bottom: 1px solid red;}
+    &.textarea {
+      width: 100%;
+      textarea {
+        width: 100%;
+        min-height: 70px;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+    }
+    &.captca {
+      max-width: 309px;
+      width: 100%;
+      position: relative;
+      canvas {
+        border: 1px solid;
+      }
+      canvas,
+      img {
+        position: absolute;
+        top: 0;
+        right: 40px;
+        max-width: 150px;
+        width: 100%;
+        min-height: 37px;
+        max-height: 37px;
+        display: block;
+        object-fit: scale-down;
+      }
+      button {
+        position: absolute;
+        top: 0;
+        right: 0;
+        max-width: 35px;
+        width: 100%;
+        min-height: 37px;
+        max-height: 37px;
+        img {
+          right: 0;
+          max-width: 35px;
+          width: 100%;
+          cursor: pointer;
+        }
+      }
+      input {
+        height: 37px;
+        padding-right: 210px;
+        // &.text-error {border: 1px solid red;}
+      }
+    }
+    &.inquireBtn {
+      max-width: 264px;
+      width: 100%;
+      .inquireBtnInput {
+        border: 0;
+        border-radius: 3px;
+        padding: 5px 25px;
+        cursor: pointer;
+        margin: 0 14px 15px 0;
+        line-height: 27px;
+        background-color: #e57200;
+        color: #fff;
+        width: 100%;
+        margin-top: 3px;
+      }
+    }
+  }
+  .errorMsg {
+    padding: 6px 0 0 0;
+    color: #ff0000;
+    text-align: left;
+    font-size: 12px;
+  }
+}
+@media (max-width: 767px) {
+  .furniturExFormSection {
+    .formWrp {
+      max-width: unset;
+      width: auto;
+      margin: -40px 2% 0;
+      padding: 10px;
+    }
+    .formHeader {
+      margin: 10px;
+      h2 {
+        font-size: 20px;
+      }
+    }
+  }
+  .formFeildWrp {
+    .formFeild {
+      width: 100%;
+      input,
+      textarea {
+        margin-bottom: 15px;
+      }
+
+      &.captca {
+        max-width: 100%;
+        margin-bottom: 0;
+        input {
+          margin-bottom: 0;
+        }
+      }
+      &.inquireBtn {
+        margin: 10px auto 20px auto;
+        .inquireBtnInput {
+          text-align: center;
+          margin: 0 auto;
+          padding: 12px 30px;
+          color: #fff;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 575px) {
+  .formFeildWrp {
+    .formFeild {
+      &.inquireBtn {
+        width: 50%;
+      }
+    }
+  }
+}

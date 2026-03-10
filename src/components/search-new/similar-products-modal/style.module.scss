@@ -1,0 +1,37 @@
+// .sellercontent {
+// //   min-height: 420px;
+// }
+  
+@media (min-width: 1200px) {
+    .sellercontent {
+        min-height: 410px;
+
+      
+    }
+
+    .fabric-sofas-view-img {
+        img {
+           max-height: 315px;
+           min-height: 315px;
+       }
+   }
+}
+
+
+@media (min-width: 900px) {
+    .sellercontent {
+        min-height: 410px; 
+    }
+}
+
+@media (min-width: 768px) {
+    .sellercontent {
+        min-height: 340px; 
+    }
+}
+
+@media (min-width: 600px) {
+    .sellercontent {
+        min-height: 310px; 
+    }
+}

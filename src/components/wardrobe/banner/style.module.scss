@@ -1,0 +1,339 @@
+.moduler {
+  background-image: url('/images/wardrobes/wardrobe-banner.jpg');
+}
+
+.sliding {
+  background-image: url('/images/wardrobes/slide-bgw.jpg');
+}
+
+.hinged {
+  background-image: url('/images/wardrobes/hinge-bgw.jpg');
+}
+
+.walk {
+  background-image: url('/images/wardrobes/walkin-bgw.jpg');
+}
+
+.modularBannerSection {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  overflow-x: hidden;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+
+  .bannerContent {
+    padding: 237px 15px 40px 15px;
+  }
+}
+
+
+
+// ------ talk-designer modal start -------
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(0, 0, 0);
+  opacity: 0.6;
+  z-index: 9999;
+  display: none;
+
+  &.show {
+    display: block;
+  }
+}
+
+.talkDesignerModal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 783px;
+  width: 95%;
+  background-color: #fff;
+  z-index: 99999;
+  display: none;
+
+  &.show {
+    display: block;
+  }
+
+  .modalRow {
+    .modalCol {
+      .modalImg {
+        max-width: 350px;
+        width: 100%;
+        height: 100%;
+
+        img {
+          width: 100%;
+          height: 100%;
+          display: block;
+          object-fit: cover;
+        }
+      }
+
+      .modalForm {
+        padding: 33px 40px 33px 0;
+
+        .modalFormTitle {
+          margin-bottom: 40px;
+
+          h2 {
+            font-size: 32px;
+            font-weight: 800;
+            line-height: 36px;
+            text-align: center;
+            color: #333333;
+            margin: 3px 0;
+            font-family: 'Abhay-Libre Bold';
+          }
+
+          p {
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 20px;
+            text-align: center;
+            color: #646464;
+            margin: 2px 0;
+            font-family: 'pangramregular';
+          }
+        }
+
+        form {
+          width: 100%;
+
+          ul {
+            margin: 41px 0;
+          }
+
+          li {
+            &:not(:last-child) {
+              margin-bottom: 22px;
+            }
+          }
+
+          .formControl {
+            width: 100%;
+            border: 1px solid #e0e0e0;
+            border-radius: 2px;
+            box-shadow: 0px 1px 2px 0px #0000000d;
+            padding: 12px 16px 17px 16px;
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 20px;
+            color: #000;
+            font-family: 'pangramregular';
+
+            &::placeholder {
+              font-size: 14px;
+              font-weight: 400;
+              line-height: 20px;
+              color: #828282;
+              font-family: 'pangramregular';
+            }
+
+            &:focus {
+              border-color: #000;
+            }
+
+            &.text-error {
+              border-bottom: 1px solid red;
+            }
+          }
+
+          .error-block {
+            color: #dd0000;
+            font-size: 13px;
+            line-height: 18px;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+            margin: 3px 0px 0px;
+            font-family: 'pangramregular';
+          }
+        }
+      }
+
+      .FormBtn {
+        margin: 40px auto 0 auto;
+        text-align: center;
+
+        a {
+          font-size: 16px;
+          font-weight: 500;
+          line-height: 20px;
+          text-align: center;
+          color: #ffffff;
+          margin: 0;
+          padding: 12px 32px;
+          text-transform: uppercase;
+        }
+      }
+    }
+  }
+
+  .closeIcn {
+    position: absolute;
+    top: -30px;
+    right: 0;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+
+    img {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+  }
+}
+
+// ------ talk-designer modal end -------
+
+@media (max-width: 767px) {
+  .moduler {
+    background-image: url('/images/wardrobes/wardrobe-banner-m.jpg');
+  }
+
+  .sliding {
+    background-image: url('/images/wardrobes/slide-bgw-m.jpg');
+  }
+
+  .hinged {
+    background-image: url('/images/wardrobes/hinge-bgw-m.jpg');
+  }
+
+  .walk {
+    background-image: url('/images/wardrobes/walkin-bgw-m.jpg');
+  }
+
+  .modularBannerSection {
+    .bannerContent {
+      padding: 160px 15px 50px 15px;
+
+    }
+  }
+
+  .talkDesignerModal {
+    .modalRow {
+      .modalColNone {
+        display: none;
+      }
+
+      .modalCol {
+        .modalForm {
+          padding: 36px 12px 40px 10px;
+
+          .modalFormTitle {
+            margin-bottom: 20px;
+
+            h2 {
+              font-size: 26px;
+              line-height: 30px;
+            }
+
+            p {
+              font-size: 13px;
+            }
+          }
+
+          form {
+            width: 100%;
+
+            ul {
+              margin: 20px 0 30px 0;
+            }
+
+            li {
+              &:not(:last-child) {
+                margin-bottom: 15px;
+              }
+            }
+          }
+
+          .formControl {
+            font-size: 13px;
+
+            &::placeholder {
+              font-size: 13px;
+            }
+          }
+        }
+      }
+
+      .FormBtn {
+        margin: 30px auto 0 auto !important;
+
+        a {
+          border-radius: 5px;
+        }
+      }
+    }
+
+    .closeIcn {
+      top: 10px;
+      right: 15px;
+
+      img {
+        filter: brightness(0);
+      }
+    }
+  }
+}
+
+@media (max-width: 359px) {
+  .talkDesignerModal {
+    .modalRow {
+      .modalCol {
+        .modalForm {
+          padding: 25px 10px;
+
+          .modalFormTitle {
+            margin-bottom: 15px;
+          }
+
+          form {
+            ul {
+              margin: 20px 0;
+            }
+
+            li {
+              &:not(:last-child) {
+                margin-bottom: 10px;
+              }
+            }
+          }
+
+          .formControl {
+            font-size: 13px;
+            padding: 10px !important;
+          }
+        }
+      }
+
+      .FormBtn {
+        margin: 20px auto 0 auto !important;
+
+        a {
+          padding: 8px 15px !important;
+          font-size: 14px !important;
+        }
+      }
+    }
+
+    .closeIcn {
+      top: 10px;
+      right: 15px;
+
+      img {
+        filter: brightness(0);
+      }
+    }
+  }
+}

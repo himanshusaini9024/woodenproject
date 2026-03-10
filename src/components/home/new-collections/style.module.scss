@@ -1,0 +1,131 @@
+.collectionssection{
+    .collectionsinner{
+        padding: 50px 0;
+        border-top: 1px solid #e5e5e5;
+    }
+    .collectionsheading{
+        margin-bottom: 30px;
+        h2{
+            font-size: 38px;
+            line-height: 40px;
+            color: #333333;
+            font-family: "Abhay-Libre Bold";
+            text-transform: capitalize;
+            margin: 0px;
+        }
+        p{
+            font-size: 15px;
+            line-height: 20px;
+            font-family: "pangramregular";
+            color: #646464;
+            font-weight: normal;
+            letter-spacing: 0.03em;
+            margin: 0px;
+        }
+      
+    }
+    .collectionscard{
+        display: block;
+        .collectionsimg{
+          
+            figure{
+                    position: relative;
+                        margin: 0px;
+                        display: block;
+                    overflow: hidden;
+                    border-radius: 4px;
+                    background: #f5f5f5;
+                    margin-bottom: 6px;
+                &:before{
+                    content: "";
+                    display: block;
+                    padding-top: 86%;
+
+                }
+            }
+            img{
+                    position: absolute;
+                    bottom: 0;
+                    left: 0;
+                    right: 0;
+                    top: 0;
+                    margin: auto;
+                    width: auto;
+                    transform: scale(1);
+                    transition: 0.3s ease-in;
+                    display: inline-block;
+                    mix-blend-mode: darken;
+                    height: auto;
+                    max-width: 100%;
+                
+            }
+        }
+   
+        .collectionstext{
+            padding: 5px 0px 10px;
+            text-align: center;
+            p{
+                font-size: 14px;
+                line-height: 20px;
+                color: #646464;
+                letter-spacing: 0.02em;
+                font-weight: normal;
+                margin: 0px;
+                font-family: "pangramregular";
+            }
+            h4{
+                font-family: "pangrammedium";
+                  font-size: 1.25rem;
+    line-height: 23px;
+                color: #333333;
+                font-weight: normal;
+                letter-spacing: 0.02em;
+                margin: 0px 0px;
+            }
+        }
+
+        &:hover{
+            .collectionsimg{
+                img{
+                    transform: scale(1.04);
+                }
+            }
+
+        }
+    }
+}
+@media (max-width:1280px){
+.collectionssection{
+    .collectionsheading{
+            margin-bottom: 20px;
+        h2{
+                    font-size: 32px;
+        line-height: 36px;
+        }
+    }
+}
+}
+@media (max-width:767px){
+    .collectionssection{
+        .collectionsheading{
+            margin: 0 0 30px;
+            h2{
+                font-size: 30px;
+                line-height: 40px;
+            }
+            p{
+                font-size: 14px;
+                line-height: 20px;
+            }
+        }
+      
+    } 
+  
+}
+@media (max-width:575px){
+    .collectionssection{
+        .collectionsinner{
+            padding: 40px 0;  
+        }
+    }
+}

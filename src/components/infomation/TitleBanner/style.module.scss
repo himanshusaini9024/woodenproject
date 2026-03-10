@@ -1,0 +1,82 @@
+.container {
+  margin: 0 auto;
+  padding: 20px;
+  max-width: 1240px;
+
+  .arrivalheading {
+    margin-bottom: 15px;
+    text-align: center;
+
+    .head-title {
+      font-size: 1.625rem;
+      line-height: 20px;
+      color: #333333;
+      letter-spacing: 0.5px;
+      font-weight: 500;
+      font-family: 'pangrammedium';
+      margin: 0px 0px 8px;
+      text-transform: capitalize;
+    }
+
+    p {
+      font-size: 20px;
+      line-height: 20px;
+      font-family: 'pangrammedium';
+      color: #646464;
+      font-weight: 500;
+      color: #333333;
+      letter-spacing: 0.5px;
+      margin: 0px;
+    }
+
+    span {
+      font-size: 0.875rem;
+      line-height: 20px;
+      font-family: 'pangramregular';
+      color: #515151;
+      letter-spacing: 0.02em;
+      margin-top: 4px;
+    }
+  }
+}
+
+.bannerSlider {
+  display: flex;
+  overflow-x: auto;
+  gap: 16px;
+}
+
+.slide {
+  flex: 0 0 auto;
+  width: 394px;
+  border-radius: 4px;
+  overflow: hidden;
+
+  &:hover {
+    img {
+      transition: 0.3s all ease-in-out;
+      transform: scale(1.04);
+    }
+  }
+}
+
+.slide figure {
+  margin: 0;
+}
+
+.slide img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media screen and (max-width:767px) {
+  .slide {
+    width: 100%;
+  }
+
+  .container {
+    max-width: 100%;
+    padding: 20px 10px;
+  }
+}

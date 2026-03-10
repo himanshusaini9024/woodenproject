@@ -1,0 +1,154 @@
+.Infomouseicons {
+  transform: scale(calc(var(--uiscale) - 0.1));
+  position: absolute;
+  z-index: 9000;
+  bottom: 130px;
+  width: 100%;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-height: 600px) {
+  .Infomouseicons {
+    bottom: 0px;
+  }
+}
+
+.InfomouseIco {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.Infodrg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: auto;
+}
+
+.icon {
+  height: 40%;
+  margin: auto;
+}
+
+#info-icon {
+  height: 40px;
+  margin: auto;
+}
+
+#info-icon-s {
+  height: 45px;
+  margin: -2.5px auto;
+}
+
+.Infodrg p {
+  font-weight: 100;
+  color: #fff;
+  font-size: 15px;
+  margin: auto;
+  margin-top: 5%;
+  text-align: center;
+}
+
+.InfoDivider {
+  height: 90px;
+  width: 5px;
+  background-color: #ef6631;
+}
+
+.togglebtn {
+  text-align: center;
+}
+
+.qrCode360 {
+  margin-right: -40px;
+  padding-right: 50px !important;
+}
+
+.btnToggle {
+  color: #fff !important;
+  background: linear-gradient(45deg, #ff7015, #e13319) !important;
+}
+
+.togglebtn button {
+  display: inline-block;
+  background: #fff;
+  color: #ff6523;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-size: 15px;
+  border-radius: 25px;
+  border: 1px solid #ff6523;
+}
+
+#modelPopup {
+  width: 100%;
+}
+
+#qrCode {
+  max-width: unset !important;
+  height: auto;
+  padding: 1rem;
+  background: #fff;
+  text-align: center;
+  border-radius: 10px;
+  position: relative;
+  top: 75px !important;
+}
+
+#qrCode img {
+  box-shadow: 0 2px 4px rgb(0 0 0 / 48%);
+  border: 1px solid #646464;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+#qr__code_p {
+  line-height: 24px;
+  font-size: 18px !important;
+  color: #333 !important;
+  width: 55%;
+  margin: 20px auto 0;
+}
+
+@media (max-width: 600px) {
+  .InfoPromptContainer {
+    bottom: 125px;
+  }
+
+  .InfoPrompt {
+    width: 90%;
+    height: 90px;
+  }
+
+  .Infodrg p {
+    font-size: 75%;
+  }
+
+  #info-icon {
+    height: 30px;
+    margin: auto;
+  }
+
+  #info-icon-s {
+    height: 35px;
+    margin: -2.5px auto;
+  }
+}
+
+#modelViewer {
+  display: block;
+  position: relative;
+  contain: strict;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  z-index: 9999;
+}
+
+.hide {
+  display: none !important;
+}

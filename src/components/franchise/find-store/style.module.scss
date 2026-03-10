@@ -1,0 +1,78 @@
+.section-find-store {
+  display: none;
+}
+
+@media only screen and (max-width: 575px) {
+
+  .section-find-store {
+    background-color: #ffff;
+    display: block;
+    position: relative;
+    padding: 15px 0 15px 0;
+
+    .find-store-content {
+      background-image: url('/images/about/find-store-bg.png');
+      background-repeat: no-repeat;
+      height: 220px;
+      width: 100%;
+      background-size: cover;
+      border-radius: 5px;
+      position: relative;
+
+      .find-store-detail {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+      }
+
+      h2 {
+        margin: 0;
+        font-size: 19px;
+        font-weight: 500;
+        line-height: 22px;
+        color: #ffff;
+        text-align: center;
+        text-transform: uppercase;
+        font-family: "pangrammedium";
+
+      }
+
+      p {
+        font-size: 15px;
+        line-height: 20px;
+        font-weight: 500;
+        color: #ffff;
+        text-align: center;
+        font-family: "pangramregular";
+
+        span {
+          color: #FFC94C;
+        }
+      }
+
+      .find-store-btn {
+        font-size: 16px;
+        font-weight: 700;
+        color: #fff;
+        background-color: #E27A34;
+        padding: 4px 20px;
+        border-radius: 30px;
+        margin-top: 10px;
+        display: inline-block;
+        margin: 13px auto;
+        display: flex;
+        max-width: 137px;
+        height: 28px;
+        justify-content: center;
+        font-family: "pangramregular";
+      }
+
+    }
+  }
+
+
+
+
+
+}

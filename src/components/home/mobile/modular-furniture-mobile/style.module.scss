@@ -1,0 +1,190 @@
+.modfurnituresection {
+    padding: 30px 10px 25px;
+    background-color: #fff;
+
+    .modfurnitureheading {
+        text-align: center;
+        margin-bottom: 20px;
+
+        .title {
+            font-size: 23px;
+            line-height: 27px;
+            color: #333333;
+            font-family: "Abhay-Libre Extra Bold";
+            text-transform: capitalize;
+        }
+
+        .sub-title {
+            font-size: 12px;
+            line-height: 16px;
+            font-family: "pangramregular";
+            color: #646464;
+            letter-spacing: 0.03em;
+        }
+
+    }
+
+    .modfurniturecontent {
+        overflow: auto;
+        white-space: nowrap;
+        margin-right: -10px;
+
+        &::-webkit-scrollbar {
+            width: 0px;
+            height: 0px;
+            display: none;
+        }
+
+        &::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        &::-webkit-scrollbar-thumb {
+            background: transparent;
+        }
+    }
+
+    .modfurnitureheading {
+        text-align: center;
+        margin-bottom: 15px;
+
+        .modfurnituretitle {
+            font-size: 26px;
+            line-height: 30px;
+            color: #333333;
+            font-family: "Abhay-Libre Extra Bold";
+            text-transform: capitalize;
+            letter-spacing: 0.5px;
+            margin: 0px;
+        }
+
+        h2 {
+            font-size: 26px;
+            line-height: 30px;
+            color: #333333;
+            font-family: "Abhay-Libre Extra Bold";
+            text-transform: capitalize;
+            letter-spacing: 0.5px;
+            margin: 0px;
+        }
+
+        p {
+            font-size: 13px;
+            line-height: 18px;
+            font-family: "pangramregular";
+            color: #515151;
+            letter-spacing: 0.5px;
+            margin: 0px;
+        }
+
+    }
+
+    .modfurniturecontent {
+        overflow: auto;
+        white-space: nowrap;
+        margin-right: -10px;
+
+        &::-webkit-scrollbar {
+            width: 0px;
+            height: 0px;
+            display: none;
+        }
+
+        &::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        &::-webkit-scrollbar-thumb {
+            background: transparent;
+        }
+    }
+
+    .modfurniturecard {
+        display: inline-grid;
+
+        width: 56%;
+        margin-right: 10px;
+        margin-bottom: 15px;
+
+        .shoproomimg {
+            position: relative;
+            overflow: hidden;
+
+            img {
+                width: 100%;
+                height: auto;
+                border-radius: 3px;
+                display: block;
+            }
+
+        }
+
+        .shoproomtext {
+            padding: 5px 0px 0px;
+
+            .categoryname {
+                font-size: 12px;
+                line-height: 14.4px;
+                color: #333333;
+                font-family: "pangramregular";
+                letter-spacing: 0.1px;
+                margin: 0px;
+                transition: 0.3s all ease-in-out;
+                white-space: normal;
+            }
+
+            h4 {
+                font-size: 14px;
+                line-height: 17px;
+                color: #333333;
+                margin: 0px 0px 3px;
+                font-family: "pangrammedium";
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .categoryname {
+                font-size: 14px;
+                line-height: 17px;
+                color: #333333;
+                margin: 0px 0px 3px;
+                font-family: "pangrammedium";
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+        }
+
+    }
+
+    .viewmorebtndiv {
+        text-align: center;
+        margin-top: 5px;
+    }
+}
+
+@media(max-width:320px) {
+    .modfurnituresection {
+        .modfurnitureheading {
+            margin-bottom: 12px;
+
+            h2 {
+                font-size: 22px;
+                line-height: 25px;
+            }
+        }
+
+        .modfurniturecontent {
+            margin-right: 0px;
+        }
+
+        .modfurniturecard {
+            .shoproomtext {
+                .categoryname {
+                    font-family: "pangramregular";
+                }
+            }
+        }
+    }
+}

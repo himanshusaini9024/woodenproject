@@ -1,0 +1,103 @@
+.shopsofamaterialsection{
+    padding: 30px 0px 20px;
+    background-color: #fffaf3;
+  
+    .shopsofamaterialinner{
+        max-width: 96%;
+        margin: auto;
+    }
+    .shopsofamaterialheading{
+        margin-bottom: 20px;
+        text-align: center;
+        h2{
+            font-size: 28px;
+            line-height: 32px;
+            color: #333333;
+            font-weight: 500;
+            font-family: pangrammedium;
+            margin: 0px 0px 4px;
+        }
+        p{
+            font-size: 14px;
+            line-height: 20px;
+            font-family: pangramregular;
+            color: #515151;
+            font-weight: 400;
+            letter-spacing: 0.02em;
+            margin: 0px;
+        }
+      
+    }
+    .shopsofamaterialcard{
+        display: block;
+       margin-bottom: 10px;
+        .shopsofamaterialimg{
+            position: relative;
+            overflow: hidden;
+            border-radius: 3px;
+            img{
+                width: 100%;
+                height: auto;
+                transition: all .3s ease;
+            }
+        }
+   
+        .shopsofamaterialtext{
+            padding: 10px 0px 10px;
+            text-align: center;
+            p{
+                font-size: 14px;
+                line-height: 21px;
+                color: #4A4A4A;
+                letter-spacing: 0.02em;
+                font-weight: 300;
+                margin: 0px;
+                font-family: "pangramregular";
+            }
+            h4{
+                font-family: "pangrammedium";
+                font-size: 16px;
+                line-height: 20px;
+                color: #333333;
+                font-weight: 400;
+                letter-spacing: 0.02em;
+                margin: 0px 0px 3px;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+        }
+
+        &:hover{
+            .shopsofamaterialimg{
+                img{
+                    transform: scale(1.04);
+                }
+            }
+            .shopsofamaterialtext{
+                h4{
+                    color: #e57200;
+                }
+            }
+
+        }
+    }
+}
+// storesection
+.seasonsection {
+    margin: 20px 0px;
+    .seasoninner {
+        max-width: 1830px;
+        margin: 0px auto 0px;
+    }
+    .seasonimg {
+        a{
+            display: inline-block;
+            width: 100%;
+        }
+        img {
+            width: 100%;
+            height: auto;
+        }
+    }
+}

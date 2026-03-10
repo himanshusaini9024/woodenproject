@@ -1,0 +1,1463 @@
+.hide {
+  display: none;
+}
+
+@-moz-keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+    transform: translateY(0);
+  }
+
+  40% {
+    -webkit-transform: translateY(-30px);
+    -moz-transform: translateY(-30px);
+    -ms-transform: translateY(-30px);
+    -o-transform: translateY(-30px);
+    transform: translateY(-30px);
+  }
+
+  60% {
+    -webkit-transform: translateY(-15px);
+    -moz-transform: translateY(-15px);
+    -ms-transform: translateY(-15px);
+    -o-transform: translateY(-15px);
+    transform: translateY(-15px);
+  }
+}
+
+@-webkit-keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+    transform: translateY(0);
+  }
+
+  40% {
+    -webkit-transform: translateY(-30px);
+    -moz-transform: translateY(-30px);
+    -ms-transform: translateY(-30px);
+    -o-transform: translateY(-30px);
+    transform: translateY(-30px);
+  }
+
+  60% {
+    -webkit-transform: translateY(-15px);
+    -moz-transform: translateY(-15px);
+    -ms-transform: translateY(-15px);
+    -o-transform: translateY(-15px);
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+    transform: translateY(0);
+  }
+
+  40% {
+    -webkit-transform: translateY(-30px);
+    -moz-transform: translateY(-30px);
+    -ms-transform: translateY(-30px);
+    -o-transform: translateY(-30px);
+    transform: translateY(-30px);
+  }
+
+  60% {
+    -webkit-transform: translateY(-15px);
+    -moz-transform: translateY(-15px);
+    -ms-transform: translateY(-15px);
+    -o-transform: translateY(-15px);
+    transform: translateY(-15px);
+  }
+}
+
+.my-icons-sprite {
+  background-image: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/sell-on-wooden/my-icons-s061975197c.png');
+  background-repeat: no-repeat;
+}
+
+.sellon-icons-sprite,
+.sellon .container-1300 .common-text .sellon-icons-call,
+.sellon .container-1300 .common-text .sellon-icons-cart,
+.sellon .container-1300 .common-text .sellon-icons-cataloging-h,
+.sellon .container-1300 .common-text .sellon-icons-cataloging,
+.sellon .container-1300 .common-text .sellon-icons-heading,
+.sellon .container-1300 .common-text .sellon-icons-million,
+.sellon .container-1300 .common-text .sellon-icons-payement-h,
+.sellon .container-1300 .common-text .sellon-icons-payement-two,
+.sellon .container-1300 .common-text .sellon-icons-payement,
+.sellon .container-1300 .common-text .sellon-icons-registration-h,
+.sellon .container-1300 .common-text .sellon-icons-registration,
+.sellon .container-1300 .common-text .sellon-icons-sell,
+.sellon .container-1300 .common-text .sellon-icons-shipping-big,
+.sellon .container-1300 .common-text .sellon-icons-shipping-h,
+.sellon .container-1300 .common-text .sellon-icons-shipping,
+.sellon .container-1300 .common-text .sellon-icons-support,
+.sellon .grow-business .grow-process-mob .sellon-icons-call,
+.sellon .grow-business .grow-process-mob .sellon-icons-cart,
+.sellon .grow-business .grow-process-mob .sellon-icons-cataloging-h,
+.sellon .grow-business .grow-process-mob .sellon-icons-cataloging,
+.sellon .grow-business .grow-process-mob .sellon-icons-heading,
+.sellon .grow-business .grow-process-mob .sellon-icons-million,
+.sellon .grow-business .grow-process-mob .sellon-icons-payement-h,
+.sellon .grow-business .grow-process-mob .sellon-icons-payement-two,
+.sellon .grow-business .grow-process-mob .sellon-icons-payement,
+.sellon .grow-business .grow-process-mob .sellon-icons-registration-h,
+.sellon .grow-business .grow-process-mob .sellon-icons-registration,
+.sellon .grow-business .grow-process-mob .sellon-icons-sell,
+.sellon .grow-business .grow-process-mob .sellon-icons-shipping-big,
+.sellon .grow-business .grow-process-mob .sellon-icons-shipping-h,
+.sellon .grow-business .grow-process-mob .sellon-icons-shipping,
+.sellon .grow-business .grow-process-mob .sellon-icons-support,
+.sellon .grow-business .grow-process-mob li.million:before,
+.sellon .grow-business .grow-process-mob li.support:before,
+.sellon .grow-business .grow-process-mob li.shipping:before,
+.sellon .grow-business .grow-process-mob li.contact:before,
+.sellon .faq-box .tab-links li .sellon-icons-call,
+.sellon .faq-box .tab-links li .sellon-icons-cart,
+.sellon .faq-box .tab-links li .sellon-icons-cataloging-h,
+.sellon .faq-box .tab-links li .sellon-icons-cataloging,
+.sellon .faq-box .tab-links li .sellon-icons-heading,
+.sellon .faq-box .tab-links li .sellon-icons-million,
+.sellon .faq-box .tab-links li .sellon-icons-payement-h,
+.sellon .faq-box .tab-links li .sellon-icons-payement-two,
+.sellon .faq-box .tab-links li .sellon-icons-payement,
+.sellon .faq-box .tab-links li .sellon-icons-registration-h,
+.sellon .faq-box .tab-links li .sellon-icons-registration,
+.sellon .faq-box .tab-links li .sellon-icons-sell,
+.sellon .faq-box .tab-links li .sellon-icons-shipping-big,
+.sellon .faq-box .tab-links li .sellon-icons-shipping-h,
+.sellon .faq-box .tab-links li .sellon-icons-shipping,
+.sellon .faq-box .tab-links li .sellon-icons-support,
+.sellon .m-police .service .sellon-icons-call,
+.sellon .m-police .service .sellon-icons-cart,
+.sellon .m-police .service .sellon-icons-cataloging-h,
+.sellon .m-police .service .sellon-icons-cataloging,
+.sellon .m-police .service .sellon-icons-heading,
+.sellon .m-police .service .sellon-icons-million,
+.sellon .m-police .service .sellon-icons-payement-h,
+.sellon .m-police .service .sellon-icons-payement-two,
+.sellon .m-police .service .sellon-icons-payement,
+.sellon .m-police .service .sellon-icons-registration-h,
+.sellon .m-police .service .sellon-icons-registration,
+.sellon .m-police .service .sellon-icons-sell,
+.sellon .m-police .service .sellon-icons-shipping-big,
+.sellon .m-police .service .sellon-icons-shipping-h,
+.sellon .m-police .service .sellon-icons-shipping,
+.sellon .m-police .service .sellon-icons-support {
+  background-image: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/sell-on-wooden/sellon-icons-sd14c90fd4c.png');
+  background-repeat: no-repeat;
+}
+
+.font-light,
+.sellon .container-1300 .common-text,
+.sellon .sellon-banner span,
+.sellon .sellon-banner-detail .text,
+.sellon .sellon-banner-detail .right span,
+.sellon .sellon-banner-detail .right a,
+.sellon .sellon-banner-detail label,
+.sellon .sellon-banner-detail .heading,
+.sellon .grow-business .grow-process-mob p,
+.sellon .grow-business .grow-process-mob .number p,
+.sellon .faq-box .smk_accordion .acc_content,
+.sellon .m-police .tab-content p,
+.sellon .m-police .tab-content li,
+.sellon .m-police .service p {
+  font-family: 'robotolight';
+}
+
+.font-medium,
+.sellon .container-1300 .common-text strong,
+.sellon .sellon-banner .heading,
+.sellon .sellon-banner-detail .right strong {
+  font-family: 'robotomedium';
+  font-weight: normal;
+}
+
+.font-awesome,
+.sellon .sellon-banner-detail .right span:after {
+  font-family: 'fontawesome';
+  font-weight: normal;
+}
+
+.sellon {
+  padding-bottom: 30px;
+}
+
+.sellon .container-1300 {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.sellon .container-1300 .common-text {
+  text-align: center !important;
+  font-size: 1.875rem;
+  color: #000;
+  margin-bottom: 20px;
+  border: none;
+  line-height: normal;
+  overflow: hidden;
+}
+
+.sellon .container-1300 .common-text .sellon-icons-call {
+  background-position: 0 0;
+}
+
+.sellon .container-1300 .common-text .sellon-icons-cart {
+  background-position: 0 -21px;
+}
+
+.sellon .container-1300 .common-text .sellon-icons-cataloging-h {
+  background-position: 0 -89px;
+}
+
+.sellon .container-1300 .common-text .sellon-icons-cataloging {
+  background-position: 0 -151px;
+}
+
+.sellon .container-1300 .common-text .sellon-icons-heading {
+  background-position: 0 -213px;
+}
+
+.sellon .container-1300 .common-text .sellon-icons-million {
+  background-position: 0 -231px;
+}
+
+.sellon .container-1300 .common-text .sellon-icons-payement-h {
+  background-position: 0 -299px;
+}
+
+.sellon .container-1300 .common-text .sellon-icons-payement-two {
+  background-position: 0 -361px;
+}
+
+.sellon .container-1300 .common-text .sellon-icons-payement {
+  background-position: 0 -429px;
+}
+
+.sellon .container-1300 .common-text .sellon-icons-registration-h {
+  background-position: 0 -491px;
+}
+
+.sellon .container-1300 .common-text .sellon-icons-registration {
+  background-position: 0 -553px;
+}
+
+.sellon .container-1300 .common-text .sellon-icons-sell {
+  background-position: 0 -615px;
+}
+
+.sellon .container-1300 .common-text .sellon-icons-shipping-big {
+  background-position: 0 -683px;
+}
+
+.sellon .container-1300 .common-text .sellon-icons-shipping-h {
+  background-position: 0 -751px;
+}
+
+.sellon .container-1300 .common-text .sellon-icons-shipping {
+  background-position: 0 -813px;
+}
+
+.sellon .container-1300 .common-text .sellon-icons-support {
+  background-position: 0 -875px;
+}
+
+.sellon .container-1300 .common-text strong {
+  display: inline-block;
+}
+
+.sellon .container-1300 .common-text p {
+  font-size: 0.875rem;
+  line-height: 25px;
+  text-align: center !important;
+  padding: 15px 0px;
+}
+
+.sellon .container-1300 .common-text i {
+  display: inline-block;
+  width: 55px;
+  height: 17px;
+}
+
+.sellon .container-1300 .btn-selling {
+  background: #e57200;
+  font-size: 0.9375rem;
+  margin-top: 20px;
+  color: #fff;
+  display: inline-block;
+  padding: 12px 40px;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  box-sizing: border-box;
+}
+
+.sellon .container-1300 .btn-selling:hover {
+  background: #cb661d;
+}
+
+.sellon .container-1300 .text-space {
+  padding-left: 10px;
+}
+
+.sellon .sellon-banner {
+  background: url('https://wsnew2024.s3.ap-south-1.amazonaws.com/static-webmedia/images/sell-on-wooden/banner.jpg')
+    no-repeat 0 0;
+  box-sizing: border-box;
+  height: 420px;
+  margin-top: 0px;
+  text-align: center;
+  color: #fff;
+  padding-top: 60px;
+}
+
+.sellon .sellon-banner span {
+  border-bottom: 4px solid #e57200;
+  font-size: 1.25rem;
+  display: inline-block;
+  padding-bottom: 12px;
+  margin-bottom: 10px;
+}
+
+.sellon .sellon-banner .heading {
+  font-size: 2.5rem;
+  line-height: normal;
+}
+
+.sellon .sellon-banner p {
+  font-size: 0.9375rem;
+  padding: 5px 0px;
+}
+
+.sellon .sellon-banner article {
+  float: right;
+  padding-top: 60px;
+  box-sizing: border-box;
+}
+
+.sellon .sell-wrapper {
+  background: #fff;
+}
+
+.sellon .sellon-banner-detail {
+  background: #f4f4f4;
+  margin-top: 80px;
+}
+
+.sellon .sellon-banner-detail .container {
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  -webkit-box-shadow: none;
+  -moz-box-shadow: none;
+  box-shadow: none;
+}
+
+.sellon .sellon-banner-detail form {
+  margin: 0;
+  padding: 0;
+  background: none;
+  -webkit-box-shadow: none;
+  -moz-box-shadow: none;
+  box-shadow: none;
+  width: 585px;
+  margin: 20px auto 0;
+  padding-bottom: 80px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.sellon .sellon-banner-detail form .title {
+  font-size: 16px;
+  color: #000000;
+  font-family: robotomedium;
+  display: block;
+  width: 100%;
+  font-weight: normal;
+}
+
+.sellon .sellon-banner-detail .full {
+  width: 100%;
+}
+
+.sellon .sellon-banner-detail .form-control {
+  margin-top: 15px;
+  background: #fff;
+}
+
+.sellon .sellon-banner-detail .text {
+  color: #333;
+  text-align: center;
+  padding: 10px 45px 25px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.sellon .sellon-banner-detail .inset {
+  padding: 45px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.sellon .sellon-banner-detail .export-heading {
+  text-align: left;
+}
+
+.sellon .sellon-banner-detail .export-form .personal_detail {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.sellon
+  .sellon-banner-detail
+  .export-form
+  .personal_detail
+  .bottom
+  .box-code
+  .form-control {
+  margin-top: 0;
+}
+
+.sellon .sellon-banner-detail .export-form .selector {
+  position: relative;
+  left: 0px;
+  top: 0;
+}
+
+.sellon .sellon-banner-detail .right {
+  width: 330px;
+  text-align: center;
+  border-left: 1px solid #e5e5e5;
+  position: relative;
+}
+
+.sellon .sellon-banner-detail .right span {
+  font-size: 1.5rem;
+}
+
+.sellon .sellon-banner-detail .right span:after {
+  display: inline-block;
+  text-align: center;
+  content: '\f0d7';
+  color: #cccccc;
+}
+
+.sellon .sellon-banner-detail .right strong {
+  display: block;
+}
+
+.sellon .sellon-banner-detail .right a {
+  display: block;
+  color: #000;
+  font-size: 1.125rem;
+  margin-top: 30px;
+}
+
+.sellon .sellon-banner-detail .right i {
+  font-size: 2.25rem;
+  color: #e57200;
+}
+
+.sellon .sellon-banner-detail .right:before {
+  position: absolute;
+  top: 50%;
+  transform: translate(0, -50%);
+  -webkit-transform: translate(0, -50%);
+  -ms-transform: translate(0, -50%);
+  -o-transform: translate(0, -50%);
+  width: 3px;
+  height: 32px;
+  content: '';
+  background: #e57200;
+  left: -2px;
+}
+
+.sellon .sellon-banner-detail label {
+  display: block;
+  font-size: 13px;
+  color: #000;
+}
+
+.sellon .sellon-banner-detail label input[type='checkbox'] {
+  vertical-align: middle;
+  margin-right: 10px;
+  width: 15px;
+  height: 15px;
+}
+
+.sellon .sellon-banner-detail .categorie {
+  border: 1px solid #b7b7b7;
+  background: #fff;
+  font-size: 13px;
+  color: #616161;
+  padding: 5px 20px;
+  margin: 15px 0px 25px;
+  width: 100%;
+  height: 180px;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  overflow: auto;
+}
+
+.sellon .sellon-banner-detail .heading {
+  font-size: 24px;
+  color: #000;
+  text-align: center;
+  padding-top: 25px;
+  display: block;
+}
+
+.sellon .sellon-banner-detail .heading strong {
+  font-family: robotomedium;
+  font-weight: normal;
+}
+
+.sellon .sellon-banner-detail .bottom {
+  display: flex;
+}
+
+.sellon .sellon-banner-detail .selector {
+  width: 48% !important;
+  height: 42px;
+  margin-top: 15px !important;
+  border: 1px solid #b7b7b7;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  padding: 10px 5px;
+  box-sizing: border-box;
+}
+
+.sellon .sellon-banner-detail .selector span {
+  width: 100% !important;
+  height: 100% !important;
+  overflow: hidden;
+  white-space: normal;
+  text-overflow: ellipsis;
+  color: #8b8b8b;
+}
+
+.sellon .sellon-banner-detail .selector span:after {
+  top: 10px;
+}
+
+.sellon .sellon-banner-detail .selector select {
+  width: 100%;
+}
+
+.sellon .sellon-banner-detail .success {
+  margin: 10px auto 0px;
+  max-width: 520px;
+  display: block;
+}
+
+.sellon .sellon-banner-detail .CtypeDrop {
+  width: 48%;
+  color: #6b6b6b;
+  background: #fff
+    url('https://wsnew2024.s3.ap-south-1.amazonaws.com/static-webmedia/images/down-arrow.png')
+    no-repeat right center;
+  height: 42px;
+  margin-top: 15px;
+  font-size: 13px;
+  border: 1px solid #b7b7b7;
+  padding: 0px 12px;
+  box-sizing: border-box;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  appearance: none;
+  -moz-appearance: none;
+  -webkit-appearance: none;
+  white-space: normal;
+}
+
+.sellon .sellon-banner-detail .CtypeDrop select {
+  width: 100%;
+  cursor: pointer;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 22px !important;
+  border: none;
+  background: 0 0;
+  opacity: 0;
+  filter: alpha(opacity=0);
+  -moz-opacity: 0;
+  text-indent: 0.01px;
+}
+
+.sellon .sellon-banner-detail .CtypeDrop select option {
+  padding: 4px;
+  font-size: 13px;
+  border: none;
+}
+
+.sellon .grow-business {
+  border-bottom: 1px solid #dadada;
+  margin-top: 50px;
+}
+
+.sellon .grow-business img {
+  vertical-align: bottom;
+}
+
+.sellon .grow-business .grow-progrees {
+  text-align: center;
+  position: relative;
+}
+
+.sellon .grow-business .grow-process-mob {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+}
+
+.sellon .grow-business .grow-process-mob .sellon-icons-call {
+  background-position: 0 0;
+}
+
+.sellon .grow-business .grow-process-mob .sellon-icons-cart {
+  background-position: 0 -21px;
+}
+
+.sellon .grow-business .grow-process-mob .sellon-icons-cataloging-h {
+  background-position: 0 -89px;
+}
+
+.sellon .grow-business .grow-process-mob .sellon-icons-cataloging {
+  background-position: 0 -151px;
+}
+
+.sellon .grow-business .grow-process-mob .sellon-icons-heading {
+  background-position: 0 -213px;
+}
+
+.sellon .grow-business .grow-process-mob .sellon-icons-million {
+  background-position: 0 -231px;
+}
+
+.sellon .grow-business .grow-process-mob .sellon-icons-payement-h {
+  background-position: 0 -299px;
+}
+
+.sellon .grow-business .grow-process-mob .sellon-icons-payement-two {
+  background-position: 0 -361px;
+}
+
+.sellon .grow-business .grow-process-mob .sellon-icons-payement {
+  background-position: 0 -429px;
+}
+
+.sellon .grow-business .grow-process-mob .sellon-icons-registration-h {
+  background-position: 0 -491px;
+}
+
+.sellon .grow-business .grow-process-mob .sellon-icons-registration {
+  background-position: 0 -553px;
+}
+
+.sellon .grow-business .grow-process-mob .sellon-icons-sell {
+  background-position: 0 -615px;
+}
+
+.sellon .grow-business .grow-process-mob .sellon-icons-shipping-big {
+  background-position: 0 -683px;
+}
+
+.sellon .grow-business .grow-process-mob .sellon-icons-shipping-h {
+  background-position: 0 -751px;
+}
+
+.sellon .grow-business .grow-process-mob .sellon-icons-shipping {
+  background-position: 0 -813px;
+}
+
+.sellon .grow-business .grow-process-mob .sellon-icons-support {
+  background-position: 0 -875px;
+}
+
+.sellon .grow-business .grow-process-mob li {
+  position: relative;
+  margin-bottom: 20px;
+  position: absolute;
+  width: 262px;
+  margin: 0 auto;
+}
+
+.sellon .grow-business .grow-process-mob li:before {
+  position: absolute;
+  left: 0;
+  top: 0;
+  content: '';
+  width: 65px;
+  height: 68px;
+  display: none;
+}
+
+.sellon .grow-business .grow-process-mob li.million {
+  top: 85px;
+  left: 0;
+  right: 0;
+}
+
+.sellon .grow-business .grow-process-mob li.million:before {
+  background-position: 0 -231px;
+}
+
+.sellon .grow-business .grow-process-mob li.support {
+  top: 250px;
+  left: 150px;
+}
+
+.sellon .grow-business .grow-process-mob li.support:before {
+  background-position: 0 -875px;
+}
+
+.sellon .grow-business .grow-process-mob li.shipping {
+  top: 275px;
+  right: 120px;
+}
+
+.sellon .grow-business .grow-process-mob li.shipping:before {
+  background-position: 0 -683px;
+}
+
+.sellon .grow-business .grow-process-mob li.contact {
+  top: 320px;
+  right: 0;
+  left: 0;
+}
+
+.sellon .grow-business .grow-process-mob li.contact:before {
+  background-position: 0 -683px;
+}
+
+.sellon .grow-business .grow-process-mob li.contact .btn-selling {
+  margin-top: 15px;
+  text-transform: uppercase;
+}
+
+.sellon .grow-business .grow-process-mob small {
+  font-size: 1.125rem;
+  color: #e57200;
+  font-family: robotomedium;
+  display: block;
+  padding-top: 10px;
+}
+
+.sellon .grow-business .grow-process-mob p {
+  font-size: 0.875rem;
+  color: #000;
+  line-height: 25px;
+}
+
+.sellon .grow-business .grow-process-mob .number {
+  color: #000;
+  font-size: 1.25rem;
+  display: inline-block;
+}
+
+.sellon .grow-business .grow-process-mob .number p {
+  font-size: 1.125rem;
+  display: inline-block;
+}
+
+.sellon .faq-box {
+  margin-top: 50px;
+  box-sizing: border-box;
+}
+
+.sellon .faq-box .tab-links {
+  border: 1px solid #dadada;
+  width: 23%;
+  float: left;
+}
+
+.sellon .faq-box .tab-links li {
+  border-bottom: 1px solid #dadada;
+}
+
+.sellon .faq-box .tab-links li .sellon-icons-call {
+  background-position: 0 0;
+}
+
+.sellon .faq-box .tab-links li .sellon-icons-cart {
+  background-position: 0 -21px;
+}
+
+.sellon .faq-box .tab-links li .sellon-icons-cataloging-h {
+  background-position: 0 -89px;
+}
+
+.sellon .faq-box .tab-links li .sellon-icons-cataloging {
+  background-position: 0 -151px;
+}
+
+.sellon .faq-box .tab-links li .sellon-icons-heading {
+  background-position: 0 -213px;
+}
+
+.sellon .faq-box .tab-links li .sellon-icons-million {
+  background-position: 0 -231px;
+}
+
+.sellon .faq-box .tab-links li .sellon-icons-payement-h {
+  background-position: 0 -299px;
+}
+
+.sellon .faq-box .tab-links li .sellon-icons-payement-two {
+  background-position: 0 -361px;
+}
+
+.sellon .faq-box .tab-links li .sellon-icons-payement {
+  background-position: 0 -429px;
+}
+
+.sellon .faq-box .tab-links li .sellon-icons-registration-h {
+  background-position: 0 -491px;
+}
+
+.sellon .faq-box .tab-links li .sellon-icons-registration {
+  background-position: 0 -553px;
+}
+
+.sellon .faq-box .tab-links li .sellon-icons-sell {
+  background-position: 0 -615px;
+}
+
+.sellon .faq-box .tab-links li .sellon-icons-shipping-big {
+  background-position: 0 -683px;
+}
+
+.sellon .faq-box .tab-links li .sellon-icons-shipping-h {
+  background-position: 0 -751px;
+}
+
+.sellon .faq-box .tab-links li .sellon-icons-shipping {
+  background-position: 0 -813px;
+}
+
+.sellon .faq-box .tab-links li .sellon-icons-support {
+  background-position: 0 -875px;
+}
+
+.sellon .faq-box .tab-links li:last-child {
+  border-bottom: none;
+}
+
+.sellon .faq-box .tab-links li.active a {
+  color: #e57200;
+}
+
+.sellon .faq-box .tab-links li.active a small {
+  display: block;
+}
+
+.sellon .faq-box .tab-links a {
+  font-size: 0.9375rem;
+  color: #000;
+  text-align: center;
+  display: block;
+  padding: 20px 0px;
+}
+
+.sellon .faq-box .tab-links a:hover {
+  color: #e57200;
+}
+
+.sellon .faq-box .tab-links a:hover small {
+  display: block;
+}
+
+.sellon .faq-box .tab-links i,
+.sellon .faq-box .tab-links small {
+  display: block;
+  width: 62px;
+  height: 62px;
+  margin: 0 auto 8px;
+}
+
+.sellon .faq-box .tab-links small {
+  display: none;
+}
+
+.sellon .faq-box .tab-content {
+  width: 74%;
+  margin-left: 25px;
+  float: left;
+}
+
+.sellon .faq-box .tab-content table {
+  border-collapse: collapse;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.sellon .faq-box .tab-content table td,
+.sellon .faq-box .tab-content table th {
+  border: 1px solid #dadada;
+  padding: 10px;
+}
+
+.sellon .faq-box .smk_accordion .acc_head .acc_icon_expand {
+  left: inherit;
+  right: 10px;
+  background: none;
+}
+
+.sellon .faq-box .smk_accordion .acc_active > .acc_head .acc_icon_expand {
+  background: none;
+}
+
+.sellon .faq-box .acc_active .acc_head {
+  background: none;
+  border-bottom: none;
+}
+
+.sellon .faq-box .smk_accordion .accordion_in {
+  margin: 0px 0px 20px;
+}
+
+.sellon
+  .faq-box
+  .smk_accordion
+  .acc_active
+  > .acc_head
+  .acc_icon_expand:before {
+  color: #000;
+}
+
+.sellon .faq-box .smk_accordion .acc_content {
+  font-size: 0.8125rem;
+  border-top: none;
+  padding: 0px 20px;
+}
+
+.sellon .faq-box .smk_accordion .acc_content span {
+  padding-bottom: 10px;
+  display: block;
+  color: #000;
+}
+
+.sellon .faq-box .point {
+  position: relative;
+  display: inline-block;
+  padding-left: 15px;
+}
+
+.sellon .faq-box .point:before {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: #000;
+  left: 0;
+  top: 5px;
+  content: '';
+  -moz-border-radius: 100%;
+  -webkit-border-radius: 100%;
+  -khtml-border-radius: 100%;
+  border-radius: 100%;
+}
+
+.sellon .faq-box .sub-heading {
+  font-size: 0.875rem;
+  padding-bottom: 10px;
+  font-family: robotomedium;
+}
+
+.sellon .faq-box .btn-selling {
+  float: right;
+  margin-top: 0px;
+}
+
+.sellon .faq-box .acc_content {
+  height: 325px;
+}
+
+.sellon .m-police {
+  margin-top: 50px;
+}
+
+.sellon .m-police .tab-links {
+  padding-left: 25px;
+}
+
+.sellon .m-police .tab-links li {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 15px;
+  border-bottom: 5px solid transparent;
+}
+
+.sellon .m-police .tab-links li a {
+  font-size: 1.125rem;
+  color: #000;
+  font-family: robotomedium;
+  display: block;
+  padding: 0 8px;
+}
+
+.sellon .m-police .tab-links li.active {
+  border-bottom: 5px solid #e57200;
+}
+
+.sellon .m-police .tab-content {
+  padding: 40px 30px;
+  border: 1px solid #dadada;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  height: 380px;
+  overflow: auto;
+}
+
+.sellon .m-police .tab-content p,
+.sellon .m-police .tab-content li {
+  font-size: 0.8125rem;
+  line-height: 22px;
+  padding-bottom: 20px;
+  color: #000;
+}
+
+.sellon .m-police .tab-content small {
+  color: #000000;
+  font-size: 0.8125rem;
+  font-family: robotomedium;
+}
+
+.sellon .m-police .tab-content ol {
+  list-style-type: decimal;
+  margin-left: 20px;
+}
+
+.sellon .m-police .tab-content .point {
+  position: relative;
+  display: inline-block;
+  padding-left: 15px;
+}
+
+.sellon .m-police .tab-content .point:before {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: #000;
+  left: 0;
+  top: 5px;
+  content: '';
+  -moz-border-radius: 100%;
+  -webkit-border-radius: 100%;
+  -khtml-border-radius: 100%;
+  border-radius: 100%;
+}
+
+.sellon .m-police .service .sellon-icons-call {
+  background-position: 0 0;
+}
+
+.sellon .m-police .service .sellon-icons-cart {
+  background-position: 0 -21px;
+}
+
+.sellon .m-police .service .sellon-icons-cataloging-h {
+  background-position: 0 -89px;
+}
+
+.sellon .m-police .service .sellon-icons-cataloging {
+  background-position: 0 -151px;
+}
+
+.sellon .m-police .service .sellon-icons-heading {
+  background-position: 0 -213px;
+}
+
+.sellon .m-police .service .sellon-icons-million {
+  background-position: 0 -231px;
+}
+
+.sellon .m-police .service .sellon-icons-payement-h {
+  background-position: 0 -299px;
+}
+
+.sellon .m-police .service .sellon-icons-payement-two {
+  background-position: 0 -361px;
+}
+
+.sellon .m-police .service .sellon-icons-payement {
+  background-position: 0 -429px;
+}
+
+.sellon .m-police .service .sellon-icons-registration-h {
+  background-position: 0 -491px;
+}
+
+.sellon .m-police .service .sellon-icons-registration {
+  background-position: 0 -553px;
+}
+
+.sellon .m-police .service .sellon-icons-sell {
+  background-position: 0 -615px;
+}
+
+.sellon .m-police .service .sellon-icons-shipping-big {
+  background-position: 0 -683px;
+}
+
+.sellon .m-police .service .sellon-icons-shipping-h {
+  background-position: 0 -751px;
+}
+
+.sellon .m-police .service .sellon-icons-shipping {
+  background-position: 0 -813px;
+}
+
+.sellon .m-police .service .sellon-icons-support {
+  background-position: 0 -875px;
+}
+
+.sellon .m-police .service li {
+  text-align: center;
+  width: 33%;
+  vertical-align: top;
+  padding: 15px 30px;
+  display: inline-block;
+  box-sizing: border-box;
+}
+
+.sellon .m-police .service i {
+  display: block;
+  width: 65px;
+  height: 68px;
+  margin: 0 auto;
+}
+
+.sellon .m-police .service span {
+  font-size: 1.125rem;
+  color: #000;
+  display: block;
+  font-family: robotomedium;
+  padding: 15px 0px 10px;
+}
+
+.sellon .m-police .service p {
+  font-size: 0.875rem;
+  color: #000;
+  line-height: 25px;
+}
+
+.sellon .m-police table {
+  border-collapse: collapse;
+  margin-bottom: 10px;
+  text-align: left;
+  width: 100%;
+}
+
+.sellon .m-police table td,
+.sellon .m-police table th {
+  border: 1px solid #dadada;
+  padding: 10px;
+}
+
+.sellon .m-police .customer-detail ul li {
+  padding-bottom: 0px;
+  list-style-type: circle;
+  padding-left: 10px;
+}
+
+.sellon .m-police .title {
+  font-size: 0.875rem;
+  font-family: robotomedium;
+}
+
+.sellon .success {
+  position: relative;
+  background: url(../image/success.png) 5px 15px no-repeat #eaf7d9;
+  border: 1px solid #ccc;
+  margin: 10px auto 0px;
+  max-width: 520px;
+  display: block;
+  padding: 10px 10px 10px 33px;
+  color: #555;
+}
+
+.export-form .form-control {
+  border: 1px solid #b7b7b7;
+  height: 42px;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  width: 48%;
+  margin-top: 20px;
+  padding: 10px;
+}
+
+.export-form .bottom {
+  justify-content: flex-end;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.export-form .box-code .form-control {
+  padding-right: 210px;
+  margin: 0;
+  width: 100%;
+  height: 37px;
+}
+
+.export-form .box-code {
+  position: relative;
+  width: 60%;
+}
+
+.export-form .box-code img {
+  position: absolute;
+  top: 1px;
+  right: 45px;
+}
+
+.export-form .box-code #reload {
+  border: 0;
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/export/reload.png')
+    no-repeat;
+  cursor: pointer;
+  width: 35px;
+  height: 35px;
+  position: absolute;
+  top: 1px;
+  right: 6px;
+  outline: 0;
+}
+
+.export-form .btn {
+  border: 0;
+  border-radius: 3px;
+  margin-left: 14px;
+  padding: 5px 25px;
+  cursor: pointer;
+}
+
+@media only screen and (max-width: 1099px) {
+  .container-1300 {
+    width: 100%;
+  }
+
+  .container-1300 .sellon-banner .heading {
+    font-size: 1.875rem;
+  }
+
+  .container-1300 .sellon-banner p {
+    font-size: 0.875rem;
+  }
+
+  .container-1300 .sellon .common-text {
+    font-size: 1.6875rem;
+    padding: 0;
+  }
+
+  .container-1300 .sellon .common-text p {
+    padding: 10px 0px;
+  }
+
+  .container-1300 .grow-business {
+    margin-top: 35px;
+  }
+
+  .container-1300 .grow-business .grow-process-mob li.support {
+    left: 75px;
+  }
+
+  .container-1300 .grow-business .grow-process-mob li.shipping {
+    right: 50px;
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .sellon .common-text {
+    margin: 0;
+    font-size: 27px;
+  }
+
+  .sellon .common-text p {
+    padding: 10px 0;
+  }
+
+  .sellon .sellon-banner {
+    height: auto;
+    background-size: 100%;
+    background-position: right top;
+    padding: 40px 0 25px;
+  }
+
+  .sellon .sellon-banner article {
+    padding-top: 0;
+  }
+
+  .sellon .sellon-banner .heading {
+    font-size: 22px;
+    margin: 0;
+  }
+
+  .sellon .sellon-banner p {
+    font-size: 12px;
+  }
+
+  .sellon .grow-business .grow-process-mob li {
+    width: 210px;
+  }
+
+  .sellon .grow-business .grow-process-mob li.million {
+    top: 60px;
+  }
+
+  .sellon .grow-business .grow-process-mob small {
+    font-size: 14px;
+  }
+
+  .sellon .grow-business .grow-process-mob p {
+    font-size: 12px;
+    line-height: 20px;
+  }
+
+  .sellon .grow-business .grow-process-mob li.support {
+    left: 40px;
+    top: 180px;
+  }
+
+  .sellon .grow-business .grow-process-mob li.shipping {
+    right: 35px;
+    top: 200px;
+  }
+
+  .sellon .grow-business .grow-process-mob li.contact {
+    top: 220px;
+  }
+
+  .sellon .grow-business .grow-process-mob .number {
+    font-size: 16px;
+    padding-top: 12px;
+  }
+
+  .sellon .grow-business .grow-process-mob .number p {
+    font-size: 14px;
+  }
+
+  .sellon .faq-box {
+    margin-top: 35px;
+  }
+
+  .sellon .faq-box .tab-content {
+    margin-left: 18px;
+  }
+
+  .sellon .faq-box .smk_accordion .accordion_in {
+    text-align: left;
+  }
+
+  .sellon .faq-box .tab-links a {
+    line-height: 24px;
+  }
+
+  .sellon .m-police .service li {
+    width: 32%;
+    padding: 15px;
+  }
+}
+
+.smk_accordion .accordion_in {
+  position: relative;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+.smk_accordion .accordion_in .acc_head {
+  position: relative;
+  padding: 10px;
+  font-size: 15px;
+  color: #000;
+  display: block;
+  cursor: pointer;
+  border: 1px solid #eeecec;
+}
+
+.smk_accordion .accordion_in .acc_head .acc_icon_expand {
+  display: block !important;
+  width: 18px;
+  height: 18px;
+  position: absolute;
+  left: 0;
+  top: 24%;
+  background: #a9a9a9;
+  padding: 0 !important;
+}
+
+.smk_accordion .accordion_in .acc_head .acc_icon_expand:before {
+  content: '+';
+  color: #000;
+  position: absolute;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 20px;
+  top: -4px;
+}
+
+.smk_accordion .accordion_in .acc_content {
+  background: #fff;
+  padding: 15px 10px;
+  border: 1px solid #eeecec;
+  font-size: 12px;
+  color: #000;
+  line-height: 20px;
+}
+
+.smk_accordion .accordion_in.acc_active > .acc_head .acc_icon_expand {
+  background: #e9833a;
+}
+
+.smk_accordion .accordion_in.acc_active > .acc_head .acc_icon_expand:before {
+  content: '-';
+  color: #fff;
+}
+
+.acc_active .acc_head {
+  background: #bb5d1d;
+  color: #fff;
+}
+
+.smk_accordion {
+  margin-top: 30px;
+}
+
+/*# sourceMappingURL=sell-on-woodenstreet.css.map */

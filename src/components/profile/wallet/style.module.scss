@@ -1,0 +1,144 @@
+.orderSection {
+  margin-top: 40px;
+  border-radius: 2px;
+  box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  margin-bottom: 100px;
+  display: flex;
+  flex-direction: column;
+  min-height: 690px;
+}
+
+
+.cardheader {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px 20px;
+  border-bottom: 1px solid rgba(245, 245, 245, 1);
+  border-radius: 5px;
+  background-color: #fff;
+  z-index: 10;
+
+  .leftside h3 {
+    margin: 0;
+    font-size: 1.5em;
+  }
+
+  .leftside p {
+    margin: 5px 0 0;
+    color: #666;
+  }
+}
+
+// 
+.walletContainer {
+  width: 100%;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.balanceContainer {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+  background-color: #F5F5F5;
+
+  .balanceImage {
+    margin-right: 20px;
+    min-width: 35px;
+    width: 35px;
+    height: auto;
+  }
+
+  h2 {
+    font-size: 16px;
+    line-height: 24px;
+    color: #000;
+    font-weight: 500;
+    margin-bottom: 0px;
+    margin-top: 0;
+  }
+
+  h1 {
+    font-size: 22px;
+    line-height: 26px;
+    font-weight: 500;
+    margin-bottom: 0px;
+    margin-top: 0;
+    color: #E27A34;
+  }
+}
+
+.empty-wallet {
+  text-align: center;
+  margin-top: 60px;
+
+  p {
+    margin-top: 15px;
+    font-size: 1rem;
+    font-family: "robotolight";
+  }
+}
+
+.balance {
+  color: orange;
+}
+
+.transactionsContainer {
+  padding: 0px;
+
+  h3 {
+    margin-top: 0;
+    padding: 20px;
+    padding-bottom: 0;
+  }
+}
+
+.transactionsTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.transactionsTable th,
+.transactionsTable td {
+  border-bottom: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+  background-color: #fff;
+  padding: 12px 20px;
+  font-size: 14px;
+  line-height: 20px;
+  color: #333333;
+}
+
+.transactionsTable th {
+  background-color: #fff;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  color: #333333;
+}
+
+.deposit {
+  color: #4CAF4F !important;
+}
+
+// 
+
+@media (max-width: 767px) {
+
+  .cardheader {
+    flex-direction: column;
+    width: 100%;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    .leftside {
+      margin-bottom: 10px;
+    }
+  }
+
+}

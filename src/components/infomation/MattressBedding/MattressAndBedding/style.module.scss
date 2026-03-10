@@ -1,0 +1,55 @@
+.mattressAndBedding {
+    padding: 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+  }
+  
+  .header {
+    margin-bottom: 20px;
+  }
+  
+  .title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .description {
+    font-size: 16px;
+    color: #666;
+    margin-top: 10px;
+  }
+  
+  .itemsGrid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .itemCard {
+    text-decoration: none;
+    color: #000;
+    width: 150px;
+    text-align: center;
+  }
+  
+  .itemCard:hover {
+    transform: scale(1.05);
+    transition: 0.3s ease-in-out;
+  }
+  
+  .image {
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+  }
+  
+  .itemTitle {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #333;
+  }
+  

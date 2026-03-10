@@ -1,0 +1,219 @@
+
+
+.categories-section {
+    // padding-bottom: 30px;
+
+    .section-title {
+        text-align: center;
+        margin-bottom: 30px;
+        max-width: 66%;
+        margin-left: auto;
+        margin-right: auto;
+
+        h2 {
+            font-size: 24px;
+            font-weight: 500;
+            line-height: 32px;
+            letter-spacing: 0.5px;
+            color: #333333;
+            margin-bottom: 2px;
+            margin-top: 0;
+            font-family: "pangrammedium";
+
+        }
+
+        p {
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 20px;
+            letter-spacing: 0.5px;
+            color: #515151;
+            font-family: "pangramregular";
+
+            .read-more {
+                color: #E27A34;
+            }
+        }
+
+    }
+
+    .categories-inner {
+        grid-template-columns: repeat(5, 1fr);
+        display: grid;
+        max-width: 1070px;
+        margin: 0 auto;
+        gap: 10px;
+
+        .categories-card {
+            text-align: center;
+            margin-bottom: 25px;
+
+            &:hover {
+                .categories-card-text {
+                    h6 {
+                        color: #E27A34;
+                    }
+                }
+            }
+
+            .categories-card-img {
+                width: 100%;
+                height: 168px;
+
+                img {
+                    height: 100%;
+                    width: 100%;
+                    object-fit: cover;
+                }
+            }
+
+            .categories-card-text {
+                padding: 5px;
+
+                h6 {
+                    font-weight: 400;
+                    line-height: 20px;
+                    font-size: 15px;
+                    color: #333333;
+                    letter-spacing: 0.5px;
+                    transition: 0.5s ease-in-out;
+                    margin: 0;
+                    font-family: "pangramregular";
+                    
+                    
+                }
+            }
+        }
+    }
+}
+
+
+// responsive start
+@media only screen and (max-width: 1366px) {
+
+    .categories-section {
+        .section-title {
+            margin-bottom: 25px;
+
+        }
+
+        .categories-inner {
+            .categories-card {
+                margin-bottom: 20px;
+            }
+        }
+    }
+
+}
+
+@media only screen and (max-width: 1199px) {
+
+    .categories-section {
+        .section-title {
+            margin-bottom: 20px;
+            max-width: 78%;
+
+            h2 {
+                font-size: 22px;
+                line-height: 28px;
+
+            }
+
+        }
+
+        .categories-inner {
+            .categories-card {
+                margin-bottom: 20px;
+
+            }
+        }
+    }
+
+}
+
+@media only screen and (max-width: 991px) {
+
+    .categories-section {
+        .categories-inner {
+            grid-template-columns: repeat(4, 1fr);
+
+            .categories-card {
+                margin-bottom: 15px;
+
+                .categories-card-text {
+                    h6 {
+                        font-size: 14px;
+                        line-height: 18px;
+                    }
+                }
+            }
+        }
+    }
+
+}
+
+@media only screen and (max-width: 767px) {
+
+    .categories-section {        
+        padding: 20px 10px 10px;
+
+        .section-title {
+            margin-bottom: 15px;
+            max-width: 100%;
+
+            h2 {
+                font-size: 20px;
+                margin-bottom: 2px;
+                line-height: 26px;
+            }
+
+            p {
+                font-size: 13px;
+                line-height: 20px;
+
+            }
+        }
+
+        .categories-inner {
+            grid-template-columns: repeat(3, 1fr);
+            gap: 5px;
+
+            .categories-card {
+                margin-bottom: 10px;
+
+                .categories-card-img {
+                    height: 150px;
+                }
+
+                .categories-card-text {
+                    h6 {
+                        font-size: 12px;
+                        line-height: 14px;
+                    }
+                }
+            }
+        }
+    }
+
+}
+
+@media only screen and (max-width: 480px) {
+    .categories-section {
+        .categories-inner {
+            .categories-card {
+                margin-bottom: 10px;
+
+                .categories-card-img {
+                    height: 96px;
+                }
+
+               
+            }
+        }
+    }
+
+
+}
+
+
+// responsive end

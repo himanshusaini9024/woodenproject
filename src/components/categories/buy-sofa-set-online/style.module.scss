@@ -1,0 +1,100 @@
+.sofasettextsection {
+    padding: 20px 0px;
+    .sofasettextinner{
+        max-width: 96%;
+    margin: auto;
+    padding: 0px 15px;
+    }
+
+    h2 {
+        padding: 10px 0px 5px;
+        margin: 0;
+        letter-spacing: 0.015em;
+        color: #333333;
+        font-family: "pangrammedium";
+        line-height: 23px;
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    h3 {
+        color: #333333;
+        line-height: 21px;
+        font-size: 18px;
+        font-weight: 500;
+        padding: 10px 0px 5px;
+        margin: 0;
+        letter-spacing: 0.015em;
+        font-family: "pangrammedium";
+
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 22px;
+        margin: 0 0 10px;
+        color: #515151;
+        font-weight: 400;
+        text-align: justify;
+        font-family: "pangramregular";
+        letter-spacing: 0.5px;
+        strong{
+            color: #333333;
+            font-family: "pangrammedium";
+        }
+    }
+
+    a {
+        text-decoration: underline;
+    }
+
+    ol {
+        li {
+            strong {
+                color: #333333;
+                font-family: "pangrammedium";
+            }
+
+            font-size: 16px;
+            line-height: 22px;
+            margin: 0 0 10px;
+            color: #515151;
+            font-weight: 400;
+            text-align: justify;
+            font-family: "pangramregular";
+            letter-spacing: 0.5px;
+
+        }
+    }
+    table{
+        border-collapse: collapse;
+        text-align: left;
+        thead{
+            th{
+                font-family: "pangrammedium";
+                padding: 6px;
+                border: 1px solid #c1c1c1;
+                font-weight: normal;
+                font-size: 14px;
+                line-height: 18px;
+                color: #646464;
+            }
+        }
+        tbody{
+            td{
+                padding: 6px;
+                border: 1px solid #c1c1c1;
+                color: #8B8B8B;
+                font-family: "pangramregular";
+                font-size: 13px;
+                line-height: 15px;
+                font-weight: normal;
+                a{
+                    color: #e57200;
+                 cursor: pointer;
+                 text-decoration: none;
+                }
+            }
+        }
+    }
+}

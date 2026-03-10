@@ -1,0 +1,89 @@
+.sofasetsection {
+  padding-top: 50px;
+
+  .sofasetheading {
+    text-align: center;
+    margin-bottom: 45px;
+
+    h2 {
+      font-size: 28px;
+      line-height: 32px;
+      color: #333333;
+      font-weight: 500;
+      font-family: pangrammedium;
+      margin: 0px 0px 4px;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 20px;
+      font-family: pangramregular;
+      color: #515151;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      position: relative;
+      // overflow: hidden;
+      min-height: 20px;
+      height: 100%;
+      margin: 0px auto;
+      max-width: 650px;
+
+      b {
+        font-weight: 500;
+        color: #333;
+        font-size: 15px;
+      }
+    }
+
+    .readmore {
+      color: #e57200;
+      font-size: 14px;
+      position: absolute;
+      right: 0px;
+      z-index: 1;
+      top: 0px;
+      background-color: #fff;
+      padding: 1px 4px;
+      cursor: pointer;
+    }
+  }
+
+  .sofasetcontent {
+    padding-bottom: 20px;
+    @media (min-width: 767px) {
+      border-bottom: 1px solid #e5e5e5;
+    }
+  }
+
+  .sofasetcard {
+    display: block;
+    margin-bottom: 20px;
+    text-align: center;
+
+    img {
+      height: auto;
+      margin: 0 auto;
+    }
+
+    .sofasettext {
+      padding: 10px 0px 5px;
+
+      h4 {
+        font-size: 15px;
+        line-height: 20px;
+        color: #333;
+        font-weight: 400;
+        margin: 0px 0px;
+        font-family: pangramregular;
+      }
+    }
+
+    &:hover {
+      .sofasettext {
+        h4 {
+          color: #e57200;
+        }
+      }
+    }
+  }
+}

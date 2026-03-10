@@ -1,0 +1,679 @@
+.common-details.container-1200 {
+  padding: 0 !important;
+}
+.clearfix:before,
+.clearfix:after {
+  content: '';
+  display: table;
+}
+.clearfix:after {
+  clear: both;
+}
+body {
+  font-size: 14px;
+}
+.container {
+  padding: 0 10px;
+}
+.slick-slider {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -ms-touch-action: pan-y;
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+}
+.slick-list {
+  position: relative;
+  overflow: hidden;
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+.slick-list:focus {
+  outline: none;
+}
+.slick-list.dragging {
+  cursor: pointer;
+  cursor: hand;
+}
+.slick-slider .slick-track,
+.slick-slider .slick-list {
+  -webkit-transform: translate3d(0, 0, 0);
+  -moz-transform: translate3d(0, 0, 0);
+  -ms-transform: translate3d(0, 0, 0);
+  -o-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
+}
+.slick-track {
+  position: relative;
+  left: 0;
+  top: 0;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.slick-track:before,
+.slick-track:after {
+  content: '';
+  display: table;
+}
+.slick-track:after {
+  clear: both;
+}
+.slick-loading .slick-track {
+  visibility: hidden;
+}
+.slick-slide {
+  float: left;
+  height: 100%;
+  min-height: 1px;
+  display: none;
+}
+[dir='rtl'] .slick-slide {
+  float: right;
+}
+.slick-slide img {
+  display: block;
+}
+.slick-slide.slick-loading img {
+  display: none;
+}
+.slick-slide.dragging img {
+  pointer-events: none;
+}
+.slick-initialized .slick-slide {
+  display: block;
+}
+.slick-loading .slick-slide {
+  visibility: hidden;
+}
+.slick-vertical .slick-slide {
+  display: block;
+  height: auto;
+  border: 1px solid transparent;
+}
+.slick-arrow.slick-hidden {
+  display: none;
+}
+.career-banner {
+  margin-bottom: 10px;
+}
+.career-banner figure {
+  position: relative;
+  background: #fff;
+}
+.career-banner figure img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto;
+  mix-blend-mode: darken;
+}
+.career-banner figure:before {
+  content: '';
+  display: block;
+  padding-top: 60%;
+}
+.career-content {
+  color: #000;
+  font-size: 1.125rem;
+  line-height: 24px;
+  background: #fff;
+  padding: 25px 15px;
+  text-align: center;
+}
+.career-content span {
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+}
+.career-content p {
+  font-size: 0.875rem;
+  padding: 10px 0;
+}
+.btn-find {
+  font-size: 1rem;
+  color: #fff !important;
+  background: #e57200;
+  display: block;
+  width: 190px;
+  padding: 10px;
+  margin: 0 auto;
+  text-align: center;
+}
+.career-content + .page-heading-career {
+  background: #f9f9f9;
+}
+.page-heading-career {
+  color: #000;
+  font-size: 1.5625rem;
+  text-align: center;
+  padding: 20px 10px;
+  background: #fff;
+}
+.page-heading-career strong {
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  font-weight: normal;
+}
+.page-heading-career p {
+  font-size: 0.875rem;
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  padding-top: 5px;
+  line-height: 24px;
+  text-align: center !important;
+}
+.page-title-career {
+  color: #000;
+  font-size: 1.5rem;
+  background: #fff;
+  text-align: center;
+  line-height: normal;
+}
+.page-title-career span {
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+}
+.carrer-value {
+  background: #f9f9f9;
+  text-align: center;
+  padding: 0 10px 30px;
+}
+.carrer-value span {
+  font-size: 1.75rem;
+  color: #e57200;
+  display: block;
+  padding-top: 30px;
+}
+.carrer-value figure {
+  position: relative;
+  background: #f9f9f9;
+}
+.carrer-value figure img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto;
+  mix-blend-mode: darken;
+}
+.carrer-value figure:before {
+  content: '';
+  display: block;
+  padding-top: 85%;
+}
+.carrer-value p {
+  font-size: 0.875rem;
+  line-height: 24px;
+  padding: 10px 0;
+}
+.carrer-value .carrer-value-slider {
+  padding-bottom: 25px;
+}
+
+.carrer-life {
+  background: #fff;
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 25px;
+}
+.carrer-life figure {
+  position: relative;
+}
+.carrer-life figure img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto;
+  mix-blend-mode: darken;
+}
+.carrer-life figure:before {
+  content: '';
+  display: block;
+  padding-top: 54%;
+}
+.carrer-life .slick-dots {
+  margin-top: 25px !important;
+}
+.career-benfits {
+  border-bottom: 1px solid #e5e5e5;
+  padding: 0 10px 20px;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.career-benfits li {
+  background: #f9f9f9;
+  -moz-border-radius: 4px;
+  -webkit-border-radius: 4px;
+  -khtml-border-radius: 4px;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  color: #26416e;
+  text-align: center;
+  padding: 30px;
+  width: 48%;
+  margin-bottom: 15px;
+}
+.career-benfits li:hover {
+  background: #e57200;
+  color: #fff;
+  transition: all 0.5s ease;
+}
+.career-benfits img {
+  margin: 0 auto 15px;
+  display: block;
+}
+.career-event {
+  padding: 0 0;
+  background: #fff;
+}
+.career-event .event-gallery {
+  overflow: hidden;
+}
+.career-event .mover {
+  height: 386px;
+  width: 11037px;
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/mobile/images-m/career/event-big.jpg')
+    repeat-x;
+  animation: reelSlide 60s linear infinite;
+}
+@keyframes reelSlide {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-3679px, 0, 0);
+  }
+}
+.carrer-jobs {
+  background: #fff;
+  top: 0px;
+  right: -100%;
+  height: 100%;
+  width: 100%;
+  bottom: 0;
+  position: fixed;
+  z-index: 999;
+  overflow: auto;
+}
+.carrer-jobs .filter-dropedown {
+  background: #f1f2f4;
+  padding: 15px 10px;
+}
+.carrer-jobs .heading {
+  font-size: 0.875rem;
+  color: #000;
+  padding: 10px;
+  width: 46%;
+  margin: 0 5px;
+  display: inline-block;
+  position: relative;
+  vertical-align: top;
+  background: #fff
+    url('https://images.woodenstreet.de/wsnew2024/static-webmedia/mobile/images-m/career/drope.png')
+    no-repeat right 12px;
+}
+.carrer-jobs .department {
+  display: none;
+  margin-top: 10px;
+}
+.carrer-jobs .department li {
+  font-size: 0.875rem;
+}
+.carrer-jobs .department a {
+  color: #000;
+  display: block;
+  padding: 0 0 8px;
+}
+.carrer-jobs .department.active {
+  height: 100%;
+  overflow: auto;
+}
+.career-postition {
+  background: #fff;
+  margin: 0 10px;
+}
+.career-postition li {
+  background: #f9f9f9;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  padding: 20px 15px;
+  width: 100%;
+  margin-top: 10px;
+  position: relative;
+}
+.career-postition span {
+  display: block;
+  font-size: 1rem;
+  color: #26416e;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  width: 45%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.career-postition small {
+  display: block;
+  font-size: 0.8125rem;
+  color: #26416e;
+  padding-top: 5px;
+}
+.career-postition a {
+  font-size: 0.875rem;
+  color: #e57200;
+  border: 1px solid #e57200;
+  padding: 8px;
+  position: absolute;
+  right: 15px;
+  top: 15px;
+}
+.career-social {
+  text-align: center;
+  background: #fff;
+  padding-bottom: 40px;
+}
+.career-social li {
+  display: inline-block;
+  padding: 0 10px;
+}
+.career-social img {
+  vertical-align: middle;
+  width: 25px;
+}
+.career-step {
+  background: #fff;
+  text-align: center;
+  padding-bottom: 30px;
+}
+.career-step .step-slider {
+  padding: 25px 10px;
+}
+.career-step .step-slider li {
+  text-align: center !important;
+}
+.career-step .no {
+  background: #26416e;
+  width: 55px;
+  height: 55px;
+  line-height: 55px;
+  -moz-border-radius: 100%;
+  -webkit-border-radius: 100%;
+  -khtml-border-radius: 100%;
+  border-radius: 100%;
+  display: block;
+  margin: auto;
+  color: #fff;
+  font-size: 2.5rem;
+}
+.career-step big {
+  font-size: 1.25rem;
+  display: block;
+  margin: 15px 0 10px;
+}
+.career-step p {
+  font-size: 0.875rem;
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  color: #707070;
+  line-height: 24px;
+}
+.career-step + .page-heading-career {
+  background: #f9f9f9;
+}
+.employees-slider {
+  background: #f9f9f9;
+  padding: 0 10px 30px;
+  text-align: center;
+}
+.employees-slider p {
+  font-size: 0.875rem;
+  line-height: 24px;
+}
+.employees-slider small {
+  font-size: 0.75rem;
+  display: block;
+  padding-bottom: 5px;
+}
+.employees-slider span {
+  font-size: 1.25rem;
+  padding: 5px 0;
+  display: block;
+}
+.carrer-value .slick-dots,
+.carrer-life .slick-dots,
+.career-step .slick-dots,
+.employees-slider .slick-dots,
+.career-banner .slick-dots {
+  margin: 10px auto 0;
+  text-align: center;
+  z-index: 1;
+}
+.carrer-value .slick-dots li,
+.carrer-life .slick-dots li,
+.career-step .slick-dots li,
+.employees-slider .slick-dots li,
+.career-banner .slick-dots li {
+  background: #f9f9f9;
+  width: 12px;
+  height: 12px;
+  -moz-border-radius: 100%;
+  -webkit-border-radius: 100%;
+  -khtml-border-radius: 100%;
+  border-radius: 100%;
+  border: 1px solid #c8c8c8;
+  display: inline-block;
+  margin: 0 5px;
+}
+.carrer-value .slick-dots li.slick-active,
+.carrer-life .slick-dots li.slick-active,
+.career-step .slick-dots li.slick-active,
+.employees-slider .slick-dots li.slick-active,
+.career-banner .slick-dots li.slick-active {
+  border-color: #e57200;
+  background: #fff;
+}
+.carrer-value .slick-dots li button,
+.carrer-life .slick-dots li button,
+.career-step .slick-dots li button,
+.employees-slider .slick-dots li button,
+.career-banner .slick-dots li button {
+  display: none;
+}
+.isotope,
+.isotope .isotope-item {
+  -webkit-transition-duration: 0.8s;
+  -moz-transition-duration: 0.8s;
+  transition-duration: 0.8s;
+}
+.isotope {
+  -webkit-transition-property: height, width;
+  -moz-transition-property: height, width;
+  transition-property: height, width;
+}
+.isotope .isotope-item {
+  -webkit-transition-property: -webkit-transform, opacity;
+  -moz-transition-property: -moz-transform, opacity;
+  transition-property: transform, opacity;
+}
+#support {
+  background: #fff;
+  top: 0px;
+  right: -100%;
+  height: 100%;
+  width: 100%;
+  bottom: 0;
+  position: fixed;
+  z-index: 999;
+  overflow: auto;
+}
+#support form {
+  padding: 15px;
+}
+#support .field {
+  margin-bottom: 12px;
+  position: relative;
+}
+#support .form-control {
+  border: 1px solid #e8e8e8;
+  padding: 0 10px;
+  width: 100%;
+  height: 40px;
+  font-size: 0.9375rem;
+}
+#support .full {
+  width: 100%;
+  resize: vertical;
+  height: 80px;
+  padding-top: 5px;
+}
+#support .file-upload {
+  margin-bottom: 12px;
+}
+#support .file-upload div {
+  position: relative;
+  border: 1px solid #e8e8e8;
+  width: 100%;
+  height: 40px;
+  font-size: 0.9375rem;
+}
+#support .field__label {
+  color: #4b4a4a;
+  font-size: 13px;
+  line-height: 1;
+  opacity: 0;
+  pointer-events: none;
+  position: absolute;
+  padding: 0 5px;
+  text-overflow: ellipsis;
+  top: -5px;
+  left: 10px;
+  display: inline-block;
+  text-align: left;
+  transform: translateY(3px);
+  transition: all 0.2s ease-out;
+  user-select: none;
+  white-space: nowrap;
+  background: #fff;
+  z-index: 1;
+}
+#support .field--not-empty .field__label {
+  opacity: 1;
+  transform: none;
+}
+#support .file {
+  position: relative;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  z-index: 1;
+  cursor: pointer;
+}
+#support .resume {
+  position: absolute;
+  right: 0px;
+  top: 0px;
+  padding: 0 10px;
+  height: 100%;
+  line-height: 38px;
+  background: #e8e8e8;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+#support .file-return {
+  left: 10px;
+  position: absolute;
+  top: 10px;
+  width: 50%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 0.8125rem;
+}
+#support [type='button'] {
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 14px 10px;
+  background: #e57200;
+  cursor: pointer;
+  color: #fff;
+  font-size: 0.9375rem;
+}
+#support a {
+  color: #e57200;
+}
+#support .email-text {
+  font-size: 0.9375rem;
+  text-align: center;
+}
+#support .thanku-success-msg {
+  text-align: center;
+  padding: 25px 10px;
+}
+#support .thanku-success-msg span {
+  display: block;
+  font-size: 1.5rem;
+  color: #f3601d;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  padding-top: 15px;
+}
+#support .thanku-success-msg p {
+  font-size: 0.875rem;
+  color: #000;
+  padding: 10px 0 0;
+}
+#support .buttonload {
+  position: relative;
+}
+#support .buttonload:before {
+  -webkit-animation: 2s infinite linear;
+  animation: fa-spin 2s infinite linear;
+  z-index: 1;
+  position: absolute;
+  left: 15px;
+  top: 14px;
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/mobile/images-m/spinner-solid.png')
+    no-repeat left center;
+  content: '';
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+@keyframes fa-spin {
+  0% {
+    -webkit-transform: rotate(0deg);
+    -moz-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(359deg);
+    -moz-transform: rotate(359deg);
+    transform: rotate(359deg);
+  }
+}
+#support .button-disabled {
+  cursor: not-allowed !important;
+  pointer-events: none;
+  opacity: 0.7;
+}
+#support .error-block {
+  font-size: 0.8125rem;
+  color: #e32526;
+  padding-top: 10px;
+}
+/*# sourceMappingURL=career.css.map */

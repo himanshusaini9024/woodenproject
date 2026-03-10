@@ -1,0 +1,26 @@
+.catBlock {
+  position: relative;
+  &::before {
+    content: '';
+    background: url('/images/fabric-sofas/fill-tik.svg') no-repeat;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 35%;
+    bottom: 0;
+    width: 28px;
+    height: 28px;
+    margin: 0 auto;
+    opacity: 0;
+  }
+  &:hover {
+    &:before {
+      opacity: 1;
+    }
+  }
+  &.activeCat {
+    &:before {
+      opacity: 1;
+    }
+  }
+}

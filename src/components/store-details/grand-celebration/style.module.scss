@@ -1,0 +1,72 @@
+
+// cust-banner
+.grand-celeb-section{
+   background-color: #FFFAF9;
+       padding: 30px 0 50px;
+
+       .svcs-store-btn{
+        display: flex;
+        justify-content: center;
+        margin-top: 5px;
+       }
+   .heading{
+    text-align: center;
+    margin-bottom: 30px;
+    h2{
+   font-size: 1.875rem;
+    line-height: 35px;
+     font-family: "Abhay-Libre Bold";
+    letter-spacing: .02em;
+    color: #333;
+    font-weight: normal;
+    margin: 0px;
+    }
+    p{
+  font-size: .9375rem;
+    line-height: 20px;
+    color: #646464;
+    font-weight: normal;
+    text-align: center;
+    letter-spacing: .01em;
+    font-family: "pangramregular";
+    margin: 0px;
+    }
+   }
+       .dis-loving-card{
+        display: block;
+         .dis-loving-img{
+             overflow: hidden;
+            img{
+                width: 100%;
+                height: auto;
+                transition: all .3s ease;
+               border-radius: 3px;
+            }
+            }
+      
+        .dis-loving-text{
+            padding: 6px 0px 0px;
+            p{
+                font-size: 0.9375rem;
+                line-height: 21px;
+                color: #333333;
+                letter-spacing: 0.02em;
+                margin: 0 0 3px;
+                font-family: "pangramregular";
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            h4{
+                font-family: "pangrammedium";
+                font-size: 0.9375rem;
+                line-height: 18px;
+                color: #333333;
+                letter-spacing: 0.02em;
+                margin: 0px 0px 4px;
+            }
+           
+        }
+    }
+}
+

@@ -1,0 +1,233 @@
+.request-call {
+  position: fixed;
+  right: 0;
+  top: 230px;
+  width: 65px;
+  outline: none;
+  z-index: 9;
+
+  .request-call-img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px 0px 0px 6px;
+  }
+}
+
+.request-call-back {
+  .request-call-top {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  h3 {
+    font-size: 20px;
+    color: #1d2228;
+    font-weight: 400;
+    line-height: normal;
+    display: block;
+    font-family: 'robotoregular';
+    margin: 0px;
+  }
+
+  p {
+    color: #596470;
+    padding: 2px 0px 5px;
+    font-size: 14px;
+    line-height: normal;
+    margin: 0;
+    font-family: 'robotoregular';
+
+    &.error-block {
+      font-size: 0.75rem;
+      color: #e32526;
+      line-height: normal;
+      padding-top: 5px;
+      font-family: 'pangramregular';
+    }
+  }
+}
+
+.input-group {
+  .field__label {
+    opacity: 1;
+    transform: none;
+  }
+
+  label {
+    color: #4b4a4a;
+    font-size: 13px;
+    line-height: 1;
+    opacity: 0;
+    overflow: hidden;
+    pointer-events: none;
+    position: absolute;
+    padding: 0 5px;
+    text-overflow: ellipsis;
+    top: -5px;
+    left: 10px;
+    display: inline-block;
+    text-align: left;
+    transform: translateY(3px);
+    transition: all 0.2s ease-out;
+    user-select: none;
+    white-space: nowrap;
+    background: #fff;
+    z-index: 1;
+  }
+
+  .field-input {
+    &::placeholder {
+      color: #596470;
+    }
+
+    &.text-error {
+      border-bottom: 1px solid red;
+    }
+  }
+  p.error-block {
+    font-size: 0.75rem;
+    color: #e32526;
+    line-height: normal;
+    padding-top: 5px;
+    font-family: 'pangramregular';
+  }
+}
+
+.request-head {
+  padding: 5px 10px;
+}
+
+.request-call-mobile {
+  position: fixed;
+  right: 0;
+  top: 32%;
+  background: #fff;
+  padding: 6px 9px;
+  border-radius: 5px 0px 0 5px;
+  box-shadow: 0 2px 4px rgb(8 8 8 / 22%);
+  text-align: center;
+  z-index: 10;
+  line-height: 11px;
+  display: inline-block;
+  text-align: center;
+  display: none;
+
+  .phone-icon {
+    display: block;
+    width: 28px;
+    height: 28px;
+
+    img {
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  p {
+    color: #333;
+    font-size: 11px;
+    line-height: 13px;
+    letter-spacing: 0.02em;
+    text-align: center;
+    font-family: 'robotomedium';
+
+    span {
+      font-size: 12px;
+      display: block;
+    }
+
+    &.error-block {
+      font-size: 0.75rem;
+      color: #e32526;
+      line-height: normal;
+      padding-top: 5px;
+      font-family: 'pangramregular';
+    }
+  }
+}
+
+.thankyouModal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 550px;
+  border-radius: 4px;
+  width: 460px;
+  background-color: #fff;
+  z-index: 99999;
+  display: block;
+  &.thankyouMobile {
+    top: 40%;
+    width: 100%;
+    max-width: 100%;
+  }
+  .thanku-success-msg {
+    width: 100%;
+    text-align: center;
+    background: #fff;
+    border-radius: 4px;
+    padding: 30px 25px;
+    margin: 0 auto;
+    position: relative;
+
+    .swpmodal-close {
+      position: absolute;
+      right: 10px;
+      top: 0px;
+      font-size: 1.5rem;
+      cursor: pointer;
+      padding: 0;
+      background: none;
+      color: #000;
+    }
+
+    span {
+      display: block !important;
+      font-size: 1.5625rem;
+      font-family: 'robotomedium';
+      padding: 15px 0 0 !important;
+      text-transform: capitalize;
+    }
+
+    p {
+      font-size: 0.9375rem;
+      color: #000;
+      padding: 10px 0;
+      line-height: 25px;
+    }
+
+    a {
+      text-decoration: none;
+      color: #fff;
+      text-transform: uppercase;
+      background: #e57200;
+      font-size: 1rem;
+      padding: 6px 17px;
+      border-radius: 3px;
+      display: block;
+      margin-top: 10px;
+    }
+
+    .text-bottom {
+      font-size: 0.75rem;
+      display: block;
+      color: #000;
+      padding: 15px 0;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .request-call {
+    display: none;
+  }
+
+  .request-call-back {
+    display: none;
+  }
+
+  .request-call-mobile {
+    display: block;
+  }
+}

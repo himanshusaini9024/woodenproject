@@ -1,0 +1,475 @@
+.orderSection {
+  margin-top: 40px;
+  border-radius: 2px;
+  box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  margin-bottom: 100px;
+  display: flex;
+  flex-direction: column;
+  min-height: 690px;
+}
+
+.noaddress {
+  display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center;    /* Center vertically */
+    height: 615px;          /* Optional: Adjust height based on your layout */
+    text-align: center;
+    font-family: "robotoregular";     /* Center text inside the content */
+}
+
+.cardheader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  border-bottom: 1px solid rgba(245, 245, 245, 1);
+  border-radius: 5px;
+  background-color: #fff;
+  z-index: 10;
+  .leftside h3 {
+    margin: 0;
+    font-size: 1.5em;
+  }
+
+  .leftside p {
+    margin: 5px 0 0;
+    color: #666;
+  }
+}
+
+// new
+
+.sectionheader {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.sectionheader h2 {
+  margin: 0;
+  font-size: 18px;
+  min-width: 250px;
+}
+
+.cancellink {
+  color: #ff6600;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.cancellink:hover {
+  text-decoration: underline;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.formgroup {
+  flex: 1 1 calc(50% - 15px);
+  display: flex;
+  flex-direction: column;
+}
+
+.formgroup label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22px;
+  text-align: left;
+}
+
+.formgroup input {
+  padding: 10px;
+  height: 48px;
+  border-radius: 4px;
+  font-size: 14px;
+  border: 1px solid #d1d1d1;
+
+  &.texterror {
+    border-color: #e32526;
+  }
+
+  &:focus {
+    border-color: #e65c00;
+  }
+}
+
+.formgroup .error-block {
+  font-size: 0.75rem;
+  color: #e32526;
+  line-height: normal;
+  padding-top: 5px;
+}
+
+.updatebutton {
+  background-color: #ff6600;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  width: auto;
+  margin-top: 10px;
+  background: #E27A34;
+  height: 40px;
+}
+
+.updatebutton:hover {
+  background-color: #e65c00;
+}
+
+.sectionprofile {
+  padding: 20px;
+}
+
+@media (max-width: 767px) {
+  .cardheader {
+    flex-direction: column;
+    width: 100%;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    .leftside {
+      margin-bottom: 10px;
+    }
+  }
+
+  .formgroup {
+    flex-basis: 100%;
+  }
+
+  .sectionheader h2 {
+    width: 100%;
+  }
+}
+
+// address book
+
+.cardaddress {
+  border-bottom: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 16px 0;
+  margin-bottom: 16px;
+  position: relative;
+  margin: 0 15px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 300px;
+}
+
+.default {
+  background-color: rgba(243, 96, 30, 1);
+  color: white;
+  padding: 5px 8px;
+  border-radius: 0px;
+  font-size: 12px;
+  line-height: 14px;
+  font-weight: 400;
+  border-radius: 5px;
+  width: 63px;
+  text-align: center;
+}
+
+.office {
+  background-color: #ededed;
+  color: rgba(51, 51, 51, 1);
+  padding: 5px 8px;
+  border-radius: 0px;
+  font-size: 12px;
+  line-height: 14px;
+  font-weight: 400;
+  border-radius: 5px;
+  width: 63px;
+  text-align: center;
+}
+
+.address {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #555;
+  max-width: 540px;
+  font-family: 'pangramregular';
+}
+
+.mobile {
+  font-size: 14px;
+  color: #555;
+  font-family: 'pangramregular';
+
+  span {
+    font-weight: 500;
+  }
+}
+
+.actions {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+
+.editButton,
+.deleteButton {
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  background-color: transparent;
+  margin-right: 5px;
+}
+
+.deleteButton {
+  border-left: 1px solid #d7d7d7;
+}
+
+.delete {
+  background-image: url('/images/account/Trash.svg');
+  background-repeat: no-repeat;
+  height: 24px;
+  width: 24px;
+  display: block;
+  margin: 0 8px;
+}
+
+.backarrow {
+  background-image: url('/images/account/edit.svg');
+  background-repeat: no-repeat;
+  height: 24px;
+  width: 24px;
+  display: block;
+  margin-right: 5px;
+  background-size: 24px;
+}
+
+// addcard
+
+.cardadd {
+  margin: 20px;
+  padding: 15px;
+  border: 1px solid rgba(209, 209, 209, 1);
+  border-radius: 5px;
+
+  h3 {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    color: rgba(51, 51, 51, 1);
+    margin-bottom: 28px;
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .rotate180 {
+    transform: rotate(180deg);
+  }
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.formgroup {
+  flex: 1 1 calc(50% - 15px);
+  display: flex;
+  flex-direction: column;
+}
+
+.formgroup label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22px;
+  text-align: left;
+}
+
+.formgroup input,
+.formgroup textarea {
+  padding: 10px;
+  height: 48px;
+  border-radius: 4px;
+  font-size: 14px;
+  border: 1px solid #d1d1d1;
+
+  &.texterror {
+    border-color: #e32526;
+  }
+
+  &:focus {
+    border-color: #e65c00;
+  }
+
+  &:disabled {
+    border: 1px solid rgba(209, 209, 209, 1);
+    background: rgba(245, 245, 245, 1);
+  }
+}
+
+.formgroup textarea,
+.formgroup input[type='textarea'] {
+  min-height: 80px;
+  height: 80px;
+  white-space: normal;
+  vertical-align: top;
+}
+
+.updatebutton {
+  background-color: #ff6600;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  width: auto;
+  margin-top: 10px;
+  background: #E27A34;
+  height: 40px;
+}
+
+.updatebutton:hover {
+  background-color: #e65c00;
+}
+
+.cancelbutton {
+  background-color: transparent !important;
+  border: 1px solid rgba(209, 209, 209, 1) !important;
+  color: #515151;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  width: auto;
+  margin-top: 10px;
+  height: 40px;
+}
+
+.cancelbutton:hover {
+  background-color: #e65c00;
+}
+
+.btngroup {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 0;
+  max-width: 260px;
+
+  button {
+    width: calc(50% - 5px) !important;
+    text-transform: uppercase;
+  }
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  border: 1px solid #ccc;
+  background-color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  height: 32px;
+}
+
+.btn:hover {
+  background-color: #f0f0f0;
+}
+
+.selected {
+  background: rgba(139, 139, 139, 1);
+  border-color: #bbb;
+  color: #fff;
+
+  img {
+    filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(0%) hue-rotate(355deg) brightness(103%) contrast(102%);
+  }
+}
+
+.selected:hover {
+  background: rgba(139, 139, 139, 1);
+}
+
+.icon {
+  margin-right: 5px;
+}
+
+.defaultAddress {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.defaultAddress input {
+  margin-right: 5px;
+}
+
+.formgroupfull {
+  flex: 1 1 calc(100% - 15px);
+  display: flex;
+  flex-direction: column;
+}
+
+.saveaddress {
+  width: 100%;
+}
+
+.addresscontrol {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.checkboxContainer {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-family: Arial, sans-serif;
+}
+
+.checkboxInput {
+  display: none;
+}
+
+.customCheckbox {
+  width: 16px;
+  height: 16px;
+  border: 1px solid rgba(209, 209, 209, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 5px;
+  transition: background-color 0.3s;
+}
+
+.checkboxInput:checked+.customCheckbox {
+  background-color: rgba(243, 96, 30, 1);
+  border: 1px solid rgba(243, 96, 30, 1);
+}
+
+.checkboxInput:checked+.customCheckbox::after {
+  content: '✓';
+  color: white;
+  font-size: 12px;
+}

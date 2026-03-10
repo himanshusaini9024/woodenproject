@@ -1,0 +1,296 @@
+// breadcrum start
+.banner-section {
+    margin-top: 12px;
+
+    .banner-breadcump {
+        margin-bottom: 20px;
+
+        ul {
+            display: flex;
+
+            li {
+                font-size: 14px;
+                line-height: 20px;
+                color: #515151;
+                font-weight: 400;
+                letter-spacing: 0.5px;
+                position: relative;
+                padding-right: 8px;
+                padding-left: 8px;
+                font-family: "pangramregular";
+
+                &:first-child {
+                    padding-left: 0;
+
+                    &:before {
+                        content: '';
+                        position: absolute;
+                        top: 6px;
+                        right: -5px;
+                        background-image: url('/images/sofa-sets/breadcrum-arrow.svg');
+                        background-repeat: no-repeat;
+                        background-size: 8px 8px;
+                        height: 10px;
+                        width: 10px;
+                        background-position: right;
+
+                    }
+                }
+
+                &:last-child {
+                    padding-right: 0;
+                }
+
+                .breadcump-list {
+                    color: #333333;
+
+                }
+            }
+        }
+    }
+
+    .banner-img {
+        height: 398px;
+        width: 100%;
+
+        img {
+            height: 100%;
+            width: 100%;
+            // object-fit: cover;
+        }
+    }
+
+    .offer-img {
+        width: 100%;
+        height: 110px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+
+        img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+    }
+}
+
+.banner-mobile {
+    display: none;
+}
+
+.offer-img-mobile {
+    display: none;
+}
+
+
+// breadcrum end
+
+
+
+// -----------banner css end
+
+
+// -----------responsive start
+
+
+@media only screen and (max-width: 1366px) {
+    .banner-section {
+        .banner-breadcump {
+            margin-bottom: 12px;
+        }
+
+        .banner-img {
+            height: 360px;
+            width: 100%;
+
+        }
+
+        .offer-img {
+            width: 100%;
+            height: 100px;
+            margin-top: 30px;
+            margin-bottom: 30px;
+
+        }
+
+    }
+}
+
+@media only screen and (max-width: 1199px) {
+    .banner-section {
+        .banner-breadcump {
+            margin-bottom: 10px;
+        }
+
+        .banner-img {
+            height: 310px;
+            width: 100%;
+
+        }
+
+        .offer-img {
+            width: 100%;
+            height: 90px;
+            margin-top: 25px;
+            margin-bottom: 25px;
+
+            img {
+                object-fit: contain;
+            }
+
+        }
+
+    }
+}
+
+@media only screen and (max-width: 991px) {
+    .banner-section {
+        .banner-breadcump {
+            margin-bottom: 8px;
+
+            ul {
+                li {
+                    font-size: 13px;
+                }
+            }
+        }
+
+        .banner-img {
+            height: 270px;
+
+        }
+
+        .offer-img {
+            width: 100%;
+            height: 80px;
+            margin: 20px 0;
+
+        }
+
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .banner-section {
+        border-bottom: 1px solid #E7E7E7;
+        margin-top: 0;
+        // background-color: red;
+
+        // .container-1270{
+        //     padding: 0;
+
+        // }
+        .banner-breadcump {
+            margin-bottom: 0;
+            padding: 7px 15px;
+            background-color: #F5F5F5;
+
+            ul {
+                li {
+                    font-size: 10px;
+                    line-height: 12px;
+                    color: #515151;
+                    letter-spacing: unset;
+
+                    &:first-child {
+                        &:before {
+                            content: '';
+                            top: 1px;
+                            background-size: 7px 7px;
+
+
+                        }
+                    }
+                }
+            }
+        }
+
+        .banner-img {
+            height: auto;
+
+        }
+
+        .offer-img {
+            width: 100%;
+            height: auto;
+            margin: 19px 0 0;
+            padding: 0 10px 13px;
+
+            img {
+                width: 100%;
+                object-fit: cover;
+            }
+
+        }
+
+        .offer-img-mobile {
+            height: auto !important;
+        }
+
+    }
+
+    .banner-desk {
+        display: none;
+    }
+
+    .banner-mobile {
+        display: block;
+    }
+
+    .offer-img-mobile {
+        display: block;
+    }
+
+    .offer-img-desktop {
+        display: none;
+    }
+
+
+}
+
+@media only screen and (max-width: 480px) {
+    .banner-section {
+
+        // .container-1270 {
+        //     padding: 0;
+        //     border-bottom: 1px solid #E7E7E7;
+        // }
+
+        .banner-breadcump {
+            // margin-bottom: 7px;
+            // padding-left: 15px;
+
+            ul {
+                li {
+                    font-size: 10px;
+                    line-height: 12px;
+                    color: #515151;
+                    letter-spacing: unset;
+
+                    &:first-child {
+                        &:before {
+                            content: '';
+                            top: 1px;
+                            background-size: 7px 7px;
+
+
+                        }
+                    }
+                }
+            }
+        }
+
+        .banner-img {
+            height: 257px;
+
+        }
+
+
+
+    }
+
+}
+
+
+
+// -----------responsive end

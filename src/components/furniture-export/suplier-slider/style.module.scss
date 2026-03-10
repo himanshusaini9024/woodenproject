@@ -1,0 +1,220 @@
+.container {
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+.sectionTitle {
+  text-align: center;
+  width: 100%;
+  margin-bottom: 30px;
+  h2 {
+    font-size: 1.5rem;
+    width: 100%;
+    padding-bottom: 5px;
+    color: #000;
+    font-weight: 400;
+    font-family: "robotoregular";
+    margin: 0;
+    strong {
+      font-family: "robotomedium";
+      font-weight: 400;
+      margin: 0;
+    }
+  }
+  p {
+    color: #646464;
+    font-size: 14px;
+    line-height: 25px;
+    font-family: "robotoregular";
+    margin: 0;
+  }
+  .supplierDeskBtn {
+    border-radius: 3px;
+    margin-top: 20px;
+    span {
+      cursor: pointer;
+      border-radius: 3px;
+      background: #e57200;
+      padding: 5px 15px;
+      font-size: 0.9375rem;
+      color: #fff;
+      display: inline-block;
+      -webkit-transition: all 0.5s ease;
+      transition: all 0.5s ease;
+    }
+  }
+}
+.supplierSliderSection {
+  margin: 50px 0 0 0;
+  .supplierDeskRow {
+    width: 100%;
+    margin-top: 30px;
+    .bannerContent {
+      .bannerContentImg {
+        position: relative;
+        img {
+          width: 100%;
+          min-height: 322px;
+          max-height: 322px;
+          display: block;
+          object-fit: cover;
+        }
+        h4 {
+          position: absolute;
+          left: 0;
+          right: 0;
+          bottom: 22px;
+          font-size: 1.125rem;
+          color: #fff;
+          z-index: 1;
+          font-family: "robotomedium";
+          font-weight: 400;
+          margin: 0 auto;
+          text-align: center;
+          padding: 5px;
+        }
+
+        .country {
+          position: absolute;
+          left: 0;
+          right: 0;
+          bottom: 22px;
+          font-size: 1.125rem;
+          color: #fff;
+          z-index: 1;
+          font-family: "robotomedium";
+          font-weight: 400;
+          margin: 0 auto;
+          text-align: center;
+          padding: 5px;
+        }
+
+        &::after {
+          position: absolute;
+          left: 0;
+          right: 0;
+          top: 0;
+          bottom: 0;
+          background: rgba(0, 0, 0, 0.26);
+          border-radius: 3px;
+          content: "";
+        }
+      }
+    }
+  }
+}
+.supplierMobileRow {
+  display: none;
+  .sliderSlide {
+    .sliderImg {
+      img {
+        width: 100%;
+        height: 100%;
+        border-radius: 3px;
+        display: block;
+        object-fit: cover;
+      }
+      h4 {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 22px;
+        font-size: 1.125rem;
+        color: #fff;
+        z-index: 1;
+        font-family: "robotomedium";
+        font-weight: 400;
+        margin: 0 auto;
+        text-align: center;
+        padding: 5px;
+      }
+
+      .country {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 22px;
+        font-size: 1.125rem;
+        color: #fff;
+        z-index: 1;
+        font-family: "robotomedium";
+        font-weight: 400;
+        margin: 0 auto;
+        text-align: center;
+        padding: 5px;
+      }
+
+      &::after {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.26);
+        border-radius: 3px;
+        content: "";
+      }
+    }
+  }
+}
+
+@media (max-width: 1099px) {
+  .container {
+    max-width: 960px;
+  }
+  .supplierSliderSection {
+    .supplierDeskRow {
+      .bannerContent {
+        .bannerContentImg {
+          img {
+            width: 100%;
+            min-height: 280px;
+            max-height: 280px;
+            display: block;
+            object-fit: cover;
+          }
+        }
+      }
+    }
+  }
+}
+@media (max-width: 992px) {
+  .supplierSliderSection {
+    margin-top: 30px;
+    .supplierDeskRow {
+      .bannerContent {
+        .bannerContentImg {
+          img {
+            min-height: 210px;
+            max-height: 210px;
+          }
+        }
+      }
+    }
+  }
+}
+@media (max-width: 767px) {
+  .sectionTitle {
+
+    h2 {
+      font-size: 20px;
+    }
+  
+  }
+  .supplierDeskRow {
+    display: none;
+  }
+  .supplierMobileRow {
+    display: block;
+  }
+
+
+}
+@media (max-width: 575px) {
+  .sectionTitle {
+    h2 {
+      font-size: 20px;
+    }
+  }
+}

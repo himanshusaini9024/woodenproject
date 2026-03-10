@@ -1,0 +1,418 @@
+// section-experience-store start
+.section-experience-store{
+    padding-top: 64px;
+    padding-bottom: 85px;
+    .experience-store-title{
+        text-align: center;
+        max-width: 784px;
+        
+        margin: 0 auto;
+        h2{
+            font-size: 32px;
+            letter-spacing: 0.5px;
+            line-height: 36px;
+            font-weight: 500;
+            margin-bottom: 10px;
+            margin-top:  0;
+            color: #333333;
+            font-family: "pangrammedium";
+            span{
+                color: #E27A34;
+                small{
+                    font-size: 25px;
+                }
+            }
+        }
+        p{
+            font-size: 14px;
+            color: #515151;
+            line-height: 20px;
+            letter-spacing: 0.5px;
+            font-weight: 400;
+            margin-bottom: 15px;
+            font-family: "pangramregular";
+        }
+    }
+    .map-image{   
+        margin: 0 auto;
+        text-align: center;
+        padding-top: 30px;
+        padding-bottom: 30px;
+        img{
+       display: block;
+       width: 724px !important;
+       height: 586px;
+       margin: 0 auto 15px auto;
+        }
+    }
+    .map-image-mobile{
+        display: none;
+    }
+}
+.store-cities-mobile{
+    display: none;
+}
+.store-cities{   
+    .cities-details{
+        grid-template-columns: repeat(5, 1fr) !important;
+        display: grid;
+        gap: 10px;
+        
+        .cities-card{
+            position: relative;            
+            margin-bottom: 6px;
+            &:hover{
+                .cities-store-name{
+                    opacity: 1;
+                }
+            }
+            &:before{
+                // content: '';
+                position: absolute;
+                background: rgba(255,255,255,0.3);
+                // filter: grayscale(100%);
+                height: 100%;
+                width: 100%;
+                top: 0;
+                left: 0;
+                opacity: 0;   
+                transition: 0.5s ease-in-out;
+
+            }
+           
+            .cities-store-img{                
+                img{
+                    display: block;
+                    border-radius: 5px;
+                }
+            }
+            .cities-store-name{
+                position: absolute;
+                top: 0;
+                left: 0;
+                background: linear-gradient(180deg, rgba(0, 0, 0, 0) 13.5%, rgba(4, 4, 4, 0.12) 49%, rgba(10, 10, 10, 0.38) 66.67%, #131313 100%);
+                height: 100%;
+                width: 100%;
+                opacity: 0;
+                transition: 0.5s ease-in-out;
+                // &:before{}
+                .cities-store-name-details{
+                    position: absolute;
+                    left: 50%;
+                    bottom: 16px;
+                    transform: translateX(-50%);
+                    text-align: center;
+                    h5{
+                        font-size: 18px;
+                        font-weight: 500;
+                        letter-spacing: 0.5px;
+                        color: #FFFFFF;
+                        line-height: 24px;
+                        margin-bottom: 3px;
+                        transition: 0.5s ease-in-out;
+                        font-family: "pangrammedium";
+                        &:hover{
+                            color: #E27A34;
+                        }
+                    }
+                    .storeLocation {
+                        font-size: 18px;
+                        font-weight: 500;
+                        letter-spacing: 0.5px;
+                        color: #FFFFFF;
+                        line-height: 24px;
+                        margin-bottom: 3px;
+                        transition: 0.5s ease-in-out;
+                        font-family: "pangrammedium";
+                        &:hover{
+                            color: #E27A34;
+                        }
+                    }
+                    p{
+                        line-height: 18px;
+                        font-weight: 400;
+                        letter-spacing: 0.5px;
+                        color: #fff;
+                        font-size: 14px;
+                        font-family: "pangramregular";
+
+                    }
+                    
+                }                
+            }
+        }
+    }
+}
+
+// section-experience-store end
+
+@media only screen and (max-width: 1366px){
+// .section-experience-store start
+.section-experience-store{
+    padding-top: 55px;
+    padding-bottom: 60px;
+    .experience-store-title{
+        h2{
+            font-size: 30px;
+            line-height: 32px;
+            margin-bottom: 8px;
+        }
+    }
+    .map-image{
+        img{
+            height: auto;
+            width: auto !important;
+        }
+    }
+   
+}
+.store-cities{
+    .cities-details{
+        .cities-card{
+            margin-bottom: 4px;
+            .cities-store-name{
+                .cities-store-name-details{                       
+                    h5{
+                        font-size: 17px;
+                        line-height: 20px;
+                    }
+                    .storeLocation {
+                        font-size: 17px;
+                        line-height: 20px;
+                    }
+                }
+            }
+            
+        }
+        
+    }
+} 
+// .section-experience-store end
+
+
+
+}
+
+@media only screen and (max-width: 1199px){
+
+    // section-experience-store start
+.section-experience-store{
+    padding: 45px 0 50px;
+    .experience-store-title{
+        max-width: 574px;
+        h2{
+            font-size: 28px;
+            line-height: 30px;
+        }
+    }
+    .section-experience-store{
+        .map-image{
+            padding: 25px 0 25px 0px;
+        }
+    } 
+    // .store-cities{}
+    
+}
+.store-cities{
+    .cities-details{
+        grid-template-columns: repeat(4, 1fr) !important;
+        gap: 8px;
+        .cities-card{
+            margin-bottom: 2px;
+            .cities-store-img{
+                img{
+                    width: 100%;
+                    height: auto;
+                    object-fit: cover;
+                }
+            }
+            .cities-store-name{
+                .cities-store-name-details{
+                    h5{
+                        font-size: 16px;                        
+                    }
+                    .storeLocation {
+                        font-size: 16px;   
+                    }
+                }
+            }
+        }   
+    }
+} 
+// section-experience-store end
+
+}
+@media only screen and (max-width: 991px){
+// section-experience-store start
+
+.section-experience-store{
+    padding: 35px 0 35px;
+    .experience-store-title{
+        h2{
+            font-size: 26px;
+            line-height: 28px;
+            margin-bottom: 5px;
+        }
+    } 
+    .map-image{
+        padding: 25px 0;
+        img{
+            height: auto;
+        }
+    }
+    .store-cities{
+        .cities-details{         
+            .cities-card{                
+                .cities-store-img{
+                    img{
+                        height: auto;
+                    }
+                }
+            }   
+        }
+    } 
+}
+
+// section-experience-store end
+
+}
+@media only screen and (max-width: 767px){
+
+    .main-wrapper{
+        background-color: #f5f5f5;
+    }
+// section-experience-store start
+.section-experience-store{
+    background-color: #fff;
+    padding: 20px 0 20px 0;
+    margin-top: 0px;
+    margin-bottom: 30px;
+    box-shadow: 0px 2px 4px 0px #0000001A;
+
+    
+    .experience-store-title{
+        width: 100%;
+        max-width: 100%;
+        text-align: left;
+        h2{
+            font-size: 20px;
+            font-weight: 500;
+            line-height: 24px;
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+            span{
+                small{
+                    font-size: 18px;
+                }
+            }
+        }
+        p{
+            font-size: 13px;
+            font-weight: 400;
+            line-height: 20px;
+            color: #646464;
+            letter-spacing: 0.5px;
+        }
+    }
+    .map-image{
+        padding: 2px 0;  
+        img{
+            height: auto;
+            width: 100%;
+            margin-bottom: 20px;
+        }               
+    }
+    .map-image-mobile{
+        display: block;
+        padding: 2px 0 20px;
+        text-align: center;
+        img{
+            height: 275px;
+        }
+    }
+    .store-cities-desktop{
+    display: none;
+    }
+    .store-cities-mobile{
+        display: block;
+        .cities-details{
+            grid-template-columns: repeat(2, 1fr) !important;
+            gap: 10px;
+            .cities-card{
+                margin-bottom: 0;
+                .cities-store-img{
+                    img{
+                        width: 100%;
+                        border-radius: 3px;
+                        
+                    }
+                }
+                .cities-store-name{
+                    border-radius: 3px;
+                    .cities-store-name-details{
+                        h5{
+                            font-weight: 500;
+                            font-size: 14px;
+                            line-height: 16.8px;
+                            margin-bottom: 3px;
+                        }
+                        .storeLocation {
+                            font-weight: 500;
+                            font-size: 14px;
+                            line-height: 16.8px;
+                            margin-bottom: 3px;
+                        }
+                        p{
+                            font-size: 13px;
+                            line-height: 18px;
+                            font-weight: 400;
+                            letter-spacing: 0.5px;
+                        }
+                    }
+                }
+            }
+        }
+        .cities-details-mobile-btn{
+            margin-top: 19px;
+            text-align: center;
+            .view-store{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 16px;
+                font-weight: 500;
+                line-height: 18px;
+                text-decoration: none;
+                color: #333333;
+                font-family: "pangrammedium";
+                img{
+                    width: 24px;
+                    height: 24px;
+                }
+            }
+        }
+    }
+}
+.swiper-button-prev,
+.swiper-button-next {
+  display: none !important;
+}
+    // section-experience-store end
+}
+
+.store-cities-mobile::-webkit-scrollbar {
+    display: none; 
+}
+.store-cities-mobile .swiper::-webkit-scrollbar {
+    display: none; // 
+} 
+// @media only screen and (max-width: 767px){
+// .swiper-button-next:after{
+//     display: none !important;
+// }
+
+
+// }
+
+
+

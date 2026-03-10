@@ -1,0 +1,57 @@
+.sortfilter-box {
+  width: 100%;
+  background: #ffffff;
+  position: fixed;
+  padding: 0 0 10px 0;
+  z-index: 999;
+  left: 0px;
+  right: 0px;
+  bottom: 0px;
+
+  .close-filter-sort {
+    position: absolute;
+    right: 5px;
+    top: -35px;
+    padding: 8px;
+
+    img {
+      filter: invert(1);
+    }
+  }
+
+  .sort-head {
+    color: #333333;
+    font-size: 14px;
+    font-family: 'pangrammedium';
+    line-height: 16px;
+    padding: 15px 18px;
+    display: block;
+    border-bottom: 1px solid #e7e7e7;
+    margin: 0 0 5px 0;
+    text-align: left;
+  }
+
+  .sorting-filter-list {
+    .sorting-filter {
+      padding: 10px 20px;
+
+      label {
+        color: #000000;
+        font-size: 14px;
+        line-height: 20px;
+        font-weight: 400;
+        font-family: 'pangramregular';
+        display: block;
+        width: 100%;
+        text-align: left;
+        padding: 0px;
+        margin: 0px;
+
+        span {
+          right: 0px;
+          left: auto;
+        }
+      }
+    }
+  }
+}

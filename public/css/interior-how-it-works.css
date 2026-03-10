@@ -1,0 +1,1546 @@
+.hide {
+  display: none;
+}
+@-moz-keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+    transform: translateY(0);
+  }
+  40% {
+    -webkit-transform: translateY(-30px);
+    -moz-transform: translateY(-30px);
+    -ms-transform: translateY(-30px);
+    -o-transform: translateY(-30px);
+    transform: translateY(-30px);
+  }
+  60% {
+    -webkit-transform: translateY(-15px);
+    -moz-transform: translateY(-15px);
+    -ms-transform: translateY(-15px);
+    -o-transform: translateY(-15px);
+    transform: translateY(-15px);
+  }
+}
+@-webkit-keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+    transform: translateY(0);
+  }
+  40% {
+    -webkit-transform: translateY(-30px);
+    -moz-transform: translateY(-30px);
+    -ms-transform: translateY(-30px);
+    -o-transform: translateY(-30px);
+    transform: translateY(-30px);
+  }
+  60% {
+    -webkit-transform: translateY(-15px);
+    -moz-transform: translateY(-15px);
+    -ms-transform: translateY(-15px);
+    -o-transform: translateY(-15px);
+    transform: translateY(-15px);
+  }
+}
+@keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+    transform: translateY(0);
+  }
+  40% {
+    -webkit-transform: translateY(-30px);
+    -moz-transform: translateY(-30px);
+    -ms-transform: translateY(-30px);
+    -o-transform: translateY(-30px);
+    transform: translateY(-30px);
+  }
+  60% {
+    -webkit-transform: translateY(-15px);
+    -moz-transform: translateY(-15px);
+    -ms-transform: translateY(-15px);
+    -o-transform: translateY(-15px);
+    transform: translateY(-15px);
+  }
+}
+.interior-icons-sprite,
+.How-process .step-three .interior-icons-analysis,
+.How-process .step-three .interior-icons-brief,
+.How-process .step-three .interior-icons-call,
+.How-process .step-three .interior-icons-checks-new,
+.How-process .step-three .interior-icons-checks,
+.How-process .step-three .interior-icons-consult,
+.How-process .step-three .interior-icons-cushions,
+.How-process .step-three .interior-icons-decor,
+.How-process .step-three .interior-icons-delivery-new,
+.How-process .step-three .interior-icons-delivery,
+.How-process .step-three .interior-icons-designers,
+.How-process .step-three .interior-icons-discover,
+.How-process .step-three .interior-icons-drawings,
+.How-process .step-three .interior-icons-fabric,
+.How-process .step-three .interior-icons-get-design,
+.How-process .step-three .interior-icons-gurrante,
+.How-process .step-three .interior-icons-installation,
+.How-process .step-three .interior-icons-interior,
+.How-process .step-three .interior-icons-made-new,
+.How-process .step-three .interior-icons-made,
+.How-process .step-three .interior-icons-manage,
+.How-process .step-three .interior-icons-meet-new,
+.How-process .step-three .interior-icons-meet,
+.How-process .step-three .interior-icons-order-new,
+.How-process .step-three .interior-icons-order,
+.How-process .step-three .interior-icons-pitch,
+.How-process .step-three .interior-icons-project,
+.How-process .step-three .interior-icons-qualified-new,
+.How-process .step-three .interior-icons-qualified,
+.How-process .step-three .interior-icons-quality-new,
+.How-process .step-three .interior-icons-quality,
+.How-process .step-three .interior-icons-review-new,
+.How-process .step-three .interior-icons-review,
+.How-process .step-three .interior-icons-sofa,
+.How-process .step-three .interior-icons-space,
+.How-process .step-three .interior-icons-spring,
+.How-process .step-three .interior-icons-wardrobes,
+.How-process .step-three ul .interior-icons-analysis,
+.How-process .step-three ul .interior-icons-brief,
+.How-process .step-three ul .interior-icons-call,
+.How-process .step-three ul .interior-icons-checks-new,
+.How-process .step-three ul .interior-icons-checks,
+.How-process .step-three ul .interior-icons-consult,
+.How-process .step-three ul .interior-icons-cushions,
+.How-process .step-three ul .interior-icons-decor,
+.How-process .step-three ul .interior-icons-delivery-new,
+.How-process .step-three ul .interior-icons-delivery,
+.How-process .step-three ul .interior-icons-designers,
+.How-process .step-three ul .interior-icons-discover,
+.How-process .step-three ul .interior-icons-drawings,
+.How-process .step-three ul .interior-icons-fabric,
+.How-process .step-three ul .interior-icons-get-design,
+.How-process .step-three ul .interior-icons-gurrante,
+.How-process .step-three ul .interior-icons-installation,
+.How-process .step-three ul .interior-icons-interior,
+.How-process .step-three ul .interior-icons-made-new,
+.How-process .step-three ul .interior-icons-made,
+.How-process .step-three ul .interior-icons-manage,
+.How-process .step-three ul .interior-icons-meet-new,
+.How-process .step-three ul .interior-icons-meet,
+.How-process .step-three ul .interior-icons-order-new,
+.How-process .step-three ul .interior-icons-order,
+.How-process .step-three ul .interior-icons-pitch,
+.How-process .step-three ul .interior-icons-project,
+.How-process .step-three ul .interior-icons-qualified-new,
+.How-process .step-three ul .interior-icons-qualified,
+.How-process .step-three ul .interior-icons-quality-new,
+.How-process .step-three ul .interior-icons-quality,
+.How-process .step-three ul .interior-icons-review-new,
+.How-process .step-three ul .interior-icons-review,
+.How-process .step-three ul .interior-icons-sofa,
+.How-process .step-three ul .interior-icons-space,
+.How-process .step-three ul .interior-icons-spring,
+.How-process .step-three ul .interior-icons-wardrobes,
+.how-it-work-content .design-process article .interior-icons-analysis,
+.how-it-work-content .design-process article .interior-icons-brief,
+.how-it-work-content .design-process article .interior-icons-call,
+.how-it-work-content .design-process article .interior-icons-checks-new,
+.how-it-work-content .design-process article .interior-icons-checks,
+.how-it-work-content .design-process article .interior-icons-consult,
+.how-it-work-content .design-process article .interior-icons-cushions,
+.how-it-work-content .design-process article .interior-icons-decor,
+.how-it-work-content .design-process article .interior-icons-delivery-new,
+.how-it-work-content .design-process article .interior-icons-delivery,
+.how-it-work-content .design-process article .interior-icons-designers,
+.how-it-work-content .design-process article .interior-icons-discover,
+.how-it-work-content .design-process article .interior-icons-drawings,
+.how-it-work-content .design-process article .interior-icons-fabric,
+.how-it-work-content .design-process article .interior-icons-get-design,
+.how-it-work-content .design-process article .interior-icons-gurrante,
+.how-it-work-content .design-process article .interior-icons-installation,
+.how-it-work-content .design-process article .interior-icons-interior,
+.how-it-work-content .design-process article .interior-icons-made-new,
+.how-it-work-content .design-process article .interior-icons-made,
+.how-it-work-content .design-process article .interior-icons-manage,
+.how-it-work-content .design-process article .interior-icons-meet-new,
+.how-it-work-content .design-process article .interior-icons-meet,
+.how-it-work-content .design-process article .interior-icons-order-new,
+.how-it-work-content .design-process article .interior-icons-order,
+.how-it-work-content .design-process article .interior-icons-pitch,
+.how-it-work-content .design-process article .interior-icons-project,
+.how-it-work-content .design-process article .interior-icons-qualified-new,
+.how-it-work-content .design-process article .interior-icons-qualified,
+.how-it-work-content .design-process article .interior-icons-quality-new,
+.how-it-work-content .design-process article .interior-icons-quality,
+.how-it-work-content .design-process article .interior-icons-review-new,
+.how-it-work-content .design-process article .interior-icons-review,
+.how-it-work-content .design-process article .interior-icons-sofa,
+.how-it-work-content .design-process article .interior-icons-space,
+.how-it-work-content .design-process article .interior-icons-spring,
+.how-it-work-content .design-process article .interior-icons-wardrobes {
+  background-image: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/generated/interior-icons-s93359cfe86.png');
+  background-repeat: no-repeat;
+}
+.becomdes-links-main {
+  border-bottom: 1px solid #e5e5e5;
+}
+.becomdes-links-main .heading {
+  display: none;
+}
+.becomdes-links {
+  background: #fff;
+  margin-top: 0px;
+  text-align: center;
+  padding: 18px 0px;
+  position: relative;
+  z-index: 2;
+}
+.becomdes-links li {
+  display: inline-block;
+  padding: 0 20px;
+}
+.becomdes-links a {
+  font-size: 0.9375rem;
+  font-family: robotomedium;
+  color: #000;
+  font-weight: 400;
+  text-transform: uppercase;
+  border-bottom: 2px solid #fff;
+  padding-bottom: 5px;
+}
+.becomdes-links a:hover,
+.becomdes-links a.active {
+  color: #e57200;
+  border-color: #e57200;
+}
+.becomdes-links-fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 51px;
+  margin: 0;
+  padding: 0;
+  z-index: 999;
+  padding-top: 11px;
+}
+.becomdes-links-fixed a {
+  font-size: 0.875rem;
+}
+.m-interior-button {
+  display: none;
+}
+@media only screen and (max-width: 1099px) {
+  .becomdes-links li {
+    padding: 0 16px;
+  }
+}
+@media only screen and (max-width: 992px) {
+  .becomdes-links li {
+    padding: 0px 8px;
+  }
+  .becomdes-links a {
+    text-transform: inherit;
+  }
+}
+.accordion_example1 .smk_accordion {
+  margin-top: 30px;
+}
+.accordion_example1 .accordion_in {
+  position: relative;
+  margin-top: 0;
+  overflow: hidden;
+}
+.accordion_example1 .accordion_in .acc_head {
+  position: relative;
+  padding: 10px;
+  font-size: 15px;
+  color: #000;
+  display: block;
+  cursor: pointer;
+  border: 1px solid #eeecec;
+}
+.accordion_example1 .accordion_in .acc_head {
+  border: 0;
+  border-top: 1px solid #dcdcdc;
+  padding: 15px 50px;
+  background: #fff;
+}
+.accordion_example1 .accordion_in .acc_head .acc_icon_expand {
+  width: 22px;
+  height: 22px;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  background: none;
+  border: 1px solid #a89f9a;
+  line-height: normal;
+  left: 10px;
+  top: 13px;
+  position: absolute;
+}
+.accordion_example1 .accordion_in .acc_head .acc_icon_expand:before {
+  content: '+';
+  color: #000;
+  position: absolute;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 20px;
+  top: -3px;
+  line-height: 26px;
+  font-size: 14px;
+}
+.accordion_example1 .accordion_in .acc_content {
+  border: 0;
+  line-height: 22px;
+  padding: 0 10px 10px 50px;
+  display: none;
+  background: none;
+}
+.accordion_example1 .accordion_in.acc_active > .acc_head .acc_icon_expand {
+  background: #e9833a;
+  border: none;
+  color: #fff;
+}
+.accordion_in.acc_active > .acc_head .acc_icon_expand:before {
+  color: #fff;
+  content: '-';
+}
+.interior-popup {
+  width: 350px;
+  -webkit-box-shadow: inherit;
+  -moz-box-shadow: inherit;
+  box-shadow: inherit;
+  padding: 0;
+  -moz-border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -khtml-border-radius: 5px;
+  border-radius: 5px;
+}
+.interior-popup .clickable,
+.interior-popup button,
+.interior-popup input[type='button'],
+.interior-popup input[type='submit'] {
+  cursor: pointer;
+}
+.interior-popup .top {
+  color: #000;
+  padding: 20px 20px 10px;
+  font-size: 1.25rem;
+  text-align: center;
+}
+.interior-popup .top span {
+  display: none;
+  font-size: 0.8125rem;
+  color: #fff;
+  background: #e57200;
+  -moz-border-radius: 20px;
+  -webkit-border-radius: 20px;
+  -khtml-border-radius: 20px;
+  border-radius: 20px;
+  padding: 2px 20px;
+  margin-top: 5px;
+}
+.interior-popup .top a {
+  color: #fff;
+}
+.interior-popup label {
+  font-size: 0.75rem;
+  font-family: robotomedium;
+  color: #585858;
+  font-weight: 400;
+  padding-bottom: 2px;
+  display: block;
+}
+.interior-popup .box {
+  margin: 5px 0px 12px;
+}
+.interior-popup .form-control {
+  border: 1px solid #e5e5e5;
+  height: 40px;
+  width: 100%;
+  padding: 5px 12px;
+  outline: 0;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+}
+.interior-popup .form-control.placeholder {
+  font-size: 0.8125rem;
+  color: #a4aab0;
+}
+.interior-popup .form-control:-moz-placeholder {
+  font-size: 0.8125rem;
+  color: #a4aab0;
+}
+.interior-popup .form-control::-moz-placeholder {
+  font-size: 0.8125rem;
+  color: #a4aab0;
+}
+.interior-popup .form-control:-ms-input-placeholder {
+  font-size: 0.8125rem;
+  color: #a4aab0;
+}
+.interior-popup .form-control::-webkit-input-placeholder {
+  font-size: 0.8125rem;
+  color: #a4aab0;
+}
+.interior-popup .form-control:focus {
+  border-color: #b7b7b7;
+}
+.interior-popup textarea.form-control {
+  height: 50px;
+}
+.interior-popup .box-code {
+  position: relative;
+}
+.interior-popup .box-code img {
+  position: absolute;
+  top: 1px;
+  right: 45px;
+}
+.interior-popup .box-code .form-control {
+  padding-right: 210px;
+}
+.interior-popup .btn {
+  background: #ffcc01;
+  color: #000;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  font-size: 0.9375rem;
+  font-family: robotomedium;
+  font-weight: 400;
+  text-transform: uppercase;
+  padding: 12px 40px;
+  margin-top: 20px;
+  width: 100%;
+}
+.interior-popup .btn:hover {
+  background: #f1c000;
+}
+.interior-popup form {
+  padding: 0px 20px 20px;
+}
+.interior-popup .red_border {
+  border: 1px solid red;
+}
+.interior-popup #reload {
+  border: 0;
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/reload.png')
+    no-repeat;
+  width: 35px;
+  height: 35px;
+  position: absolute;
+  top: 1px;
+  right: 6px;
+  outline: 0;
+}
+.interior-popup .interior_error,
+.interior-popup .interior_success {
+  padding: 5px 24px;
+  color: red;
+}
+.interior-popup .interior_success {
+  color: #4ab300;
+}
+.interior-popup .box-close-gray {
+  -webkit-transition: all 0.5s ease;
+  -moz-transition: all 0.5s ease;
+  -o-transition: all 0.5s ease;
+  transition: all 0.5s ease;
+  background: #414141;
+  border: 2px solid #fff;
+  width: 22px;
+  height: 22px;
+  -moz-border-radius: 100%;
+  -webkit-border-radius: 100%;
+  -khtml-border-radius: 100%;
+  border-radius: 100%;
+  font-size: 13px;
+  color: #fff;
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  line-height: 18px;
+  cursor: pointer;
+  text-align: center;
+}
+.interior-popup .box-close-gray:hover {
+  background: #e57200;
+}
+@media only screen and (max-width: 767px) {
+  .interior-popup {
+    width: 100%;
+    top: 0px;
+  }
+  .interior-popup .btn {
+    color: #fff;
+  }
+}
+.howitwork {
+  padding-bottom: 30px;
+}
+.howitwork .howitwork-banner {
+  height: 500px;
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/how-it-works/banner.jpg')
+    no-repeat center;
+  background-size: cover;
+  text-transform: none;
+  text-align: center;
+  padding-top: 150px;
+}
+.howitwork .howitwork-banner .heading-sacramento {
+  font-family: sacramentoregular;
+}
+.howitwork .howitwork-banner .heading-blenda {
+  font-family: blenda_scriptregular;
+}
+.howitwork .howitwork-banner .heading {
+  font-size: 60px;
+  display: block;
+  line-height: 80px;
+  color: #fff;
+  font-weight: normal;
+}
+.howitwork .howitwork-banner .heading:after {
+  display: none;
+}
+.howitwork .menu-container .menu-section {
+  /* background: #fbfbfb; */
+  width: 1100px;
+  padding-top: 45px;
+  margin: 0 auto 30px;
+}
+.howitwork .menu-container .menu-section p {
+  margin-bottom: 30px;
+  color: #000;
+  font-family: robotolight;
+  text-align: center;
+}
+.howitwork .btn-common {
+  background: #000;
+  font-size: 13px;
+  text-transform: uppercase;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  padding: 8px 70px;
+}
+.howitwork .text-common {
+  padding-bottom: 40px;
+  text-align: center;
+}
+.howitwork .text-common .heading {
+  font-size: 1.875rem;
+  line-height: normal;
+  font-family: sacramentoregular;
+  font-weight: 400;
+}
+.howitwork .text-common .heading-blenda {
+  font-family: blenda_scriptregular;
+}
+.howitwork .text-common p {
+  font-size: 0.9375rem;
+  font-family: robotolight;
+  text-align: center;
+}
+.howitwork .interor-comtext {
+  text-align: center;
+}
+.howitwork .interor-comtext .heading {
+  font-size: 1.5625rem;
+  font-family: blenda_scriptregular;
+  font-weight: 400;
+}
+.howitwork .interor-comtext p {
+  font-size: 0.9375rem;
+}
+.howitwork .btn-warning {
+  border-radius: 4px;
+  padding: 10px 0;
+  display: block;
+  text-transform: uppercase;
+  width: 260px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  font-size: 15px;
+  background: #e37a34;
+  color: #fff;
+}
+.howitwork figure {
+  position: relative;
+  background: #f7f7f8;
+}
+.howitwork figure img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  margin: auto;
+}
+.howitwork figure:before {
+  content: '';
+  display: block;
+  padding-top: 66%;
+}
+.how-it-work-content .design-process {
+  margin: 0 0 60px;
+  padding-bottom: 40px;
+}
+.how-it-work-content .design-process article {
+  background: #fff;
+}
+.how-it-work-content .design-process .call {
+  font-size: 1.125rem;
+  font-family: 'pangrammedium';
+  font-weight: normal;
+  text-transform: uppercase;
+}
+.how-it-work-content .design-process .btn-common {
+  margin: 50px 0px 10px;
+}
+.how-it-work-content .design-process .text-warning {
+  color: #e57200;
+}
+.how-it-work-content .room-decoration section {
+  position: relative;
+}
+.how-it-work-content .room-decoration article {
+  text-align: left;
+  position: relative;
+  width: 455px;
+  padding-left: 25px;
+}
+.how-it-work-content .room-decoration i {
+  position: absolute;
+  left: 0;
+  top: 0;
+  background: none;
+  font-size: 1.5625rem;
+  color: #333;
+}
+.how-it-work-content .room-decoration .text {
+  border-left: 1px solid #d8d8d8;
+  padding: 0px 20px;
+}
+.how-it-work-content .profaq ul {
+  list-style: disc;
+  margin-left: 30px;
+  padding: 5px 0px;
+}
+.how-it-work-content .profaq article {
+  text-align: center;
+}
+.how-it-work-content .profaq article span {
+  display: block;
+  padding-bottom: 5px;
+  font-size: 20px;
+}
+.how-it-work-content .profaq article p {
+  font-size: 14px;
+  padding-bottom: 20px;
+}
+.How-process article {
+  width: 510px;
+  padding: 105px 28px;
+  position: relative;
+}
+.How-process article:before {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  content: '';
+  width: 1px;
+  background: #d8d8d8;
+}
+.How-process article strong {
+  font-size: 1.875rem;
+  font-family: robotomedium;
+  color: #393939;
+  font-weight: 400;
+  padding-left: 20px;
+  display: block;
+  line-height: 35px;
+}
+.How-process article strong span {
+  display: block;
+  font-size: 1.25rem;
+  color: #474747;
+}
+.How-process article p {
+  font-family: robotolight;
+  font-weight: 300;
+  border-top: 1px solid #d8d8d8;
+  margin: 20px 0px 0px;
+  padding: 15px 0px 0px 20px;
+  font-size: 14px;
+  line-height: 25px;
+}
+.How-process article i {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -o-transform: translate(-50%, -50%);
+  text-align: center;
+  font-size: 1.375rem;
+  width: 49px;
+  height: 49px;
+  -moz-border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -khtml-border-radius: 50%;
+  border-radius: 50%;
+  background: #da676f;
+  font-family: robotomedium;
+  color: #fff;
+  font-weight: 400;
+  font-style: normal;
+  left: 0;
+  padding: 11px 0px;
+}
+.How-process article .circle-gray {
+  background: #50aaa9;
+}
+.How-process article .circle-blue {
+  background: #2b627f;
+}
+.How-process article .circle-orange {
+  background: #cac124;
+}
+.How-process figure {
+  width: 550px;
+}
+.How-process section .furnishing-img {
+  margin-top: 70px;
+}
+.How-process section .project-requirment {
+  padding: 160px 28px;
+}
+.How-process section .talented-team {
+  padding: 130px 28px;
+}
+.How-process section:nth-child(2n) article i {
+  right: -49px;
+  left: inherit;
+}
+.How-process section:nth-child(2n) article:before {
+  right: 0;
+  left: inherit;
+  top: -46px;
+}
+.How-process .step-three {
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/how-it-works/step-three-bg.jpg')
+    no-repeat center;
+  height: 596px;
+  margin: auto;
+  padding: 16px 0px;
+}
+.How-process .step-three .interior-icons-analysis {
+  background-position: 0 0;
+}
+.How-process .step-three .interior-icons-brief {
+  background-position: 0 -32px;
+}
+.How-process .step-three .interior-icons-call {
+  background-position: 0 -64px;
+}
+.How-process .step-three .interior-icons-checks-new {
+  background-position: 0 -104px;
+}
+.How-process .step-three .interior-icons-checks {
+  background-position: 0 -184px;
+}
+.How-process .step-three .interior-icons-consult {
+  background-position: 0 -217px;
+}
+.How-process .step-three .interior-icons-cushions {
+  background-position: 0 -267px;
+}
+.How-process .step-three .interior-icons-decor {
+  background-position: 0 -349px;
+}
+.How-process .step-three .interior-icons-delivery-new {
+  background-position: 0 -420px;
+}
+.How-process .step-three .interior-icons-delivery {
+  background-position: 0 -507px;
+}
+.How-process .step-three .interior-icons-designers {
+  background-position: 0 -594px;
+}
+.How-process .step-three .interior-icons-discover {
+  background-position: 0 -665px;
+}
+.How-process .step-three .interior-icons-drawings {
+  background-position: 0 -715px;
+}
+.How-process .step-three .interior-icons-fabric {
+  background-position: 0 -747px;
+}
+.How-process .step-three .interior-icons-get-design {
+  background-position: 0 -829px;
+}
+.How-process .step-three .interior-icons-gurrante {
+  background-position: 0 -879px;
+}
+.How-process .step-three .interior-icons-installation {
+  background-position: 0 -930px;
+}
+.How-process .step-three .interior-icons-interior {
+  background-position: 0 -981px;
+}
+.How-process .step-three .interior-icons-made-new {
+  background-position: 0 -1032px;
+}
+.How-process .step-three .interior-icons-made {
+  background-position: 0 -1119px;
+}
+.How-process .step-three .interior-icons-manage {
+  background-position: 0 -1206px;
+}
+.How-process .step-three .interior-icons-meet-new {
+  background-position: 0 -1256px;
+}
+.How-process .step-three .interior-icons-meet {
+  background-position: 0 -1343px;
+}
+.How-process .step-three .interior-icons-order-new {
+  background-position: 0 -1430px;
+}
+.How-process .step-three .interior-icons-order {
+  background-position: 0 -1517px;
+}
+.How-process .step-three .interior-icons-pitch {
+  background-position: 0 -1604px;
+}
+.How-process .step-three .interior-icons-project {
+  background-position: 0 -1636px;
+}
+.How-process .step-three .interior-icons-qualified-new {
+  background-position: 0 -1687px;
+}
+.How-process .step-three .interior-icons-qualified {
+  background-position: 0 -1771px;
+}
+.How-process .step-three .interior-icons-quality-new {
+  background-position: 0 -1804px;
+}
+.How-process .step-three .interior-icons-quality {
+  background-position: 0 -1887px;
+}
+.How-process .step-three .interior-icons-review-new {
+  background-position: 0 -1920px;
+}
+.How-process .step-three .interior-icons-review {
+  background-position: 0 -2007px;
+}
+.How-process .step-three .interior-icons-sofa {
+  background-position: 0 -2094px;
+}
+.How-process .step-three .interior-icons-space {
+  background-position: 0 -2176px;
+}
+.How-process .step-three .interior-icons-spring {
+  background-position: 0 -2226px;
+}
+.How-process .step-three .interior-icons-wardrobes {
+  background-position: 0 -2308px;
+}
+.How-process .step-three .left {
+  width: 455px;
+  color: #fff;
+}
+.How-process .step-three .left .no {
+  width: 49px;
+  height: 49px;
+  -moz-border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -khtml-border-radius: 50%;
+  border-radius: 50%;
+  background: #e57200;
+  font-size: 1.375rem;
+  font-family: robotomedium;
+  font-weight: 400;
+  display: inline-block;
+  font-style: normal;
+  text-align: center;
+  line-height: 48px;
+}
+.How-process .step-three .left .heading {
+  font-size: 1.875rem;
+  font-family: blenda_scriptregular;
+  font-weight: 400;
+  line-height: normal;
+  padding: 65px 0 25px 10px;
+}
+.How-process .step-three .left .heading strong {
+  font-family: robotomedium;
+  font-size: 1.25rem;
+}
+.How-process .step-three strong {
+  font-family: robotomedium;
+  font-size: 1.25rem;
+  display: block;
+  font-weight: 400;
+}
+.How-process .step-three p {
+  font-family: robotolight;
+  font-weight: 300;
+  padding: 12px 0px;
+  line-height: 28px;
+  color: #f5f5f5;
+}
+.How-process .step-three .text {
+  padding-left: 25px;
+}
+.How-process .step-three .call {
+  font-size: 1.5rem;
+  padding: 170px 0 0 25px;
+}
+.How-process .step-three .call i {
+  width: 40px;
+  height: 40px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+.How-process .step-three ul {
+  width: 535px;
+  float: right;
+  margin-right: 30px;
+  padding-top: 95px;
+}
+.How-process .step-three ul .interior-icons-analysis {
+  background-position: 0 0;
+}
+.How-process .step-three ul .interior-icons-brief {
+  background-position: 0 -32px;
+}
+.How-process .step-three ul .interior-icons-call {
+  background-position: 0 -64px;
+}
+.How-process .step-three ul .interior-icons-checks-new {
+  background-position: 0 -104px;
+}
+.How-process .step-three ul .interior-icons-checks {
+  background-position: 0 -184px;
+}
+.How-process .step-three ul .interior-icons-consult {
+  background-position: 0 -217px;
+}
+.How-process .step-three ul .interior-icons-cushions {
+  background-position: 0 -267px;
+}
+.How-process .step-three ul .interior-icons-decor {
+  background-position: 0 -349px;
+}
+.How-process .step-three ul .interior-icons-delivery-new {
+  background-position: 0 -420px;
+}
+.How-process .step-three ul .interior-icons-delivery {
+  background-position: 0 -507px;
+}
+.How-process .step-three ul .interior-icons-designers {
+  background-position: 0 -594px;
+}
+.How-process .step-three ul .interior-icons-discover {
+  background-position: 0 -665px;
+}
+.How-process .step-three ul .interior-icons-drawings {
+  background-position: 0 -715px;
+}
+.How-process .step-three ul .interior-icons-fabric {
+  background-position: 0 -747px;
+}
+.How-process .step-three ul .interior-icons-get-design {
+  background-position: 0 -829px;
+}
+.How-process .step-three ul .interior-icons-gurrante {
+  background-position: 0 -879px;
+}
+.How-process .step-three ul .interior-icons-installation {
+  background-position: 0 -930px;
+}
+.How-process .step-three ul .interior-icons-interior {
+  background-position: 0 -981px;
+}
+.How-process .step-three ul .interior-icons-made-new {
+  background-position: 0 -1032px;
+}
+.How-process .step-three ul .interior-icons-made {
+  background-position: 0 -1119px;
+}
+.How-process .step-three ul .interior-icons-manage {
+  background-position: 0 -1206px;
+}
+.How-process .step-three ul .interior-icons-meet-new {
+  background-position: 0 -1256px;
+}
+.How-process .step-three ul .interior-icons-meet {
+  background-position: 0 -1343px;
+}
+.How-process .step-three ul .interior-icons-order-new {
+  background-position: 0 -1430px;
+}
+.How-process .step-three ul .interior-icons-order {
+  background-position: 0 -1517px;
+}
+.How-process .step-three ul .interior-icons-pitch {
+  background-position: 0 -1604px;
+}
+.How-process .step-three ul .interior-icons-project {
+  background-position: 0 -1636px;
+}
+.How-process .step-three ul .interior-icons-qualified-new {
+  background-position: 0 -1687px;
+}
+.How-process .step-three ul .interior-icons-qualified {
+  background-position: 0 -1771px;
+}
+.How-process .step-three ul .interior-icons-quality-new {
+  background-position: 0 -1804px;
+}
+.How-process .step-three ul .interior-icons-quality {
+  background-position: 0 -1887px;
+}
+.How-process .step-three ul .interior-icons-review-new {
+  background-position: 0 -1920px;
+}
+.How-process .step-three ul .interior-icons-review {
+  background-position: 0 -2007px;
+}
+.How-process .step-three ul .interior-icons-sofa {
+  background-position: 0 -2094px;
+}
+.How-process .step-three ul .interior-icons-space {
+  background-position: 0 -2176px;
+}
+.How-process .step-three ul .interior-icons-spring {
+  background-position: 0 -2226px;
+}
+.How-process .step-three ul .interior-icons-wardrobes {
+  background-position: 0 -2308px;
+}
+.How-process .step-three ul li {
+  background: rgba(255, 255, 255, 0.8);
+  width: 251px;
+  float: left;
+  margin: 0 9px 9px 10px;
+  padding: 32px 30px;
+}
+.How-process .step-three ul li:nth-child(2n) {
+  margin-left: 0px;
+}
+.How-process .step-three ul span {
+  font-size: 0.9375rem;
+  text-transform: uppercase;
+  border-bottom: 2px solid #e57200;
+  padding-bottom: 5px;
+  letter-spacing: 0;
+}
+.How-process .step-three ul p {
+  font-size: 0.8125rem;
+  line-height: 22px;
+  color: #515151;
+}
+.How-process .step-three ul i {
+  width: 32px;
+  height: 32px;
+  display: block;
+  margin-bottom: 10px;
+}
+.monitor-project {
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/how-it-works/monitor-project.jpg')
+    no-repeat center;
+  height: 485px;
+  margin: 0 auto 50px;
+  padding: 80px;
+}
+.monitor-project article {
+  width: 65%;
+  float: left;
+  color: #fff;
+}
+.monitor-project article .btn {
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  display: inline-block;
+  text-transform: capitalize;
+  width: auto;
+  margin-right: 7px;
+  vertical-align: top;
+  font-size: 18px;
+  color: #fff;
+  font-family: robotomedium;
+  padding: 10px 25px;
+  background: #50aaa9;
+}
+.monitor-project article .btn-warning {
+  background: #cac124;
+}
+.monitor-project article .btn-danger {
+  background: #f26f71;
+}
+.monitor-project article span {
+  font-size: 40px;
+  margin-bottom: 30px;
+  display: block;
+}
+.monitor-project article span small {
+  display: block;
+  font-size: 20px;
+  margin-top: 15px;
+}
+.monitor-project article p {
+  line-height: 25px;
+  margin: 30px 0;
+  font-family: robotolight;
+  color: #fff;
+}
+.monitor-project article .call-number {
+  font-size: 26px;
+  font-family: 'pangrammedium';
+}
+.monitor-project article .call-number::before {
+  width: 50px;
+  height: 50px;
+  background: #fff;
+  box-sizing: border-box;
+  color: #f095;
+  font-family: FontAwesome;
+  text-align: center;
+  content: '\f095';
+  display: inline-block;
+  -moz-border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -khtml-border-radius: 50%;
+  border-radius: 50%;
+  color: #4f4e4f;
+  padding-top: 12px;
+  margin-right: 15px;
+}
+.how-dreroom {
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/how-it-works/design-quick.jpg')
+    no-repeat center;
+  height: 500px;
+  display: table;
+  width: 100%;
+}
+.how-dreroom section {
+  display: table-cell;
+  vertical-align: middle;
+}
+.how-dreroom article {
+  text-align: center;
+  position: relative;
+  padding: 40px;
+  max-width: 866px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.96);
+}
+.how-dreroom span {
+  font-size: 30px;
+  font-family: robotomedium;
+  font-weight: normal;
+}
+.how-dreroom p {
+  font-size: 16px;
+  padding: 8px 0 0;
+  line-height: 25px;
+  text-align: center;
+}
+.how-dreroom .btn {
+  position: relative;
+  bottom: -22px;
+}
+.how-it-work-content .design-process {
+  text-align: center;
+  margin: 20px 0 60px;
+  padding-bottom: 40px;
+}
+.how-it-work-content .design-process .interor-comtext {
+  margin-bottom: 15px;
+}
+.how-it-work-content .design-process article {
+  -webkit-box-shadow: 0 0 4px rgba(0, 0, 0, 0.21);
+  -moz-box-shadow: 0 0 4px rgba(0, 0, 0, 0.21);
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.21);
+  float: left;
+  width: 200px;
+  padding: 25px 0;
+  background: #fff;
+}
+.how-it-work-content .design-process article .interior-icons-analysis {
+  background-position: 0 0;
+}
+.how-it-work-content .design-process article .interior-icons-brief {
+  background-position: 0 -32px;
+}
+.how-it-work-content .design-process article .interior-icons-call {
+  background-position: 0 -64px;
+}
+.how-it-work-content .design-process article .interior-icons-checks-new {
+  background-position: 0 -104px;
+}
+.how-it-work-content .design-process article .interior-icons-checks {
+  background-position: 0 -184px;
+}
+.how-it-work-content .design-process article .interior-icons-consult {
+  background-position: 0 -217px;
+}
+.how-it-work-content .design-process article .interior-icons-cushions {
+  background-position: 0 -267px;
+}
+.how-it-work-content .design-process article .interior-icons-decor {
+  background-position: 0 -349px;
+}
+.how-it-work-content .design-process article .interior-icons-delivery-new {
+  background-position: 0 -420px;
+}
+.how-it-work-content .design-process article .interior-icons-delivery {
+  background-position: 0 -507px;
+}
+.how-it-work-content .design-process article .interior-icons-designers {
+  background-position: 0 -594px;
+}
+.how-it-work-content .design-process article .interior-icons-discover {
+  background-position: 0 -665px;
+}
+.how-it-work-content .design-process article .interior-icons-drawings {
+  background-position: 0 -715px;
+}
+.how-it-work-content .design-process article .interior-icons-fabric {
+  background-position: 0 -747px;
+}
+.how-it-work-content .design-process article .interior-icons-get-design {
+  background-position: 0 -829px;
+}
+.how-it-work-content .design-process article .interior-icons-gurrante {
+  background-position: 0 -879px;
+}
+.how-it-work-content .design-process article .interior-icons-installation {
+  background-position: 0 -930px;
+}
+.how-it-work-content .design-process article .interior-icons-interior {
+  background-position: 0 -981px;
+}
+.how-it-work-content .design-process article .interior-icons-made-new {
+  background-position: 0 -1032px;
+}
+.how-it-work-content .design-process article .interior-icons-made {
+  background-position: 0 -1119px;
+}
+.how-it-work-content .design-process article .interior-icons-manage {
+  background-position: 0 -1206px;
+}
+.how-it-work-content .design-process article .interior-icons-meet-new {
+  background-position: 0 -1256px;
+}
+.how-it-work-content .design-process article .interior-icons-meet {
+  background-position: 0 -1343px;
+}
+.how-it-work-content .design-process article .interior-icons-order-new {
+  background-position: 0 -1430px;
+}
+.how-it-work-content .design-process article .interior-icons-order {
+  background-position: 0 -1517px;
+}
+.how-it-work-content .design-process article .interior-icons-pitch {
+  background-position: 0 -1604px;
+}
+.how-it-work-content .design-process article .interior-icons-project {
+  background-position: 0 -1636px;
+}
+.how-it-work-content .design-process article .interior-icons-qualified-new {
+  background-position: 0 -1687px;
+}
+.how-it-work-content .design-process article .interior-icons-qualified {
+  background-position: 0 -1771px;
+}
+.how-it-work-content .design-process article .interior-icons-quality-new {
+  background-position: 0 -1804px;
+}
+.how-it-work-content .design-process article .interior-icons-quality {
+  background-position: 0 -1887px;
+}
+.how-it-work-content .design-process article .interior-icons-review-new {
+  background-position: 0 -1920px;
+}
+.how-it-work-content .design-process article .interior-icons-review {
+  background-position: 0 -2007px;
+}
+.how-it-work-content .design-process article .interior-icons-sofa {
+  background-position: 0 -2094px;
+}
+.how-it-work-content .design-process article .interior-icons-space {
+  background-position: 0 -2176px;
+}
+.how-it-work-content .design-process article .interior-icons-spring {
+  background-position: 0 -2226px;
+}
+.how-it-work-content .design-process article .interior-icons-wardrobes {
+  background-position: 0 -2308px;
+}
+.how-it-work-content .design-process article + article {
+  margin-left: 23px;
+}
+.how-it-work-content .design-process article span {
+  display: block;
+  font-size: 15px;
+  text-align: center;
+  font-family: 'pangrammedium';
+  color: #333;
+  letter-spacing: 0.01em;
+}
+.how-it-work-content .design-process article i {
+  width: 50px;
+  height: 50px;
+  display: block;
+  margin: 12px auto;
+}
+.how-it-work-content .design-process article p {
+  font-size: 13px;
+  line-height: 16px;
+  text-align: center;
+  margin: 0;
+}
+.how-it-work-content .design-process .call {
+  font-size: 1.125rem;
+  font-family: 'pangrammedium';
+  font-weight: normal;
+  text-transform: uppercase;
+  padding-top: 20px;
+  text-align: center;
+}
+.how-it-work-content .design-process section {
+  margin-bottom: 25px;
+}
+@media only screen and (max-width: 1099px) {
+  .tl-hide,
+  .howitwork-banner p:before {
+    display: none;
+  }
+  .how-it-work-content .design-process article {
+    width: 173px;
+    height: 200px;
+  }
+  .how-it-work-content .design-process .btn-common {
+    margin: 30px 0px 10px;
+  }
+  .how-it-work-content .frequently-question section {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .how-it-work-content .frequently-question article {
+    float: none;
+    min-height: auto;
+  }
+  .how-it-work-content .room-decoration section {
+    margin: 0 0 80px;
+  }
+  .how-it-work-content .room-decoration .step-five {
+    margin: 48px 0 0;
+  }
+  .project-gallery article {
+    width: 466px;
+  }
+  .how-dreroom span {
+    font-size: 26px;
+  }
+  .howitwork .menu-container .menu-section {
+    width: auto;
+  }
+  .howitwork .How-process figure {
+    width: 477px;
+  }
+  .howitwork .How-process article {
+    width: 46%;
+    padding: 68px 28px;
+  }
+  .howitwork .How-process section .furnishing-img {
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+  .howitwork .How-process .project-requirment {
+    padding: 112px 28px;
+  }
+  .howitwork .How-process .talented-team {
+    padding: 105px 28px;
+  }
+  .howitwork .How-process {
+    text-align: center;
+  }
+  .howitwork .How-process .step-three {
+    width: auto;
+    height: auto;
+  }
+  .howitwork .How-process .step-three .left {
+    width: auto;
+    float: none;
+    text-align: center;
+  }
+  .howitwork .How-process .step-three .left .heading {
+    padding: 15px 0 0px 2px;
+  }
+  .howitwork .How-process .step-three .left .call {
+    padding: 0;
+  }
+  .howitwork .How-process .step-three ul {
+    width: auto;
+    float: none;
+    padding-top: 15px;
+    margin-right: 0;
+  }
+  .howitwork .How-process .step-three li {
+    width: 23%;
+    padding: 15px 7px;
+    margin: 0 8px 0px 0px;
+    float: none;
+    height: 180px;
+    display: inline-block;
+    vertical-align: top;
+  }
+  .howitwork .How-process .step-three li span {
+    font-size: 14px;
+  }
+  .howitwork .How-process .step-three li i {
+    margin: 0 auto 5px;
+  }
+  .howitwork .How-process .step-three p {
+    padding: 7px 0;
+    line-height: 19px;
+  }
+  .howitwork .monitor-project {
+    width: auto;
+    text-align: center;
+    height: 400px;
+    padding-top: 60px;
+  }
+  .howitwork .monitor-project article {
+    float: none;
+    width: auto;
+  }
+  .howitwork .how-dreroom article {
+    width: 680px;
+  }
+}
+@media only screen and (max-width: 992px) {
+  .tablet-font-size-14,
+  .how-it-work-content .design-process article span {
+    font-size: 14px;
+  }
+  .tablet-width-auto,
+  .how-it-work-content .room-decoration {
+    width: auto;
+  }
+  .how-it-work-content .design-process {
+    margin-bottom: 30px;
+  }
+  .how-it-work-content .design-process section {
+    display: flex;
+  }
+  .how-it-work-content .design-process article {
+    width: 142px;
+    padding: 35px 5px;
+    height: 210px;
+  }
+  .how-it-work-content .design-process article span {
+    line-height: normal;
+  }
+  .how-it-work-content .design-process article p {
+    line-height: normal;
+  }
+  .how-it-work-content .design-process article + article {
+    margin-left: 5px;
+  }
+  .how-it-work-content .room-decoration article {
+    width: 49%;
+    margin-top: 10px;
+  }
+  .how-it-work-content .room-decoration article span {
+    font-size: 17px;
+  }
+  .how-it-work-content .room-decoration figure {
+    width: 49%;
+  }
+  .how-it-work-content .room-banner article {
+    width: 100%;
+  }
+  .project-gallery article {
+    width: 358px;
+  }
+  .project-gallery article:nth-child(odd) {
+    margin-left: 10px;
+  }
+  .how-dreroom section {
+    padding: 0 25px;
+  }
+  .howitwork .menu-container .menu-section {
+    width: auto;
+  }
+  .howitwork .How-process article,
+  .howitwork .How-process .talented-team,
+  .howitwork .How-process .project-requirment {
+    width: auto;
+    float: none;
+    padding: 55px 10px 35px;
+    margin-top: 10px;
+  }
+  .howitwork .How-process article i,
+  .howitwork .How-process .talented-team i,
+  .howitwork .How-process .project-requirment i {
+    top: 0;
+    display: inherit;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, 0);
+    -webkit-transform: translate(-50%, 0);
+    -ms-transform: translate(-50%, 0);
+    -o-transform: translate(-50%, 0);
+  }
+  .howitwork .How-process article::before,
+  .howitwork .How-process .talented-team::before,
+  .howitwork .How-process .project-requirment::before {
+    display: none;
+  }
+  .howitwork .How-process figure {
+    width: auto;
+    float: none;
+  }
+  .howitwork .How-process .step-three li span {
+    text-transform: capitalize;
+  }
+  .howitwork .monitor-project {
+    margin-bottom: 25px;
+  }
+}
+/*# sourceMappingURL=interior-how-it-works.css.map */

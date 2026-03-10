@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Default Banner",
+    "desktop_image_url": "/images/login/login-bg2.jpg",
+    "mobile_image_url": "/images/auth/login-m.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Get 10% Off on First Order",
+    "desktop_image_url": "/images/login/login-bg-1.jpg",
+    "mobile_image_url": "/images/auth/login-m1.jpg"
+  }
+]

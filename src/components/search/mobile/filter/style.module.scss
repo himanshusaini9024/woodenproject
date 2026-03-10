@@ -1,0 +1,54 @@
+.filter-section {
+  padding: 15px 0px 5px 10px;
+  //  border-top: 1px solid #E7E7E7;
+  background-color: #fff;
+  transition: all .6s ease-in-out;
+
+  .filter-tab {
+    display: flex;
+    overflow: auto;
+
+    &::-webkit-scrollbar {
+      width: 0px;
+      height: 0px;
+      display: none;
+    }
+
+    &::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background: transparent;
+    }
+
+    li {
+      .tab-btn {
+        border: 1px solid #e5e5e5;
+        padding: 5px 5px;
+        border-radius: 3px;
+        width: 100px;
+        white-space: normal;
+        text-align: center;
+        vertical-align: top;
+        min-height: 116px;
+        display: inline-block;
+        margin-right: 6px;
+
+        .filter-sofa-img {
+          img {
+            width: 65px;
+          }
+        }
+
+        p {
+          color: #333;
+          font-size: 12px;
+          line-height: 15px;
+          margin: 0px;
+          font-family: "pangramregular";
+        }
+      }
+    }
+  }
+}

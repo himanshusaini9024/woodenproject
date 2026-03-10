@@ -1,0 +1,348 @@
+.container {
+  text-align: center;
+  width: 100%;
+  padding: 40px 20px;
+  max-width: 96%;
+  margin: 0 auto;
+  background: #f0f5ff;
+}
+
+.headingblock {
+  padding-bottom: 30px;
+  text-align: center;
+  position: relative;
+
+  .headTitle {
+    font-size: 2.375rem;
+    line-height: 40px;
+    margin-bottom: 5px;
+    color: #1e385d;
+    font-family: 'Abhay-Libre Bold';
+    letter-spacing: 0.02em;
+  }
+
+  .subtitle {
+    font-size: 0.9375rem;
+    line-height: 18px;
+    color: #333333;
+    font-family: 'pangramregular';
+    letter-spacing: 0.01em;
+  }
+}
+
+.grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 2.5rem 0;
+}
+
+.card {
+  background: #fff;
+  display: inline-block;
+  margin: 0 15px 10px;
+  width: 31%;
+  text-align: left;
+  position: relative;
+  vertical-align: top;
+}
+
+.feelTag {
+  color: white;
+  position: absolute;
+  top: 5px;
+  letter-spacing: 0.02em;
+  left: 5px;
+  padding: 7px 10px;
+  color: #333;
+  background: #ffc94c;
+  border-radius: 2px;
+  font-size: 15px;
+  font-family: 'pangrammedium';
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  cursor: pointer;
+  object-fit: cover;
+
+  &:hover {
+    transform: scale(1.02);
+  }
+}
+
+.cardContent {
+  padding: 15px 20px 25px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+
+  font-size: 14px;
+  color: #ffaa00;
+  margin-bottom: 5px;
+
+  svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  span {
+    font-family: 'pangramregular';
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 20px;
+    color: #333;
+  }
+}
+
+.title {
+  font-size: 1.4375rem;
+  line-height: 28px;
+  text-align: left;
+  color: #1e385d;
+  font-family: 'pangrammedium';
+  margin-bottom: 5px;
+}
+
+.description {
+  color: #333333;
+  text-align: left;
+  font-family: 'pangramregular';
+  font-size: 0.875rem;
+  line-height: 20px;
+  letter-spacing: 0.01em;
+}
+
+.price {
+  padding: 20px 15px;
+  background: #ebf5fb;
+  border-radius: 4px;
+  margin: 15px auto;
+
+  .pricefrom {
+    color: #333333;
+    font-family: 'pangramregular';
+    font-size: 0.875rem;
+    line-height: 20px;
+    text-align: left;
+    letter-spacing: 0.01em;
+  }
+
+  .priceDetails {
+    letter-spacing: 0.01em;
+    text-align: left;
+
+    b {
+      font-size: 1.75rem;
+      line-height: 34px;
+      color: #0055a4;
+      display: inline-block;
+      font-family: 'pangrammedium';
+      font-weight: normal;
+    }
+
+    del {
+      color: #333333;
+      font-size: 17px;
+      line-height: 21px;
+      font-family: 'pangramregular';
+      margin: 0 10px;
+    }
+
+    span {
+      color: #4caf4f;
+      font-family: 'pangrammedium';
+      font-size: 17px;
+      line-height: 21px;
+    }
+  }
+}
+
+.features {
+  list-style: disc;
+  text-align: left;
+  font-size: 14px;
+  padding-left: 20px;
+  color: #5a6a7a;
+  border-bottom: 1px solid #e5e5e5;
+  min-height: 145px;
+
+  li {
+    font-size: 0.875rem;
+    line-height: 22px;
+    color: #333333;
+    font-family: 'pangramregular';
+    position: relative;
+    list-style: disc;
+    margin-bottom: 10px;
+  }
+}
+
+.mattressAvail {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  margin: 15px auto 30px;
+
+  ul {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+
+    li {
+      background: unset;
+      font-family: 'pangrammedium';
+      padding: 0;
+      margin-right: 10px;
+
+      a {
+        font-size: 13px;
+        color: #333333;
+        background: #f5f5f5;
+        padding: 6px 8px;
+        border-radius: 50px;
+        font-family: 'pangramregular';
+        letter-spacing: 0.01em;
+        margin-right: 5px;
+        display: inline-block;
+      }
+    }
+  }
+}
+
+.shopNow {
+  border-radius: 4px;
+  display: block;
+  text-align: center;
+  padding: 18px 15px;
+  font-family: 'pangrammedium';
+  letter-spacing: 0.02em;
+  background: #0055a4;
+  color: #fff;
+  text-transform: uppercase;
+  font-size: 1rem;
+  line-height: 20px;
+  text-decoration: none;
+
+  &:hover {
+    background: #003f8a;
+  }
+}
+
+.explore {
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 1.125rem;
+  line-height: 20px;
+  color: #333333;
+  font-family: 'pangrammedium';
+  margin: 50px auto 0;
+  display: inline-block;
+  transition: 0.3s all ease-in-out;
+
+  &:hover {
+    color: #0056b3;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1300px) {
+  .card {
+    width: 30%;
+  }
+
+  .features {
+    min-height: 165px;
+  }
+
+  .mattressAvail ul li a {
+    font-size: 11px;
+    padding: 3px 4px;
+    margin-right: 2px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .card {
+    width: 45%;
+    margin: 0 10px 20px;
+  }
+
+  .price {
+    padding: 15px 10px;
+  }
+
+  .cardContent {
+    padding: 10px 15px 20px;
+  }
+
+  .shopNow {
+    font-size: 0.9rem;
+    padding: 15px 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    width: 100%;
+    margin: 0 auto 25px;
+  }
+
+  .headingblock .headTitle {
+    font-size: 1.8rem;
+    line-height: 32px;
+  }
+
+  .headingblock .subtitle {
+    font-size: 0.875rem;
+    line-height: 16px;
+  }
+
+  .mattressAvail {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+
+    ul {
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+  }
+
+  .price .priceDetails b {
+    font-size: 1.4rem;
+    line-height: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .headingblock .headTitle {
+    font-size: 1.5rem;
+    line-height: 28px;
+  }
+
+  .shopNow {
+    font-size: 0.875rem;
+    padding: 14px 10px;
+  }
+
+  .explore {
+    font-size: 1rem;
+  }
+}

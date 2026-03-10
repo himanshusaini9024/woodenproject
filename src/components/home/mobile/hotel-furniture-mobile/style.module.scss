@@ -1,0 +1,35 @@
+.homesofasetsection {
+    padding: 10px 10px 10px;
+
+    .finestbrandcard {
+        display: block;
+        overflow: hidden;
+
+        .finestbrandimg {
+            img {
+                width: 100%;
+                height: auto;
+                transition: all .3s ease;
+                display: block;
+            }
+        }
+    }
+}
+
+.newcollectionmobbanner {
+    margin: 10px 0px 15px;
+    padding: 0px 10px;
+
+    .storeimg {
+        a {
+            display: inline-block;
+            width: 100%;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+    }
+}

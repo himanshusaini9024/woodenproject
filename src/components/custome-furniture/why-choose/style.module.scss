@@ -1,0 +1,449 @@
+.why-choose-section {
+  padding: 85px 0 65px;
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: -110px;
+    left: 0;
+    background-image: url('/images/custome-furniture/choose-circle-img1.png');
+    height: 481px;
+    width: 490px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    z-index: -1;
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 33%;
+    right: 0;
+    background-image: url('/images/custome-furniture/choose-circle-img2.png');
+    height: 339px;
+    width: 346px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    z-index: -1;
+    background-position: right;
+  }
+
+  .section-title {
+    text-align: center;
+    margin-bottom: 37px;
+
+    h2 {
+      font-size: 32px;
+      letter-spacing: 0.5px;
+      font-weight: 800;
+      font-family: 'Abhay-Libre ExtraBold';
+      line-height: 40px;
+      color: #333333;
+      margin-top: 0;
+      margin-bottom: 10px;
+
+      span {
+        color: #e27a34;
+      }
+    }
+
+    p {
+      color: #646464;
+      font-size: 14px;
+      line-height: 20px;
+      letter-spacing: 0.5px;
+      font-family: 'pangramregular';
+      font-weight: 400;
+
+      .readmore {
+        color: #e27a34;
+      }
+    }
+  }
+
+  .Why-choose-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+
+    .choose-card {
+      background-color: #fff;
+      border: 1px solid #f5f5f5;
+      box-shadow: 0px 6px 12px 0px #0000001a;
+      padding: 30px 14px 30px 33px;
+      margin-top: 8px;
+      display: flex;
+      border-radius: 10px;
+      align-items: center;
+
+      .choose-card-icon {
+        flex-shrink: 0;
+        margin-right: 15px;
+        // width: 100%;
+        height: 66px;
+
+        img {
+          height: 100%;
+          width: 100%;
+        }
+      }
+
+      .choose-card-text {
+        h3 {
+          margin-top: 0;
+          margin-bottom: 0;
+          font-family: 'Abhay-Libre ExtraBold';
+          font-size: 24px;
+          line-height: 36px;
+          letter-spacing: 1px;
+          color: #333333;
+          font-weight: 800;
+        }
+
+        p {
+          color: #646464;
+          font-size: 14px;
+          line-height: 20px;
+          letter-spacing: 0.5px;
+          font-family: 'pangramregular';
+        }
+      }
+    }
+  }
+
+  .bottom-btn {
+    text-align: center;
+
+    .customize-btn {
+      background-color: #e27a34;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 20px;
+      letter-spacing: 0.5px;
+      border-radius: 50px;
+      display: inline-block;
+      padding: 15px 46px;
+      color: #fff;
+      font-family: 'pangrammedium';
+      text-transform: uppercase;
+      margin-top: 60px;
+      transition: 0.5s ease-in-out;
+      &:hover {
+        background-color: #f9763a;
+      }
+    }
+    .customize-btn-mobile {
+      display: none;
+    }
+  }
+}
+.sidebar {
+  display: none;
+}
+// responsive css start
+@media only screen and (max-width: 1366px) {
+  .why-choose-section {
+    padding: 75px 40px 55px;
+  }
+}
+
+@media only screen and (max-width: 1199px) {
+  .why-choose-section {
+    padding: 60px 40 45px;
+
+    &:after {
+      height: 400px;
+      width: 350px;
+      top: -60px;
+    }
+
+    &::before {
+      top: 28%;
+    }
+
+    .section-title {
+      margin-bottom: 32px;
+
+      h2 {
+        font-size: 30px;
+        line-height: 36px;
+      }
+    }
+
+    .Why-choose-details {
+      gap: 25px;
+
+      .choose-card {
+        padding: 25px 10px 25px 25px;
+        margin-top: 0;
+
+        .choose-card-icon {
+          height: 60px;
+        }
+
+        .choose-card-text {
+          h3 {
+            font-size: 22px;
+            line-height: 32px;
+          }
+        }
+      }
+    }
+
+    .bottom-btn {
+      text-align: center;
+
+      .customize-btn {
+        margin-top: 40px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 991px) {
+  .why-choose-section {
+    padding: 40px 40px 35px;
+
+    &:after {
+      height: 300px;
+      width: 250px;
+      top: -50px;
+    }
+
+    &::before {
+      top: 28%;
+    }
+
+    .section-title {
+      margin-bottom: 25px;
+
+      h2 {
+        font-size: 28px;
+        line-height: 32px;
+      }
+    }
+
+    .Why-choose-details {
+      gap: 20px;
+
+      .choose-card {
+        padding: 20px 10px 20px;
+        margin-top: 0;
+
+        .choose-card-icon {
+          height: 52px;
+          min-width: 60px;
+          max-width: 60px;
+        }
+
+        .choose-card-text {
+          h3 {
+            font-size: 20px;
+            line-height: 28px;
+            margin-bottom: 3px;
+          }
+
+          p {
+            font-size: 13px;
+            line-height: 18px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .sidebar {
+    display: block;
+  }
+  .why-choose-section {
+    padding: 25px 0;
+
+    &:after {
+      height: 248px;
+      width: 252px;
+      top: 14%;
+      left: -28%;
+    }
+
+    &::before {
+      top: 54%;
+      height: 242px;
+      width: 246px;
+      right: -20%;
+    }
+
+    .section-title {
+      margin-bottom: 30px;
+
+      h2 {
+        font-size: 23px;
+        line-height: 40px;
+        margin-bottom: 5px;
+      }
+
+      p {
+        font-size: 13px;
+        line-height: 20px;
+      }
+    }
+
+    .Why-choose-details {
+      grid-template-columns: repeat(1, 1fr);
+      gap: 20px;
+
+      .choose-card {
+        padding: 15px 5px 15px 10px;
+
+        .choose-card-icon {
+          height: 51px;
+          margin-right: 10px;
+        }
+
+        .choose-card-text {
+          h3 {
+            font-size: 16px;
+            line-height: 20px;
+            margin-bottom: 5px;
+            font-family: 'pangrammedium';
+            font-weight: 500;
+          }
+
+          p {
+            font-size: 13px;
+            line-height: 18px;
+            font-family: 'pangramregular';
+          }
+        }
+      }
+    }
+
+    .bottom-btn {
+      text-align: center;
+      margin-top: 25px;
+
+      .customize-btn {
+        padding: 13px 47px;
+        margin-top: 0;
+        display: none;
+      }
+      .customize-btn-mobile {
+        // display: block;
+        padding: 13px 47px;
+        margin-top: 0;
+        background-color: #e27a34;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 20px;
+        letter-spacing: 0.5px;
+        border-radius: 50px;
+        display: inline-block;
+        // padding: 15px 46px;
+        color: #fff;
+        font-family: 'pangrammedium';
+        text-transform: uppercase;
+        transition: 0.5s ease-in-out;
+        // margin-top: 60px;
+        transition: 0.5s ease-in-out;
+        &:hover {
+          background-color: #f9763a;
+        }
+      }
+    }
+  }
+
+  // sidebar start
+  .inner-form {
+    padding: 15px 10px;
+
+    .heading {
+      text-align: center;
+      padding-bottom: 30px;
+
+      h2 {
+        font-size: 23px;
+        font-weight: 800;
+        font-family: 'Abhay-Libre ExtraBold';
+        color: #333333;
+        letter-spacing: 0.5px;
+        margin-top: 0;
+        margin-bottom: 6px;
+      }
+
+      p {
+        color: #515151;
+        font-size: 16px;
+        line-height: 20px;
+        font-weight: 400;
+        font-family: 'pangramregular';
+        margin: 0;
+      }
+    }
+    .form-group {
+      margin-bottom: 20px;
+      
+      .field__input {
+        border: 1px solid #d1d1d1;
+        padding: 12px;
+        font-size: 16px;
+        min-height: 48px;
+        border-radius: 2px;
+        width: 100%;
+        font-family: 'pangramregular';
+
+        &::placeholder {
+          color: #8b8b8b;
+        }
+        &.text-error {
+          border-bottom: 1px solid red;
+        }
+      }
+      .errorMsg {
+        padding: 6px 0 0 0;
+        color: #ff0000;
+        text-align: left;
+        font-size: 12px;
+      }
+      .field__input-textarea {
+        border: 1px solid #d1d1d1;
+        padding: 12px;
+        font-size: 16px;
+        min-height: 48px;
+        border-radius: 2px;
+        width: 100%;
+        min-height: 123px;
+        font-family: 'pangramregular';
+        &.text-error {
+          border-bottom: 1px solid red;
+        }
+      }
+    }
+    .form-btn {
+      text-align: center;
+      .submit-btn {
+        border-radius: 5px;
+        background-color: #e27a34;
+        padding: 11px 0;
+        display: inline-block;
+        font-size: 16px;
+        font-weight: 500;
+        padding: 8px 30px;
+        font-family: 'pangrammedium';
+        color: #fff;
+        text-align: center;
+        margin: 0 auto;
+        transition: 0.5s ease-in-out;
+        max-width: fit-content;
+        &:hover {
+          background-color: #f9763a;
+        }
+      }
+    }
+  }
+}
+
+// sidebar end
+
+// responsive css end

@@ -1,0 +1,353 @@
+.similar-section {
+    padding: 35px 0;
+    border-bottom: 1px solid #e7e7e7;
+
+    .heading-product {
+        font-size: 21px;
+        line-height: 28px;
+        margin: 0 0 18px;
+        font-weight: 500;
+        text-align: left;
+        color: #333;
+        font-family: 'pangrammedium';
+        text-transform: capitalize;
+    }
+
+    .fabric-sofas-view-card {
+        display: block;
+        overflow: hidden;
+        position: relative;
+
+
+        .fabric-sofas-view-img {
+            position: relative;
+            overflow: hidden;
+            display: block;
+
+            &:before {
+                content: '';
+                padding-top: 85%;
+                display: block;
+            }
+
+            img {
+                position: absolute;
+                right: 0;
+                left: 0;
+                top: 0;
+                bottom: 0;
+                transition: all .3s ease-in-out;
+                transform: scale(1);
+                margin: auto;
+                width: auto;
+                height: auto;
+                border-radius: 3px;
+            }
+        }
+
+        .fabric-sofas-view-text {
+            padding: 6px 0px;
+
+            p {
+                font-size: 15px;
+                line-height: 20px;
+                color: #333333;
+                letter-spacing: 0.02em;
+                font-weight: 400;
+                margin: 0 0 3px;
+                font-family: "pangramregular";
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            h5 {
+                color: #646464;
+                letter-spacing: 0.02em;
+                margin: 0px 0 7px;
+                display: block;
+                font-size: 14px;
+                line-height: 18px;
+                font-weight: 400;
+            }
+
+            .product-price {
+                font-family: "pangrammedium";
+                font-size: 15px;
+                line-height: 20px;
+                color: #303837;
+                font-weight: 500;
+                letter-spacing: 0.01em;
+                margin: 0px 0px 5px;
+            }
+
+            h4 {
+                font-family: "pangrammedium";
+                font-size: 15px;
+                line-height: 20px;
+                color: #303837;
+                font-weight: 500;
+                letter-spacing: 0.01em;
+                margin: 0px 0px 5px;
+            }
+
+            .off-price {
+                font-family: "pangramregular";
+                color: #646464;
+                font-size: 13px;
+                font-weight: 400;
+                padding: 0px 5px;
+            }
+
+            .discount-off {
+                color: #4CAF4F;
+                display: inline-block;
+                font-size: 14px;
+                font-weight: 400;
+            }
+
+        }
+
+        .star-div {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 8px;
+            margin-bottom: 8px;
+            border-bottom: 1px solid #E7E7E7;
+
+            .star-list {
+                display: flex;
+
+                svg {
+                    margin: 0px 1px;
+                }
+
+                li {
+                    margin-right: 1px;
+
+                    img {
+                        width: 18px;
+                        height: 18px;
+                    }
+
+                    span {
+                        font-family: "pangramregular";
+                        color: #333333;
+                        ;
+                        margin-left: 3px;
+                        font-size: 14px;
+                        line-height: 16px;
+                        font-weight: 400;
+                        display: inline-block;
+                    }
+                }
+            }
+
+            .color-list {
+                display: flex;
+                cursor: pointer;
+
+                li {
+                    margin-right: 5px;
+
+                    img {
+                        width: 16px;
+                        height: 16px;
+                        border-radius: 50%;
+                    }
+
+                    span {
+                        font-family: "pangramregular";
+                        color: #303837;
+                        font-size: 13px;
+                        line-height: 15px;
+                        font-weight: 400;
+                        display: inline-block;
+                    }
+                }
+            }
+
+        }
+
+        .best-seller {
+            position: absolute;
+            left: 0px;
+            top: 0px;
+            display: block;
+            z-index: 2;
+
+            img {
+                width: auto;
+                height: auto;
+            }
+
+            label {
+                font-size: 13px;
+                line-height: 14px;
+                font-family: "pangrammedium";
+                right: 3px;
+                color: #fff;
+                top: 6px;
+                position: absolute;
+                display: inline-block;
+            }
+
+            .seller-btn {
+                padding: 3px 11px;
+                line-height: 17px;
+                font-size: 14px;
+                font-weight: 500;
+                border-radius: 4px;
+                background-color: #E27A34;
+                color: #fff;
+                position: revert;
+                font-family: "pangramregular";
+            }
+
+            .sellerbtnnew {
+                background-color: #4CAF4F;
+                color: #fff;
+            }
+        }
+
+        .wishlist-icon {
+            background-color: transparent;
+            border-radius: 50%;
+            width: 35px;
+            height: 35px;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+            position: absolute;
+            right: 12px;
+            top: 12px;
+            transition: 0.2s all ease-in-out;
+            cursor: pointer;
+
+            img {
+                width: 20px;
+                height: 20px;
+            }
+        }
+
+        .quick-view-hover {
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 77%;
+            transform: translate(0, -77%);
+            bottom: unset;
+            text-align: center;
+            opacity: 0;
+            transition: 0.3s all ease-in-out;
+            z-index: 4;
+            display: none;
+        }
+
+        .today-deal {
+            color: #4CAF4F;
+            padding-top: 3px;
+            display: block;
+            font-size: 13px;
+            line-height: 15px;
+            line-height: normal;
+            font-weight: 500;
+            letter-spacing: 0.01em;
+            font-family: "pangramregular";
+        }
+
+        .ship-day {
+            display: flex;
+            align-items: center;
+            margin: 0px 0 5px;
+            color: #E27A34;
+            font-family: "pangrammedium";
+            font-size: 14px;
+            line-height: 16px;
+            font-weight: 400;
+            letter-spacing: 0.03em;
+
+            img {
+                display: inline-block;
+                margin-right: 4px;
+                width: 24px;
+            }
+        }
+
+        &:hover {
+            .fabric-sofas-view-img {
+                img {
+                    transform: scale(1.04);
+                }
+            }
+
+            .wishlist-icon {
+                background-color: rgba(244, 244, 244, 0.54);
+            }
+
+            .quick-view-hover {
+                opacity: 1;
+            }
+        }
+    }
+}
+
+@media(max-width:1280px) {
+    .similar-section {
+        .heading-product {
+            font-size: 1.125rem;
+            line-height: 21px;
+        }
+    }
+}
+
+@media(max-width:991px) {
+    .similar-section {
+        padding: 30px 0;
+
+        .heading-product {
+            font-size: 1.0625rem;
+        }
+    }
+}
+
+@media(max-width:767px) {
+    .similar-section {
+        padding: 20px 0;
+        background: #f5f5f5;
+
+        .heading-product {
+            font-size: 1.0625rem;
+            font-family: 'pangrammedium';
+            line-height: 20px;
+            font-weight: normal;
+            margin: 0px 0px 15px;
+            padding: 0px 15px;
+        }
+
+        .fabric-sofas-view-card {
+            .fabric-sofas-view-text {
+                p {
+                    font-size: 14px;
+                    line-height: 16px;
+                    margin-bottom: 0px;
+                }
+
+                .discount-off {
+                    font-size: 13px;
+                }
+
+                .product-price {
+                    font-size: 14px;
+                }
+            }
+        }
+
+        .similar-content {
+            padding: 0px 0px 0px 10px;
+        }
+
+    }
+}

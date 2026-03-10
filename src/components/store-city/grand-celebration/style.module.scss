@@ -1,0 +1,87 @@
+// cust-banner
+.grand-celeb-section {
+  background-color: #fffaf9;
+  padding: 53px 0 60px;
+
+  .svcs-store-btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+  }
+  .heading {
+    text-align: center;
+    margin-bottom: 40px;
+    h2 {
+      font-size: 32px;
+      line-height: 36px;
+      font-weight: 800;
+      font-family: 'Abhay-Libre Extra Bold';
+      letter-spacing: 0.05px;
+      color: #333;
+      margin: 0 0px 1px;
+    }
+    .headingTitle {
+      font-size: 32px;
+      line-height: 36px;
+      font-weight: 800;
+      font-family: 'Abhay-Libre Extra Bold';
+      letter-spacing: 0.05px;
+      color: #333;
+      margin: 0 0px 1px;
+    }
+    p {
+      font-size: 14px;
+      line-height: 18px;
+      color: #333333;
+      font-weight: 400;
+      font-family: 'pangramregular';
+      margin: 0px;
+    }
+  }
+  .dis-loving-card {
+    display: block;
+    .dis-loving-img {
+      overflow: hidden;
+      img {
+        width: 100%;
+        height: auto;
+        transition: all 0.3s ease;
+        display: block;
+      }
+    }
+
+    .dis-loving-text {
+      padding: 16px 0px 0px;
+      p {
+        font-size: 14px;
+        line-height: 18px;
+        color: #333333;
+        letter-spacing: 0.02px;
+        margin: 0 0 0px;
+        font-weight: 400;
+        font-family: 'pangramregular';
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      h4 {
+        font-family: 'pangrammedium';
+        font-size: 16px;
+        line-height: 20px;
+        font-weight: 500;
+        color: #333333;
+        letter-spacing: 0.02px;
+        margin: 0px 0px 0px;
+      }
+      .product-title {
+        font-family: 'pangrammedium';
+        font-size: 16px;
+        line-height: 20px;
+        font-weight: 500;
+        color: #333333;
+        letter-spacing: 0.02px;
+        margin: 0px 0px 0px;
+      }
+    }
+  }
+}

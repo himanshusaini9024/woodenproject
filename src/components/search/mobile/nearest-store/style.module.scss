@@ -1,0 +1,24 @@
+.nearest-store-section{
+    padding: 10px 10px 10px;
+    .nearest-card{
+        display: block;
+         overflow: hidden;
+        .nearest-img{
+            img{
+                width: 100%;
+                height: auto;
+                transition: all .3s ease;
+                border-radius: 4px;
+            }
+        }
+        &:hover{
+            .nearest-img{
+                img{
+                    transform: scale(1.04);
+                }
+            }
+
+        }
+    }
+}
+

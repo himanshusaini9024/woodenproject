@@ -1,0 +1,306 @@
+// Search bar
+.searchHeader {
+  width: 100%;
+
+  .searchContainer {
+    background-color: #fff;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 10px;
+    box-shadow: 0px 4px 10px -4px rgba(0, 0, 0, 0.2);
+    border-bottom: 1px solid #e5e5e5;
+    position: relative;
+
+    .searchBar {
+      position: relative;
+      display: flex;
+      width: 100%;
+
+      svg {
+        position: absolute;
+        right: 1rem;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+
+      .cancelIcon {
+        position: absolute;
+        right: 0.75rem;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+      }
+
+      .input {
+        width: 100%;
+        padding: 0.8rem 0 0.8rem 1rem;
+        background-color: #f5f5f5;
+        border: 1px solid #e7e7e7;
+        border-radius: 3px;
+        outline: none;
+        transition: all 0.3s ease;
+        font-size: 13px;
+        font-weight: 400;
+        font-family: 'pangramregular';
+        position: relative;
+      }
+    }
+
+    .form-control {
+      font-size: 0.9375rem;
+      width: 100%;
+      appearance: none;
+      padding: 0 10px 0 0px;
+      font-size: 0.9375rem;
+    }
+
+    .search-form {
+      position: relative;
+      font-size: 14px;
+      width: 100%;
+      display: flex;
+    }
+
+    .search svg,
+    .search img {
+      vertical-align: middle;
+      margin-right: 10px;
+    }
+  }
+}
+
+.wrapper {
+  height: 100%;
+  overflow: scroll;
+  background: #f5f5f5;
+  font-family: 'panramregular';
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  .section {
+    background: #fff;
+    margin: 10px 0 0 0;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px 12px;
+    padding-bottom: 120px;
+
+    h3,
+    h2 {
+      color: #333;
+      font-size: 15px;
+      font-family: 'robotomedium';
+      line-height: 20px;
+      margin-top: 0px;
+      margin-bottom: 10px;
+      text-align: left;
+      letter-spacing: 0.01em;
+      padding-top: 0;
+    }
+
+    p {
+      font-size: 13px !important;
+      line-height: 18px !important;
+      color: #333;
+      font-weight: normal;
+      font-family: 'pangramregular';
+      text-transform: capitalize;
+      transition: 0.3s all ease-in-out;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-bottom: 5px;
+    }
+
+    .maincategory {
+      overflow-x: auto;
+      overflow-y: hidden;
+      white-space: nowrap;
+      margin-right: -15px;
+    }
+
+    .content {
+      margin-top: 15px;
+
+      .list {
+        padding: 0;
+        margin-bottom: 0;
+
+        .item {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          gap: 0.5rem;
+          margin-bottom: 15px;
+          margin-left: 0;
+          font-size: 13px;
+          line-height: 20px;
+          letter-spacing: 0.02em;
+          font-family: 'pangramregular';
+          transition: 0.3s all ease-in-out;
+
+          &:hover {
+            .itemContent {
+              span {
+                color: #e37a24;
+              }
+            }
+          }
+
+          .itemContent {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+
+            span {
+              font-size: 14px;
+              font-weight: 400;
+              color: #646464;
+              cursor: pointer;
+            }
+          }
+        }
+      }
+
+      .cardBase {
+        text-align: center;
+        display: inline-block;
+        vertical-align: top;
+        margin: 0px 6px 10px 0;
+
+        figure {
+          position: relative;
+          overflow: hidden;
+          background: #f5f5f5;
+
+          &:before {
+            content: '';
+            display: block;
+            padding-top: 86%;
+          }
+
+          img {
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            margin: auto;
+            height: auto;
+            display: block;
+          }
+        }
+
+        p {
+          font-size: 12px;
+          line-height: 20px;
+          font-weight: 400;
+          color: #333;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+      }
+
+      .trendCatCard {
+        @extend .cardBase;
+        width: 28%;
+        margin: 0px 8px 12px 0;
+        white-space: normal;
+
+        figure {
+          margin-bottom: 5px;
+          background: transparent;
+        }
+      }
+
+      .trendProdCard {
+        @extend .cardBase;
+        width: 45%;
+        position: relative;
+
+        figure {
+          border-radius: 4px;
+        }
+
+        .price {
+          font-size: 14px;
+          line-height: 16px;
+          color: #333;
+          text-align: left;
+          font-family: 'pangrammedium';
+        }
+      }
+    }
+
+    &.trendingcategory {
+      .content {
+        .trendCatCard {
+          width: 40%;
+          position: relative;
+
+          p {
+            margin-bottom: 0;
+            margin-top: 5px;
+            text-align: left;
+            white-space: nowrap;
+          }
+
+          .off-price {
+            color: #8b8b8b;
+            font-size: 12px;
+            margin: 0 3px;
+          }
+
+          .price {
+            margin: 0;
+            font-family: 'pangrammedium';
+            font-size: 14px !important;
+          }
+
+          .dealTag {
+            background: #e36c71;
+            color: #fff;
+            padding: 3px 8px;
+            display: inline-block;
+            border-radius: 3px;
+            font-size: 11px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            letter-spacing: 0.01em;
+          }
+        }
+      }
+    }
+  }
+  .list {
+    background: #fff;
+  }
+}
+
+.trendingButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  button,
+  a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 4px 8px;
+    border-radius: 3px;
+    border: 1px solid #d3d3d3;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 15px;
+    color: #515151;
+    font-family: 'robotoregular';
+
+    &:hover {
+      background: #f5f5f5;
+    }
+  }
+}

@@ -1,0 +1,141 @@
+.shopByBrand {
+  padding: 40px 20px;
+  text-align: center;
+
+  .title {
+    margin-bottom: 30px;
+
+    h2,
+    .heading {
+      color: #333333;
+      font-size: 26px;
+      line-height: 30px;
+      text-align: center;
+      font-family: "pangrammedium";
+      letter-spacing: 0.02em;
+      margin-bottom: 0;
+      margin-top: 0;
+    }
+
+    .subtitle {
+      font-size: 0.875rem;
+      line-height: 18px;
+      margin: 5px 0 0;
+      color: #646464;
+      font-family: "pangramregular";
+      letter-spacing: 0.01em;
+    }
+  }
+
+  .brandSlider {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+
+    a {
+      display: inline-block;
+      margin: 0 5px 25px;
+      width: 100%;
+      max-width: 250px;
+
+      img {
+        max-width: 100%;
+        height: 75px;
+        width: auto;
+      }
+
+      &:hover {
+        // transform: scale(1.1);
+        // box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        // background-color: #fff;
+
+        filter: grayscale(1);
+      }
+
+      &:nth-child(7) {
+        img {
+          height: 80px;
+        }
+      }
+    }
+  }
+
+  .centerBlock {
+    margin-top: 30px;
+
+    .viewAllButton {
+      display: inline-block;
+      font-size: 0.9375rem;
+      line-height: 20px;
+      padding: 12px 30px;
+      color: #fff;
+      border-radius: 3px;
+      background: #E27A34;
+      padding: 10px 40px;
+      text-transform: uppercase;
+      display: inline-block;
+      font-family: "pangrammedium";
+
+
+      &:hover {
+        background: #F9763A;
+        // border: 2px solid #F9763A;
+      }
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .shopByBrand {
+    padding-top: 15px;
+
+    .brandSlider {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+
+      a {
+        width: 44%;
+      }
+    }
+  }
+}
+
+@media (max-width:767px) {
+  .shopByBrand {
+    .title {
+
+      h2,
+      .heading {
+        font-size: 18px;
+        line-height: 20px;
+      }
+    }
+
+    .brandSlider {
+      gap: 10px;
+
+      a {
+        max-width: 100%;
+
+        img {
+          height: auto;
+        }
+      }
+    }
+    .centerBlock{margin-top: 0;}
+  }
+}

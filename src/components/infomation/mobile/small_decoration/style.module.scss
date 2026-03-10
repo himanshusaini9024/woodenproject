@@ -1,0 +1,140 @@
+.budgetSection {
+  padding: 30px 0;
+  margin: 30px auto;
+  text-align: center;
+
+  .budgetInner {
+    margin-bottom: 20px;
+    position: relative;
+
+    .budgetTitle {
+      font-size: 28px;
+      line-height: 30px;
+      color: #333;
+      font-family: 'pangrammedium';
+      margin-bottom: 5px;
+
+      &::after {
+        content: "";
+        border-bottom: 2px solid #ddd;
+        display: inline-block;
+        position: absolute;
+        bottom: -12px;
+        width: 6%;
+        margin: 0 auto;
+        left: 0;
+        right: 0;
+      }
+    }
+
+    .budgetSubtitle {
+      font-size: 14px;
+      line-height: 18px;
+      letter-spacing: 0.02em;
+      color: #646464;
+      font-family: 'pangramregular';
+    }
+
+  }
+
+  .budgetGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 20px;
+    text-align: center;
+    padding: 20px 0;
+
+    .budgetImage {
+      height: auto;
+    }
+
+    .budgetText {
+      font-size: 18px;
+      color: #333;
+      margin: 10px 0 5px;
+      padding: 10px;
+    }
+
+    .budgetText-subtitle {
+      font-size: 14px;
+      color: #666;
+    }
+
+    .noItems {
+      font-size: 16px;
+      line-height: 20px;
+      color: #333;
+      margin-top: 20px;
+    }
+  }
+
+  // Media query for mobile devices
+  @media (max-width: 768px) {
+    .budgetInner {
+      margin-bottom: 20px;
+
+      .budgetTitle {
+        font-size: 1.0625rem;
+        line-height: 20px;
+        margin: 0px 0 10px;
+
+        &::after {
+          width: 15%;
+        }
+      }
+
+      .budgetSubtitle {
+        font-size: 14px;
+        line-height: 18px;
+        letter-spacing: 0.02em;
+        color: #646464;
+        font-family: 'pangramregular';
+      }
+    }
+
+    .budgetGrid {
+      grid-template-columns: repeat(2, 1fr); // 2x2 grid for mobile
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .budgetSection {
+    margin: 0;
+
+    .budgetGrid {
+      overflow: auto;
+      margin-right: -10px;
+      padding-bottom: 0;
+      grid-gap: 12px;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+
+      a {
+        width: 230px;
+        background: #f5f5f5;
+        padding: 15px 20px;
+
+        img {
+          max-height: 80px;
+        }
+
+        .budgetText {
+          font-size: 0.9375rem;
+          line-height: 20px;
+          padding: 0;
+        }
+
+        .budgetText-subtitle {
+          font-size: 14px;
+          line-height: 18px;
+          letter-spacing: 0.02em;
+          color: #646464;
+          font-family: 'pangramregular';
+        }
+      }
+    }
+  }
+}

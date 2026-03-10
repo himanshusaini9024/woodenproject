@@ -1,0 +1,29 @@
+pipelines:
+  branches:
+    ws-live:
+      - step:
+          name: Deploy and Build on Server with Rollback
+          script:
+            - echo "🚀 Starting Deployment on Server..."
+            - mkdir -p ~/.ssh
+            - echo "$BITBUCKET_SSH_PRIVATE_KEY" > ~/.ssh/id_rsa
+            - chmod 600 ~/.ssh/id_rsa
+            - ssh-keyscan -H $SSH_HOST >> ~/.ssh/known_hosts
+            - ssh $SSH_USER@$SSH_HOST "
+              cd /var/www/html/woodenstreet-nextjs &&
+              git checkout ws-live &&
+              git pull origin ws-live &&
+              npm install -S --legacy-peer-deps &&
+              NODE_OPTIONS='--max-old-space-size=4096' npm run build &&
+              pm2 restart ws-front &&
+              sleep 5 &&
+              if ! curl -f http://localhost:3000; then
+              echo '❌ Health check failed! Reverting last commit...' &&
+              git reset --hard HEAD~1 &&
+              git pull origin ws-live &&
+              pm2 restart ws-front &&
+              exit 1
+              fi
+              " || (echo "❌ Deployment failed! Rolling back..." && exit 1)
+
+            - echo "🎉 Deployment completed successfully!"

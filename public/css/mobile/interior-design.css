@@ -1,0 +1,941 @@
+.clearfix:before,
+.clearfix:after {
+  content: '';
+  display: table;
+}
+.common-details.container-1200 {
+  padding: 0 !important;
+}
+.clearfix:after {
+  clear: both;
+}
+body {
+  font-size: 14px;
+}
+.container {
+  padding: 0 10px;
+}
+.interior-design.interior .banner-top {
+  padding: 0;
+}
+.interior-design.interior .banner-top article {
+  background-color: rgba(0, 0, 0, 0.3);
+  padding: 18px 0 50px;
+}
+.interior-design.interior .banner-top p {
+  margin: 10px 10px 0;
+}
+.interior-design.interior .banner-top p span {
+  display: block;
+}
+.interior-design.interior .banner-top p a {
+  color: #fff;
+}
+.interior-design .content {
+  text-align: center;
+  color: #000;
+  padding: 15px 10px;
+  position: relative;
+}
+.interior-design .content h1 {
+  font-size: 1.375rem;
+  font-weight: normal;
+  margin: 0 0 5px;
+}
+.interior-design .content p {
+  font-size: 0.875rem;
+  line-height: 24px;
+  height: 20px;
+  overflow: hidden;
+}
+.interior-design .content .more {
+  color: #f3601d;
+  margin-top: 5px;
+  display: block;
+}
+.interior-design .content .more:before {
+  content: 'More..';
+}
+.interior-design .content.toggle-contant .more-content {
+  height: auto;
+}
+.interior-design .content.toggle-contant .more:before {
+  content: 'Less';
+}
+.interior-design.interior .how-it-slide ul li {
+  width: 65%;
+  text-align: center;
+}
+.interior-design .wooden-offering {
+  margin: 0 10px 30px;
+  display: block;
+  color: #000;
+  text-align: center;
+}
+.interior-design .wooden-offering span {
+  display: block;
+  padding: 5px 0;
+  font-size: 1.125rem;
+}
+.interior-design .wooden-offering p {
+  font-size: 0.875rem;
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+}
+.interior-design .offer-slide {
+  overflow: hidden;
+}
+.interior-design .offer-slide ul {
+  overflow: auto;
+  white-space: nowrap;
+  padding-bottom: 25px;
+  margin-bottom: -25px;
+  padding-left: 20px;
+}
+.interior-design .offer-slide ul li {
+  display: inline-block;
+  text-align: center;
+  width: 135px;
+  vertical-align: top;
+}
+.interior-design .offer-slide ul li span {
+  display: block;
+  font-size: 0.9375rem;
+  padding: 10px 0 5px;
+  white-space: normal;
+}
+.interior-design .services-offered {
+  text-align: center;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #e5e5e5;
+}
+.interior-design .services-offered img {
+  width: 70px;
+  height: 70px;
+  vertical-align: middle;
+}
+.interior-design .services-offered small {
+  background: #f8f8f8;
+  -moz-border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -khtml-border-radius: 50%;
+  border-radius: 50%;
+  margin: auto;
+  width: 120px;
+  height: 120px;
+  display: block;
+  padding-top: 25px;
+}
+.interior-design .services-offered i {
+  display: block;
+  margin: 0 auto;
+}
+.interior-design .how-it-slide i {
+  width: 67px;
+  height: 67px;
+  border-radius: 100%;
+  background: #e57200;
+  display: block;
+  margin: 0 auto;
+  line-height: 60px;
+}
+.interior-design .how-it-slide img {
+  vertical-align: middle;
+}
+.interior-design .design-philosophy {
+  background: #f8f8f8;
+}
+.interior-design .portfolio-glimpse {
+  overflow: hidden;
+}
+.interior-design .portfolio-glimpse .heading:after {
+  width: 120px;
+  height: 1px;
+  content: '';
+  background: #a8a8a8;
+  margin: 8px auto;
+  display: block;
+}
+.interior-design .portfolio-glimpse ul {
+  overflow: auto;
+  white-space: nowrap;
+  padding-bottom: 25px;
+  margin-bottom: -25px;
+  padding-left: 10px;
+}
+.interior-design .portfolio-glimpse ul li {
+  display: inline-block;
+  margin-right: 15px;
+  width: 260px;
+}
+.interior-design .map-section {
+  overflow: hidden;
+  margin-top: -20px;
+}
+.interior-design .map-section ul {
+  padding: 0 0 20px 10px;
+  overflow: auto;
+  white-space: nowrap;
+  margin-bottom: -10px;
+}
+.interior-design .map-section ul li {
+  text-align: center;
+  width: 225px;
+  display: inline-block;
+  border: 1px solid #e5e5e5;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  margin-right: 15px;
+  font-size: 0.9375rem;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  padding: 25px 10px;
+  background: rgba(251, 209, 167, 0.1);
+}
+.interior-design .map-section ul li:nth-child(2) {
+  background: rgba(236, 102, 120, 0.1);
+}
+.interior-design .map-section ul li:nth-child(3) {
+  background: rgba(0, 125, 116, 0.1);
+}
+.interior-design .map-section ul img {
+  margin: 0 auto 10px;
+  display: block;
+}
+.interior-design .design-services {
+  background: #f8f8f8;
+  text-align: center;
+  padding-bottom: 30px;
+}
+.interior-design .design-slide {
+  overflow: hidden;
+}
+.interior-design .design-slide ul {
+  overflow: auto;
+  white-space: nowrap;
+  margin-bottom: -25px;
+  padding: 0 0 25px 10px;
+}
+.interior-design .design-slide ul li {
+  width: 280px;
+  vertical-align: top;
+  display: inline-block;
+  border: 1px solid #e5e5e5;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  padding: 20px 15px;
+  background: #fff;
+  margin: 0 5px;
+}
+.interior-design .design-slide ul li .top-title {
+  display: inline-block;
+  font-size: 1.0625rem;
+  text-transform: uppercase;
+}
+.interior-design .design-slide ul li .top-title:after {
+  border-bottom: 2px solid #f3601d;
+  content: '';
+  display: block;
+  width: 100px;
+  margin: 10px auto 0;
+}
+.interior-design .design-slide ul li p {
+  white-space: normal;
+  min-height: 126px;
+  padding: 15px 0;
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  border-bottom: 1px solid #e5e5e5;
+  margin-bottom: 20px;
+}
+.interior-design .design-slide ul li a {
+  color: #000;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  border: 2px solid #000;
+  text-transform: uppercase;
+  font-size: 0.9375rem;
+  text-align: center;
+  display: inline-block;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  width: 200px;
+  padding: 10px 0;
+}
+.interior-design .design-slide ul li:first-child a {
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  background: #e57200;
+  color: #fff;
+  border-color: #e57200;
+}
+.interior-design .at-store {
+  text-align: center;
+  overflow: hidden;
+}
+.interior-design .at-store .consultation-btn {
+  margin: 0 auto 20px;
+  width: 190px;
+}
+.interior-design .at-store ul {
+  overflow: auto;
+  white-space: nowrap;
+  padding: 0 0 40px 20px;
+  margin-bottom: -40px;
+}
+.interior-design .at-store ul li {
+  position: relative;
+  display: inline-block;
+  width: 250px;
+  margin-right: 10px;
+}
+.interior-design .at-store ul li figcaption {
+  background: #ffcc00;
+  font-size: 0.875rem;
+  position: absolute;
+  left: 15px;
+  bottom: 30px;
+  color: #1a1b21;
+  padding: 5px 18px;
+  display: inline-block;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  text-transform: uppercase;
+}
+.interior-design .happy-customer {
+  text-align: center;
+  overflow: hidden;
+  padding-bottom: 20px;
+  margin-bottom: 10px;
+}
+.interior-design .happy-customer ul {
+  overflow: auto;
+  white-space: nowrap;
+  padding: 0 10px 40px;
+  margin-bottom: -40px;
+}
+.interior-design .happy-customer ul li {
+  display: inline-block;
+  width: 270px;
+  margin-right: 20px;
+  vertical-align: top;
+}
+.interior-design .happy-customer ul li p {
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  padding: 10px 0;
+  text-overflow: ellipsis;
+  white-space: normal;
+}
+.interior-design .happy-customer ul li span {
+  display: block;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+}
+.interior-design .visit-store {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.interior-design .visit-store a {
+  width: 32%;
+  background: #fff;
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 0.9375rem;
+  color: #000;
+}
+.interior-design .visit-store small {
+  font-size: 0.75rem;
+  color: #000;
+  display: block;
+  padding: 5px 10px 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.interior-design .visit-store figure {
+  margin: 10px;
+}
+.interior-design .visit-store figure:before {
+  padding-top: 100%;
+}
+.interior {
+  line-height: normal;
+  background: #fff;
+  padding-bottom: 25px;
+}
+.interior .consultation-btn {
+  padding: 10px 0;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  margin: 20px auto 0;
+  display: block;
+  width: 240px;
+  text-align: center;
+  background: #f3601d;
+  color: #fff;
+  border: 1px solid #f3601d;
+  text-transform: uppercase;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+}
+.interior .banner-top {
+  text-align: center;
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/mobile/images-m/interior-designer/top-banner.jpg')
+    no-repeat;
+  background-size: cover;
+  color: #fff;
+  padding: 65px 0 50px;
+}
+.interior .banner-top .title {
+  text-align: center;
+  font-size: 1rem;
+  padding-bottom: 5px;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  border-bottom: 1px solid #fff;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+.interior .banner-top .heading {
+  font-family: 'robotobold', Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  line-height: 35px;
+}
+.interior .banner-top .pera {
+  font-size: 1rem;
+}
+.interior .banner-top .pera h1 {
+  display: inline-block;
+  font-size: 1rem;
+  font-weight: normal;
+}
+.interior .banner-top .pera strong {
+  font-weight: normal;
+  display: block;
+}
+.interior .banner-top .consultation-btn {
+  background: #fff;
+  color: #e57200;
+  border-color: #fff;
+}
+.interior .in .heading {
+  font-size: 1.125rem;
+  text-align: center;
+  padding: 20px 15px 15px;
+}
+.interior .in .heading p {
+  font-size: 0.875rem;
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  position: relative;
+}
+.interior .in .heading p:before {
+  width: 120px;
+  height: 1px;
+  content: '';
+  background: #a8a8a8;
+  margin: 8px auto;
+  display: block;
+}
+.interior .design-philosophy {
+  text-align: center;
+  padding-bottom: 35px;
+}
+.interior .philosophy-slide {
+  overflow: hidden;
+}
+.interior .philosophy-slide ul {
+  overflow: auto;
+  white-space: nowrap;
+  padding-bottom: 25px;
+  padding-left: 20px;
+  margin-bottom: -25px;
+}
+.interior .philosophy-slide ul li {
+  display: inline-block;
+  vertical-align: top;
+  width: 250px;
+  margin-right: 15px;
+}
+.interior .philosophy-slide ul li span {
+  display: block;
+  font-size: 0.9375rem;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  padding: 8px 0;
+  white-space: normal;
+}
+.interior .philosophy-slide ul li p {
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  text-overflow: ellipsis;
+  white-space: normal;
+}
+.interior .how-it-work {
+  background: #f8f8f8;
+  text-align: center;
+  padding-bottom: 30px;
+}
+.interior .how-it-slide {
+  overflow: hidden;
+  padding: 15px 0;
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+}
+.interior .how-it-slide ul {
+  overflow: auto;
+  white-space: nowrap;
+  padding-bottom: 30px;
+  margin-bottom: -30px;
+}
+.interior .how-it-slide ul li {
+  display: inline-block;
+  vertical-align: top;
+  width: 190px;
+  border-right: 1px solid #e5e5e5;
+}
+.interior .how-it-slide ul li img {
+  width: 50px;
+  height: 50px;
+}
+.interior .how-it-slide ul li span {
+  display: block;
+  font-size: 0.9375rem;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  padding: 15px 0 8px;
+  text-align: center;
+}
+.interior .how-it-slide ul li p {
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  text-overflow: ellipsis;
+  white-space: normal;
+  padding: 0 10px;
+}
+.interior .portfolio-glimpse {
+  text-align: center;
+  padding-bottom: 20px;
+}
+.interior .portfolio-glimpse .heading p {
+  height: auto;
+}
+.interior .portfolio-glimpse span {
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  padding: 15px 0 10px;
+  display: block;
+  font-size: 0.9375rem;
+}
+.interior .portfolio-glimpse p {
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  height: 75px;
+  overflow: auto;
+  padding: 0 5px;
+}
+.interior .slick-prev,
+.interior .slick-next {
+  z-index: 1;
+  top: 25%;
+  position: absolute;
+  background: rgba(111, 112, 107, 0.8);
+  width: 30px;
+  height: 45px;
+  -moz-border-radius: 0 3px 3px 0;
+  -webkit-border-radius: 0 3px 3px 0;
+  -khtml-border-radius: 0 3px 3px 0;
+  border-radius: 0 3px 3px 0;
+  font-size: 0;
+}
+.interior .slick-prev:before,
+.interior .slick-next:before {
+  border: solid #fff;
+  border-width: 0 3px 3px 0;
+  padding: 4px;
+  content: '';
+  position: inherit;
+  top: 16px;
+  left: 10px;
+}
+.interior .slick-prev {
+  left: 0;
+}
+.interior .slick-prev:before {
+  -webkit-transform: rotate(-220deg);
+  -moz-transform: rotate(-220deg);
+  -ms-transform: rotate(-220deg);
+  -o-transform: rotate(-220deg);
+  transform: rotate(-220deg);
+}
+.interior .slick-next {
+  -moz-border-radius: 3px 0 0 3px;
+  -webkit-border-radius: 3px 0 0 3px;
+  -khtml-border-radius: 3px 0 0 3px;
+  border-radius: 3px 0 0 3px;
+  right: 0;
+  left: initial;
+}
+.interior .slick-next:before {
+  -webkit-transform: rotate(-48deg);
+  -moz-transform: rotate(-48deg);
+  -ms-transform: rotate(-48deg);
+  -o-transform: rotate(-48deg);
+  transform: rotate(-48deg);
+}
+.interior .common-text {
+  margin: 20px 10px !important;
+}
+
+.category-filter {
+  width: 100%;
+  text-align: center;
+  background: #f3601d;
+  padding: 20px 0 15px;
+  overflow: hidden;
+}
+.category-filter .heading {
+  font-size: 0.9375rem;
+  padding: 0 10px 0;
+  color: #fff;
+  text-align: left;
+}
+.category-filter .more-beds {
+  white-space: nowrap;
+  overflow: scroll;
+  padding: 10px 0px 1.923rem 10px;
+  margin-bottom: -1.923rem;
+}
+.category-filter .more-beds li {
+  text-transform: uppercase;
+  border-radius: 3px;
+  display: inline-block;
+  margin: 0 5px 0 0;
+  padding: 6px 10px;
+  border: 1px solid #fff;
+}
+.category-filter .more-beds .active {
+  background: #fff;
+}
+.category-filter .more-beds li a {
+  color: #fff;
+  font-size: 0.75rem;
+  display: block;
+  padding: 2px 8px;
+}
+.category-filter .more-beds .active a {
+  color: #000;
+}
+.furniture-store {
+  padding: 30px 0;
+  background: #f5f5f5;
+}
+.furniture-store .heading {
+  text-align: center;
+  padding: 0 15px !important;
+}
+.furniture-store .all-store {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  margin-top: 20px;
+  background: #434343;
+  color: #fff;
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  padding: 5px 40px;
+  display: inline-block;
+}
+.store-slider {
+  margin-top: 30px;
+  display: none;
+}
+.store-slider li {
+  width: 305px;
+  background: #fff;
+  margin: 0 10px;
+  padding: 0 15px 20px;
+  position: relative;
+}
+.store-slider figure {
+  margin: 0 -15px 15px;
+}
+.store-slider figure:before {
+  padding-top: 55%;
+}
+.store-slider a {
+  color: #000;
+  display: block;
+}
+.store-slider span {
+  font-size: 1.125rem;
+  display: block;
+}
+.store-slider p {
+  margin: 10px 0;
+  height: 22px;
+  padding: 3px 10px;
+  border: 1px solid #e5e5e5;
+  display: inline-block;
+}
+.store-slider p a {
+  border: 1px solid #e5e5e5;
+  padding: 3px 10px;
+  display: inline-block;
+  font-size: 0.8125rem;
+}
+.store-slider p a:not(last-child) {
+  margin-right: 5px;
+}
+.store-slider p a:hover {
+  background: #f5f5f5;
+  -webkit-transition: all 0.3s;
+  -moz-transition: all 0.3s;
+  -o-transition: all 0.3s;
+  transition: all 0.3s;
+}
+.store-slider .btn-detail {
+  margin: 0px;
+  color: #f3601d;
+  border: 1px solid #f3601d;
+  padding: 3px 15px;
+  width: 104px;
+  display: block;
+  font-size: 0.8125rem;
+}
+.store-slider .setop {
+  position: absolute;
+  bottom: 42px;
+  left: 15px;
+  padding: 0px;
+  border: none;
+  background: #fff;
+}
+.across-line {
+  text-align: center;
+  font-size: 1.0625rem;
+  margin-top: 20px;
+}
+.accordion_example1 .accordion_in .acc_head {
+  position: relative;
+  background: #fff;
+  padding: 8px 10px 8px 50px;
+  font-size: 14px;
+  color: #000;
+  display: block;
+  cursor: pointer;
+  border: 1px solid #eeecec;
+  border-bottom: none;
+}
+.accordion_example1 .accordion_in .acc_icon_expand {
+  width: 22px;
+  height: 22px;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  background: none;
+  border: 1px solid #a89f9a;
+  line-height: normal;
+  left: 10px;
+  top: 9px;
+  position: absolute;
+}
+.accordion_example1 .accordion_in .acc_icon_expand:before {
+  content: '+';
+  color: #000;
+  position: absolute;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 20px;
+  top: -3px;
+  line-height: 26px;
+  font-size: 14px;
+}
+.accordion_example1 .accordion_in .acc_content {
+  border: 0;
+  line-height: 22px;
+  padding: 0 10px 10px 50px;
+  display: none;
+  background: none;
+}
+.accordion_example1 .accordion_in ul {
+  list-style: disc;
+  padding: 5px 0;
+}
+.accordion_example1 .acc_active > .acc_head .acc_icon_expand {
+  background: #e9833a;
+  border: none;
+  color: #fff;
+}
+.accordion_example1 .acc_active > .acc_head .acc_icon_expand:before {
+  color: #fff;
+  content: '-';
+}
+.svg-crockery-units,
+.svg-entertainment-units,
+.svg-false-ceilings,
+.svg-kitchen,
+.svg-lamp,
+.svg-loose-furniture,
+.svg-paintings,
+.svg-product,
+.svg-study-tables,
+.svg-wardrobe {
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/mobile/images-m/interior-designer/sprite.view-563a8c3a.svg')
+    no-repeat;
+}
+.svg-crockery-units {
+  background-position: 66.66666666666667% 0;
+}
+.svg-crockery-units-dims {
+  width: 70px;
+  height: 70px;
+}
+.svg-entertainment-units {
+  background-position: 0 0;
+}
+.svg-entertainment-units-dims {
+  width: 70px;
+  height: 73.05px;
+}
+.svg-false-ceilings {
+  background-position: 0 50.937870441391816%;
+}
+.svg-false-ceilings-dims {
+  width: 70px;
+  height: 58.59px;
+}
+.svg-kitchen {
+  background-position: 0 99.72727272727272%;
+}
+.svg-kitchen-dims {
+  width: 70px;
+  height: 70px;
+}
+.svg-lamp {
+  background-position: 33.333333333333336% 99.72727272727272%;
+}
+.svg-lamp-dims {
+  width: 70px;
+  height: 70px;
+}
+.svg-loose-furniture {
+  background-position: 66.66666666666667% 99.72727272727272%;
+}
+.svg-loose-furniture-dims {
+  width: 70px;
+  height: 70px;
+}
+.svg-paintings {
+  background-position: 100% 0;
+}
+.svg-paintings-dims {
+  width: 70px;
+  height: 60.35px;
+}
+.svg-product {
+  background-position: 100% 45.71969696969697%;
+}
+.svg-product-dims {
+  width: 70px;
+  height: 70px;
+}
+.svg-study-tables {
+  background-position: 100% 98.75%;
+}
+.svg-study-tables-dims {
+  width: 70px;
+  height: 70px;
+}
+.svg-wardrobe {
+  background-position: 33.333333333333336% 0;
+}
+.svg-wardrobe-dims {
+  width: 70px;
+  height: 72.42px;
+}
+.slick-slider {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -ms-touch-action: pan-y;
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+}
+.slick-list {
+  position: relative;
+  overflow: hidden;
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+.slick-list:focus {
+  outline: none;
+}
+.slick-list.dragging {
+  cursor: pointer;
+  cursor: hand;
+}
+.slick-slider .slick-track,
+.slick-slider .slick-list {
+  -webkit-transform: translate3d(0, 0, 0);
+  -moz-transform: translate3d(0, 0, 0);
+  -ms-transform: translate3d(0, 0, 0);
+  -o-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
+}
+.slick-track {
+  position: relative;
+  left: 0;
+  top: 0;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.slick-track:before,
+.slick-track:after {
+  content: '';
+  display: table;
+}
+.slick-track:after {
+  clear: both;
+}
+.slick-loading .slick-track {
+  visibility: hidden;
+}
+.slick-slide {
+  float: left;
+  height: 100%;
+  min-height: 1px;
+  display: none;
+}
+[dir='rtl'] .slick-slide {
+  float: right;
+}
+.slick-slide img {
+  display: block;
+}
+.slick-slide.slick-loading img {
+  display: none;
+}
+.slick-slide.dragging img {
+  pointer-events: none;
+}
+.slick-initialized .slick-slide {
+  display: block;
+}
+.slick-loading .slick-slide {
+  visibility: hidden;
+}
+.slick-vertical .slick-slide {
+  display: block;
+  height: auto;
+  border: 1px solid transparent;
+}
+.slick-arrow.slick-hidden {
+  display: none;
+}
+/*# sourceMappingURL=interior-designer.css.map */

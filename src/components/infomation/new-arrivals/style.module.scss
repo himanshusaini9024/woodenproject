@@ -1,0 +1,96 @@
+.arrivalsection {
+    padding: 30px 0px 20px;
+    background-color: #f9f6ff;
+
+    .arrivalheading {
+        margin-bottom: 20px;
+        text-align: center;
+
+        .title {
+            font-size: 28px;
+            line-height: 32px;
+            color: #333333;
+            letter-spacing: 0.01em;
+            font-family: 'pangrammedium';
+        }
+
+        .sub-title {
+            font-size: 14px;
+            line-height: 20px;
+            font-family: 'pangramregular';
+            color: #646464;
+            letter-spacing: 0.02em;
+        }
+
+    }
+
+    .arrivalcard {
+        display: block;
+        margin-bottom: 20px;
+
+        .product-name {
+            font-size: 15px;
+            line-height: 21px;
+            color: #333333;
+            letter-spacing: 0.02em;
+            margin: 0 0 3px;
+            font-family: "pangramregular";
+        }
+
+        .prices {
+            font-family: "pangrammedium";
+            font-size: 15px;
+            line-height: 18px;
+            color: #333333;
+            letter-spacing: 0.02em;
+            margin: 0px 0px 6px;
+
+            .offPrice {
+                font-family: "pangramregular";
+                color: #646464;
+                font-size: 14px;
+                margin: 0 4px;
+            }
+            .discountoff {
+                color: #4CAF4F;
+                display: inline-block;
+                font-size: 14px;
+                font-family: "pangramregular";
+            }
+        }
+
+        figure {
+            overflow: hidden;
+            margin-bottom: 4px;
+            position: relative;
+
+            &::before {
+                content: '';
+                padding-top: 86%;
+                display: block;
+            }
+
+            img {
+                position: absolute;
+                top: 0;
+                right: 0;
+                left: 0;
+                width: auto;
+                height: auto;
+                transition: 0.3s all ease-in-out;
+                transform: scale(1);
+            }
+        }
+
+        &:hover {
+            img {
+                transform: scale(1.04);
+            }
+
+
+            p {
+                color: #e57200;
+            }
+        }
+    }
+}

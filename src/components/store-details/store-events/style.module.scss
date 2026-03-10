@@ -1,0 +1,233 @@
+// cust-banner
+.store-event-section {
+    background-color: #F5F5F5;
+    padding: 30px 0 50px;
+
+    .svcs-store-btn {
+        display: flex;
+        justify-content: center;
+        margin-top: 5px;
+
+
+    }
+
+    .heading {
+        text-align: center;
+        margin-bottom: 30px;
+
+        h2 {
+            font-size: 1.875rem;
+            line-height: 35px;
+            font-family: "Abhay-Libre Bold";
+            letter-spacing: .02em;
+            color: #333;
+            font-weight: normal;
+            margin: 0px;
+        }
+
+        p {
+            font-size: .9375rem;
+            line-height: 20px;
+            color: #646464;
+            font-weight: normal;
+            text-align: center;
+            letter-spacing: .01em;
+            font-family: "pangramregular";
+            margin: 0px;
+        }
+    }
+
+    .store-event-title {
+        font-size: 16px;
+        line-height: 20px;
+        color: #646464;
+        font-weight: normal;
+        text-align: center;
+        letter-spacing: .01em;
+        font-family: "pangramregular";
+        margin: 17px 0px 7px;
+        padding-top: 18px;
+        position: relative;
+
+        &:after {
+            background-color: #E7E7E7;
+            content: '';
+            position: absolute;
+            width: 172px;
+            height: 1px;
+            left: 0px;
+            right: 0px;
+            top: 0px;
+            margin: auto;
+        }
+    }
+
+    .store-event-card {
+        margin-bottom: 30px;
+
+        .store-event-card-top {
+            overflow: hidden;
+            height: 296px;
+            border-radius: 3px;
+
+            img {
+                width: 100%;
+                height: auto;
+                transition: all .3s ease;
+                border-radius: 3px;
+
+            }
+        }
+
+        .store-event-card-middle {
+            padding: 10px 0px 0px;
+
+            p {
+                color: #646464;
+                font-size: 14px;
+                line-height: 20px;
+                font-family: "pangrammedium";
+                font-weight: normal;
+                letter-spacing: .01em;
+                margin: 0px;
+                display: flex;
+                align-items: center;
+
+                img {
+                    width: 23px;
+                    height: 23px;
+                    margin-right: 3px;
+                }
+            }
+
+            h4 {
+                color: #333;
+                font-size: 17px;
+                line-height: 22px;
+                font-family: "pangrammedium";
+                font-weight: normal;
+                letter-spacing: .0em;
+                margin: 0px 0px 4px;
+            }
+
+        }
+
+        &:hover {
+            .store-event-card-top {
+                img {
+                    transform: scale(1.04);
+                    transition: .3s all ease-in-out;
+
+                }
+            }
+        }
+
+
+    }
+}
+
+@media(max-width:1200px) {
+    .store-event-section {
+        .store-event-card {
+            .store-event-card-top {
+                height: 215px;
+            }
+        }
+    }
+}
+
+@media(max-width:991px) {
+    .store-event-section {
+        .store-event-card {
+            .store-event-card-top {
+                height: 172px;
+            }
+
+            .store-event-card-middle {
+                h4 {
+                    font-size: 16px;
+                    line-height: 20px;
+                }
+
+                p {
+                    font-size: 12px;
+                    line-height: 20px;
+                }
+            }
+        }
+    }
+}
+
+@media(max-width:767px) {
+    .store-event-section {
+        padding: 25px 0 20px;
+        border-top: 1px solid #e5e5e5;
+
+        .svcs-store-btn {
+            position: fixed;
+            left: 0px;
+            right: 0px;
+            bottom: 0px;
+            background-color: #fff;
+            padding: 6px 15px;
+            box-shadow: 0 13px 9px 12px rgba(0, 0, 0, .5);
+
+            a {
+                width: 100%;
+            }
+        }
+
+        .heading {
+            margin-bottom: 20px;
+
+            h2 {
+                font-size: 1.125rem;
+                line-height: 22px;
+                letter-spacing: .0em;
+                margin: 0px 0px 5px;
+            }
+
+            p {
+                font-size: .8125rem;
+                line-height: 16px;
+                color: #646464;
+            }
+        }
+
+        .store-event-card {
+            margin-bottom: 0px;
+            padding: 20px 10px 0;
+            border-right: 1px solid #f5f5f5;
+            border-bottom: 1px solid #f5f5f5;
+            height: 100%;
+
+            &:nth-child(even) {
+                border-right: 0;
+            }
+
+            .store-event-card-top {
+                img {
+                    height: auto;
+                    border-radius: 4px;
+                }
+            }
+
+            .store-event-card-middle {
+                padding: 10px 0px;
+
+                p {
+                    color: #646464;
+                    font-size: 14px;
+                    line-height: 18px;
+                    letter-spacing: .02em;
+
+                    span {
+                        display: block;
+                    }
+                }
+
+            }
+
+        }
+    }
+}

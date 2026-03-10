@@ -1,0 +1,47 @@
+.emi-plan-options-modal{
+    display: flex;
+    border-top: 1px solid #ededed;
+    .emi-plan-left{
+        margin-right: 0px;
+        width: 23%;
+        border-right: 1px solid #ededed;
+        overflow: auto;
+        height: 382px;
+        &::-webkit-scrollbar {
+            width: 0px;
+            height: 0px;
+          }
+          
+          /* Track */
+          &::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+          }
+           
+          /* Handle */
+          &::-webkit-scrollbar-thumb {
+            background: #dddddd; 
+          }
+    }
+    .emi-plan-right{
+        margin-right: 0px;
+        width: 78%;
+        border-right: 1px solid #ededed;
+        height: 383px;
+        overflow: auto;
+        &::-webkit-scrollbar {
+          width: 0px;
+          height: 0px;
+        }
+        
+        /* Track */
+        &::-webkit-scrollbar-track {
+          background: #f1f1f1; 
+        }
+         
+        /* Handle */
+        &::-webkit-scrollbar-thumb {
+          background: #dddddd; 
+        }
+        
+    }
+}

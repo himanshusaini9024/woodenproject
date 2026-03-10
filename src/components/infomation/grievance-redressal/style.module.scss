@@ -1,0 +1,29 @@
+.breadcrumb {
+  background-color: #f6f6f6;
+  ul {
+    padding: 0px 4px;
+    li {
+      &.active {
+        a {
+          color: #acacac;
+        }
+      }
+    }
+  }
+  div {
+    background-color: #f6f6f6;
+  }
+}
+@media (max-width: 1280px) {
+  .breadcrumb {
+    padding: 0px 36px;
+  }
+}
+@media (max-width: 767px) {
+  .breadcrumb {
+    padding: 0px 0px;
+    ul {
+      padding: 0px 0px;
+    }
+  }
+}

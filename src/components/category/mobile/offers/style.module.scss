@@ -1,0 +1,15 @@
+.offers-section {
+    margin: 10px 0px 0px;
+
+    .offers-card {
+        display: block;
+        overflow: hidden;
+
+        .offers-img {
+            img {
+                width: 100%;
+                height: auto;
+            }
+        }
+    }
+}

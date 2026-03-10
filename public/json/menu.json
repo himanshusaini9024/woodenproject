@@ -1,0 +1,2101 @@
+[
+  {
+    "category": "Sofas",
+    "url": "/sofas",
+    "image": {
+      "url": "/fabric-sofas",
+      "src": "/images/mega-menu/sofa.jpg",
+      "alt": "Sofa Furniture"
+    },
+    "subcategories": [
+      [
+        {
+          "subcategory": "Sofa",
+          "url": "/sofas",
+          "items": [
+            {
+              "name": "All Sofas",
+              "url": "/sofa-sets"
+            },
+            {
+              "name": "Fabric Sofas",
+              "url": "/fabric-sofas"
+            },
+            {
+              "name": "Wooden Sofas",
+              "url": "/wooden-sofa"
+            },
+            {
+              "name": "3 Seater Sofas",
+              "url": "/three-seater-sofas"
+            },
+            {
+              "name": "2 Seater Sofas",
+              "url": "/two-seater-sofas"
+            },
+            {
+              "name": "1 Seater Sofas",
+              "url": "/one-seater-sofas"
+            },
+            {
+              "name": "3+1+1 Sofa Sets",
+              "url": "/3-1-1-sofa-set"
+            },
+            {
+              "name": "Sofa Cum Beds",
+              "url": "/sofa-cum-beds"
+            },
+            {
+              "name": "L Shaped Sofas",
+              "url": "/l-shaped-sofas"
+            },
+            {
+              "name": "Chaise Loungers",
+              "url": "/chaise-lounges"
+            },
+            {
+              "name": "Outdoor Sofas",
+              "url": "/outdoor-sofas"
+            },
+            {
+              "name": "Diwans",
+              "url": "/divan-beds"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Sofa Cum Bed",
+          "url": "/sofa-cum-beds",
+          "items": [
+            {
+              "name": "All Sofa Cum Beds",
+              "url": "/sofa-cum-beds"
+            },
+            {
+              "name": "Wooden Sofa Cum Beds",
+              "url": "/wooden-sofa-cum-beds"
+            },
+            {
+              "name": "Fabric Sofa Cum Beds",
+              "url": "/fabric-sofa-cum-beds"
+            }
+          ]
+        },
+        {
+          "subcategory": "Recliners",
+          "url": "/recliners",
+          "items": [
+            {
+              "name": "All Recliners",
+              "url": "/recliners"
+            },
+            {
+              "name": "1 Seater Recliners",
+              "url": "/1-seater-recliners"
+            },
+            {
+              "name": "2 Seater Recliners",
+              "url": "/2-seater-recliners"
+            },
+            {
+              "name": "3 Seater Recliners",
+              "url": "/3-seater-recliners"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Seating",
+          "url": "/chairs",
+          "items": [
+            {
+              "name": "Lounge Chairs",
+              "url": "/lounge-chairs"
+            },
+            {
+              "name": "Accent Chairs",
+              "url": "/accent-chairs"
+            },
+            {
+              "name": "Arm Chair",
+              "url": "/arm-chairs"
+            },
+            {
+              "name": "Wingback Chairs",
+              "url": "/wing-chairs"
+            },
+            {
+              "name": "Massage Chair",
+              "url": "/massage-chair"
+            },
+            {
+              "name": "Bean Bags",
+              "url": "/bean-bags"
+            },
+            {
+              "name": "Loveseats",
+              "url": "/loveseats"
+            },
+            {
+              "name": "Benches",
+              "url": "/benches"
+            },
+            {
+              "name": "Ottomans",
+              "url": "/ottomans"
+            },
+            {
+              "name": "Stools",
+              "url": "/stools"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "category": "Living",
+    "url": "/living-room-furniture",
+    "image": {
+      "url": "/living-room-furniture",
+      "src": "/images/mega-menu/living-menu.jpg",
+      "alt": "Living Room Furniture"
+    },
+    "subcategories": [
+      [
+        {
+          "subcategory": "All Sofas",
+          "url": "/sofas",
+          "items": [
+            {
+              "name": "Fabric Sofas",
+              "url": "/fabric-sofas"
+            },
+            {
+              "name": "Wooden Sofas",
+              "url": "/wooden-sofa"
+            },
+            {
+              "name": "3 Seater Sofas",
+              "url": "/three-seater-sofas"
+            },
+            {
+              "name": "2 Seater Sofas",
+              "url": "/two-seater-sofas"
+            },
+            {
+              "name": "1 Seater Sofas",
+              "url": "/one-seater-sofas"
+            },
+            {
+              "name": "Sofa Sets",
+              "url": "/sofa-sets"
+            },
+            {
+              "name": "L Shaped Sofas",
+              "url": "/l-shaped-sofas"
+            },
+            {
+              "name": "Chaise Loungers",
+              "url": "/chaise-lounges"
+            },
+            {
+              "name": "Diwans",
+              "url": "/divan-beds"
+            }
+          ]
+        },
+        {
+          "subcategory": "Sofa Cum Beds",
+          "url": "/sofa-cum-beds",
+          "items": [
+            {
+              "name": "All Sofa Cum Beds",
+              "url": "/sofa-cum-beds"
+            },
+            {
+              "name": "Wooden Sofa Cum Beds",
+              "url": "/wooden-sofa-cum-beds"
+            },
+            {
+              "name": "Fabric Sofa Cum Beds",
+              "url": "/fabric-sofa-cum-beds"
+            }
+          ]
+        },
+        {
+          "subcategory": "Recliners",
+          "url": "/recliners",
+          "items": [
+            {
+              "name": "All Recliners",
+              "url": "/recliners"
+            },
+            {
+              "name": "1 Seater Recliners",
+              "url": "/1-seater-recliners"
+            },
+            {
+              "name": "2 Seater Recliners",
+              "url": "/2-seater-recliners"
+            },
+            {
+              "name": "3 Seater Recliners",
+              "url": "/3-seater-recliners"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Chairs",
+          "url": "/chairs",
+          "items": [
+            {
+              "name": "All Chairs",
+              "url": "/all-chairs"
+            },
+            {
+              "name": "Lounge Chairs",
+              "url": "/lounge-chairs"
+            },
+            {
+              "name": "Arm Chairs",
+              "url": "/arm-chairs"
+            },
+            {
+              "name": "Wing Chairs",
+              "url": "/wing-chairs"
+            },
+            {
+              "name": "Swing Chair",
+              "url": "/swing-chairs"
+            },
+            {
+              "name": "Rocking Chairs",
+              "url": "/rocking-chairs"
+            },
+            {
+              "name": "Massage Chair",
+              "url": "/massage-chair"
+            },
+            {
+              "name": "Metal Chairs",
+              "url": "/metal-chairs"
+            }
+          ]
+        },
+        {
+          "subcategory": "Seating",
+          "url": "/chairs",
+          "items": [
+            {
+              "name": "Stools",
+              "url": "/stools"
+            },
+            {
+              "name": "Benches",
+              "url": "/benches"
+            },
+            {
+              "name": "Loveseats",
+              "url": "/loveseats"
+            },
+            {
+              "name": "Bean Bags",
+              "url": "/bean-bags"
+            },
+            {
+              "name": "Ottomans & Pouffes",
+              "url": "/ottomans"
+            }
+          ]
+        },
+        {
+          "subcategory": "Room Dividers",
+          "url": "/room-dividers",
+          "items": []
+        }
+      ],
+      [
+        {
+          "subcategory": "Tables",
+          "url": "/tables",
+          "items": [
+            {
+              "name": "All Tables",
+              "url": "/tables"
+            },
+            {
+              "name": "Coffee Tables",
+              "url": "/coffee-tables"
+            },
+            {
+              "name": "Coffee Table Sets",
+              "url": "/coffee-table-sets"
+            },
+            {
+              "name": "Side Tables",
+              "url": "/side-tables"
+            },
+            {
+              "name": "Nesting Tables",
+              "url": "/nest-of-tables"
+            },
+            {
+              "name": "Console Table",
+              "url": "/console-tables"
+            },
+            {
+              "name": "Laptop Tables",
+              "url": "/laptop-tables"
+            }
+          ]
+        },
+        {
+          "subcategory": "TV Units",
+          "url": "/tv-units",
+          "items": [
+            {
+              "name": "All TV Units",
+              "url": "/tv-units"
+            },
+            {
+              "name": "Solid Wood TV Units",
+              "url": "/solid-wood-tv-units"
+            },
+            {
+              "name": "Engineered Wood TV Units",
+              "url": "/modular-tv-units"
+            }
+          ]
+        },
+        {
+          "subcategory": "Home Temples",
+          "url": "/home-temple",
+          "items": []
+        }
+      ],
+      [
+        {
+          "subcategory": "Living Storage",
+          "url": "/storage-furniture",
+          "items": [
+            {
+              "name": "Bookshelves",
+              "url": "/bookshelves"
+            },
+            {
+              "name": "Chest of Drawers",
+              "url": "/chest-of-drawers"
+            },
+            {
+              "name": "Cabinet & Sideboards",
+              "url": "/cabinet-sideboards"
+            },
+            {
+              "name": "Display Units",
+              "url": "/display-units"
+            },
+            {
+              "name": "Wall Shelves",
+              "url": "/wall-shelves"
+            },
+            {
+              "name": "Home Temples",
+              "url": "/home-temple"
+            },
+            {
+              "name": "Shoe Racks",
+              "url": "/shoe-racks"
+            }
+          ]
+        },
+        {
+          "subcategory": "Furnishing",
+          "url": "/home-furnishing",
+          "items": [
+            {
+              "name": "Sofa Covers",
+              "url": "/sofa-covers"
+            },
+            {
+              "name": "Cushion Covers",
+              "url": "/cushion-covers"
+            },
+            {
+              "name": "Cushion Fillers",
+              "url": "/cushion-fillers"
+            },
+            {
+              "name": "Rugs And Carpets",
+              "url": "/rugs-and-carpets"
+            },
+            {
+              "name": "Table Runners",
+              "url": "/table-runner"
+            },
+            {
+              "name": "Floor Runners",
+              "url": "/runners"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "category": "Bedroom",
+    "url": "/bedroom-furniture",
+    "subcategories": [
+      [
+        {
+          "subcategory": "Beds",
+          "url": "/beds",
+          "items": [
+            {
+              "name": "All Beds",
+              "url": "/all-beds"
+            },
+            {
+              "name": "Solid Wood Beds",
+              "url": "/solid-wood-beds"
+            },
+            {
+              "name": "Engineered Wood Beds",
+              "url": "/engineered-wood-beds"
+            },
+            {
+              "name": "Upholstered Beds",
+              "url": "/upholstered-beds"
+            },
+            {
+              "name": "Hydraulic Storage Beds",
+              "url": "/hydraulic-storage-beds"
+            },
+            {
+              "name": "Poster Beds",
+              "url": "/poster-beds"
+            },
+            {
+              "name": "Kids Beds",
+              "url": "/kids-beds"
+            },
+            {
+              "name": "Metal Beds",
+              "url": "/metal-beds"
+            }
+          ]
+        },
+        {
+          "subcategory": "Bed With Mattress",
+          "new": "New",
+          "url": "/bed-with-mattress",
+          "items": []
+        }
+      ],
+      [
+        {
+          "subcategory": "By Size",
+          "url": "#",
+          "items": [
+            {
+              "name": "King Size Beds",
+              "url": "/king-size-beds"
+            },
+            {
+              "name": "Queen Size Beds",
+              "url": "/queen-size-beds"
+            },
+            {
+              "name": "Double Beds",
+              "url": "/double-beds"
+            },
+            {
+              "name": "Single Beds",
+              "url": "/single-beds"
+            }
+          ]
+        },
+        {
+          "subcategory": "Sofa Cum Beds",
+          "url": "/sofa-cum-beds",
+          "items": [
+            {
+              "name": "Wooden Sofa Cum Beds",
+              "url": "/wooden-sofa-cum-beds"
+            },
+            {
+              "name": "Fabric Sofa Cum Beds",
+              "url": "/fabric-sofa-cum-beds"
+            },
+            {
+              "name": "L Shaped Sofa Cum Beds",
+              "url": "/l-shape-sofa-cum-bed"
+            },
+            {
+              "name": "Single Sofa Cum Beds",
+              "url": "/single-sofa-bed"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Wardrobes",
+          "url": "/wardrobes",
+          "items": [
+            {
+              "name": "All Wardrobe",
+              "url": "/wardrobes"
+            },
+            {
+              "name": "Solid Wood Wardrobes",
+              "url": "/solid-wood-wardrobes"
+            },
+            {
+              "name": "Engineered Wood Wardrobes",
+              "url": "/modular-wardrobes"
+            },
+            {
+              "name": "1 Door Wardrobes",
+              "url": "/single-door-wardrobe"
+            },
+            {
+              "name": "2 Door Wardrobes",
+              "url": "/2-door-wardrobe"
+            },
+            {
+              "name": "3 Door Wardrobes",
+              "url": "/3-door-wardrobe"
+            },
+            {
+              "name": "4+ Door Wardrobes",
+              "url": "/4-door-wardrobe"
+            },
+            {
+              "name": "Sliding Door",
+              "url": "/sliding-door-wardrobes"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Bedroom Tables",
+          "url": "/bedside-tables",
+          "items": [
+            {
+              "name": "Bedside Tables",
+              "url": "/bedside-tables"
+            },
+            {
+              "name": "Dressing Tables",
+              "url": "/dressing-tables"
+            },
+            {
+              "name": "Breakfast Tables",
+              "url": "/breakfast-tables"
+            },
+            {
+              "name": "Trunk & Blanket Box",
+              "url": "/trunk-blanket-boxes"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Mattresses & Pillows",
+          "url": "/mattress-online",
+          "items": [
+            {
+              "name": "All Mattress",
+              "url": "/mattress-online"
+            },
+            {
+              "name": "King Size Mattress",
+              "url": "/king-size-mattress"
+            },
+            {
+              "name": "Queen Size Mattress",
+              "url": "/queen-size-mattress"
+            },
+            {
+              "name": "Double Bed Mattress",
+              "url": "/double-bed-mattress"
+            },
+            {
+              "name": "Single Bed Mattress",
+              "url": "/single-bed-mattress"
+            },
+            {
+              "name": "Mattress Protectors",
+              "url": "/mattress-protectors"
+            },
+            {
+              "name": "Mattress Toppers",
+              "url": "/mattress-toppers"
+            },
+            {
+              "name": "Pillows",
+              "url": "/pillow"
+            }
+          ]
+        },
+        {
+          "subcategory": "Bedding Essentials",
+          "url": "/bed-linen",
+          "items": [
+            {
+              "name": "Bedsheets",
+              "url": "/bed-sheets"
+            },
+            {
+              "name": "Quilts and Comforters",
+              "url": "/quilts"
+            },
+            {
+              "name": "Pillow Covers",
+              "url": "/pillow-covers"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Bundles & Combos",
+          "url": "/bed-with-mattress",
+          "items": [
+            {
+              "name": "King Size Bed + Mattress",
+              "url": "/bed-with-mattress"
+            },
+            {
+              "name": "Queen Size Bed + Mattress",
+              "url": "/bed-with-mattress"
+            },
+            {
+              "name": "Single Size Bed + Mattress",
+              "url": "/bed-with-mattress"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "category": "Mattress",
+    "url": "/penguin-mattress",
+    "image": {
+      "url": "/penguin-mattress",
+      "src": "/images/mega-menu/mattress-banner.jpg",
+      "alt": "Mattress"
+    },
+    "subcategories": [
+      [
+        {
+          "subcategory": "Mattress By Size",
+          "url": "/mattress-online",
+          "items": [
+            {
+              "name": "All Mattresses",
+              "url": "/mattress-online"
+            },
+            {
+              "name": "King Size Mattress",
+              "url": "/king-size-mattress"
+            },
+            {
+              "name": "Queen Size Mattress",
+              "url": "/queen-size-mattress"
+            },
+            {
+              "name": "Single Bed Mattress",
+              "url": "/single-bed-mattress"
+            },
+            {
+              "name": "Double Bed Mattress",
+              "url": "/double-bed-mattress"
+            },
+            {
+              "name": "Baby Mattress",
+              "url": "/baby-mattress"
+            }
+          ]
+        },
+        {
+          "subcategory": "Penguin Sleep Series",
+          "url": "/penguin-mattress",
+          "items": [
+            {
+              "name": "Ortho Zen Mattress",
+              "url": "/ortho-zen-mattress"
+            },
+            {
+              "name": "Dream Lux Mattress",
+              "url": "/dream-lux-mattress"
+            },
+            {
+              "name": "Bamboo Bliss Mattress",
+              "url": "/bamboo-bliss-mattress"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Mattress By Material",
+          "url": "/mattress-and-bedding",
+          "items": [
+            {
+              "name": "Memory Foam Mattress",
+              "url": "/memory-foam-mattress"
+            },
+            {
+              "name": "Foam Mattress",
+              "url": "/foam-mattress"
+            },
+            {
+              "name": "Latex Mattress",
+              "url": "/latex-mattress"
+            },
+            {
+              "name": "Cool Gel Mattress",
+              "url": "/cool-gel-memory-foam-mattress"
+            }
+          ]
+        },
+        {
+          "subcategory": "Mattress By Need",
+          "url": "/mattress-and-bedding",
+          "items": [
+            {
+              "name": "Orthopedic Support",
+              "url": "/orthopedic-mattress"
+            },
+            {
+              "name": "Natural Living",
+              "url": "/bamboo-bliss-mattress"
+            },
+            {
+              "name": "Hybrid Comfort",
+              "url": "/dream-lux-mattress"
+            },
+            {
+              "name": "Compact Living",
+              "url": "/foldable-mattresses"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Pillow By Material",
+          "url": "/pillow",
+          "items": [
+            {
+              "name": "All Pillows",
+              "url": "/pillow"
+            },
+            {
+              "name": "Memory Foam Pillow",
+              "url": "/memory-foam-pillows"
+            },
+            {
+              "name": "Latex Pillow",
+              "url": "/latex-pillow"
+            },
+            {
+              "name": "Fiber Pillow",
+              "url": "/fiber-pillow"
+            }
+          ]
+        },
+        {
+          "subcategory": "Pillow By Need",
+          "url": "/pillow",
+          "items": [
+            {
+              "name": "Cervical Pillow",
+              "url": "/cervical-pillows"
+            },
+            {
+              "name": "Travel Pillow",
+              "url": "/travel-pillows"
+            },
+            {
+              "name": "Wedge Pillow",
+              "url": "/wedge-pillow"
+            },
+            {
+              "name": "Cuddle Pillow",
+              "url": "/cuddle-pillow"
+            },
+            {
+              "name": "Body Pillow",
+              "url": "/body-pillow"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Mattress Accessories",
+          "url": "/mattress-and-bedding",
+          "items": [
+            {
+              "name": "Mattress Toppers",
+              "url": "/mattress-toppers"
+            },
+            {
+              "name": "Mattress Protectors",
+              "url": "/mattress-protectors"
+            }
+          ]
+        },
+        {
+          "subcategory": "Bundles & Sets",
+          "url": "",
+          "items": [
+            {
+              "name": "Mattress & Bed Set",
+              "url": "/bed-with-mattress"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "category": "Dining",
+    "url": "/dining-room-furniture",
+    "subcategories": [
+      [
+        {
+          "subcategory": "Dining Room Furniture",
+          "url": "/dining-room-furniture",
+          "items": []
+        },
+        {
+          "subcategory": "Dining Sets",
+          "url": "/dining-table-sets",
+          "items": [
+            {
+              "name": "All Dining Table Sets",
+              "url": "/dining-table-sets"
+            },
+            {
+              "name": "6 Seater Dining Sets",
+              "url": "/6-seater-dining-table-sets"
+            },
+            {
+              "name": "4 Seater Dining Sets",
+              "url": "/4-seater-dining-table-sets"
+            },
+            {
+              "name": "2 Seater Dining Sets",
+              "url": "/2-seater-dining-table-sets"
+            },
+            {
+              "name": "8 Seater Dining Sets",
+              "url": "/8-seater-dining-table-sets"
+            },
+            {
+              "name": "Folding/Extendable Dining Sets",
+              "url": "/folding-dining-table-sets"
+            }
+          ]
+        },
+        {
+          "subcategory": "By Material",
+          "url": "/#",
+          "items": [
+            {
+              "name": "Wooden Dining Sets",
+              "url": "/wooden-dining-table-set"
+            },
+            {
+              "name": "Marble Dining Sets",
+              "url": "/marble-dining-table-sets"
+            },
+            {
+              "name": "Metal Dining Sets",
+              "url": "/metal-dining-table-set"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Dining Chairs",
+          "url": "/dining-chairs",
+          "items": [
+            {
+              "name": "All Dining Chairs",
+              "url": "/dining-chairs"
+            },
+            {
+              "name": "Wooden Dining Chairs",
+              "url": "/wooden-dining-chairs"
+            },
+            {
+              "name": "Fabric Dining Chairs",
+              "url": "/fabric-dining-chairs"
+            },
+            {
+              "name": "Dining Benches",
+              "url": "/benches"
+            }
+          ]
+        },
+        {
+          "subcategory": "Dining Tables",
+          "url": "/dining-tables",
+          "items": []
+        },
+        {
+          "subcategory": "Covers",
+          "url": "#",
+          "items": [
+            {
+              "name": "Chair Covers",
+              "url": "/chair-covers"
+            },
+            {
+              "name": "Chair Pads",
+              "url": "/chair-cushions"
+            },
+            {
+              "name": "Table Covers",
+              "url": "/table-cloth"
+            },
+            {
+              "name": "Table Mats",
+              "url": "/table-mats"
+            },
+            {
+              "name": "Table Runners",
+              "url": "/table-runner"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Kitchen Storage & Organisers",
+          "url": "/kitchen-furniture",
+          "items": [
+            {
+              "name": "All Kitchen Storage",
+              "url": "/kitchen-furniture"
+            },
+            {
+              "name": "Cabinets & Sideboards",
+              "url": "/cabinet-sideboards"
+            },
+            {
+              "name": "Chest of Drawers",
+              "url": "/chest-of-drawers"
+            },
+            {
+              "name": "Kitchen Cabinets",
+              "url": "/kitchen-cabinets"
+            },
+            {
+              "name": "Kitchen Racks",
+              "url": "/kitchen-racks"
+            },
+            {
+              "name": "Microwave Stands",
+              "url": "/microwave-stand"
+            },
+            {
+              "name": "Kitchen Trolleys",
+              "url": "/kitchen-trolley"
+            }
+          ]
+        },
+        {
+          "subcategory": "Serveware",
+          "url": "/serveware",
+          "items": [
+            {
+              "name": "Serving Trays",
+              "url": "/serving-trays"
+            },
+            {
+              "name": "Cake Stands",
+              "url": "/cake-stand"
+            },
+            {
+              "name": "Platters",
+              "url": "/platters"
+            },
+            {
+              "name": "Cutlery Holders",
+              "url": "/cutlery-holders"
+            },
+            {
+              "name": "Tissue Box",
+              "url": "/tissue-box"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Bar Furniture",
+          "url": "/bar-furniture",
+          "items": [
+            {
+              "name": "Bar Cabinets",
+              "url": "/bar-cabinets"
+            },
+            {
+              "name": "Wine Trolleys",
+              "url": "/bar-trolleys"
+            },
+            {
+              "name": "Bar Table Sets",
+              "url": "/bar-sets"
+            },
+            {
+              "name": "Bar Essentials",
+              "url": "/bar-essentials"
+            }
+          ]
+        },
+        {
+          "subcategory": "Kitchen Essentials",
+          "url": "/kitchenware",
+          "items": [
+            {
+              "name": "Chopping Boards",
+              "url": "/chopping-board"
+            },
+            {
+              "name": "Spice Box",
+              "url": "/spice-box"
+            },
+            {
+              "name": "Jars & Containers",
+              "url": "/jars"
+            },
+            {
+              "name": "Casseroles",
+              "url": "/casserole"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Dining Essentials",
+          "url": "/kitchen-furniture",
+          "items": [
+            {
+              "name": "Dinner Sets",
+              "url": "/dinner-sets"
+            },
+            {
+              "name": "Plates",
+              "url": "/plates"
+            },
+            {
+              "name": "Bowls",
+              "url": "/bowls"
+            },
+            {
+              "name": "Cutlery Sets",
+              "url": "/cutlery-sets"
+            },
+            {
+              "name": "Cups",
+              "url": "/cups-and-saucers"
+            },
+            {
+              "name": "Mugs",
+              "url": "/coffee-mugs"
+            },
+            {
+              "name": "Drinking Glasses",
+              "url": "/drinking-glasses"
+            },
+            {
+              "name": "Coasters & Trivets",
+              "url": "/coasters"
+            },
+            {
+              "name": "Salt & Pepper Shakers",
+              "url": "/salt-pepper-shakers"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "category": "Storage",
+    "url": "/Storage-furniture",
+    "image": {
+      "url": "/chest-of-drawers",
+      "src": "/images/mega-menu/storage-menu.jpg",
+      "alt": "Storage Furniture"
+    },
+    "subcategories": [
+      [
+        {
+          "subcategory": "TV Units",
+          "url": "/tv-units",
+          "items": [
+            {
+              "name": "All TV Units",
+              "url": "/tv-units"
+            },
+            {
+              "name": "Solid Wood TV Units",
+              "url": "/solid-wood-tv-units"
+            },
+            {
+              "name": "Engineered Wood TV Units",
+              "url": "/modular-tv-units"
+            }
+          ]
+        },
+        {
+          "subcategory": "Shoe Racks",
+          "url": "/shoe-racks",
+          "items": [
+            {
+              "name": "Solid Wood Shoe Racks",
+              "url": "/solid-wood-shoe-racks"
+            },
+            {
+              "name": "Modular Shoe Racks",
+              "url": "/modular-shoe-racks"
+            }
+          ]
+        },
+        {
+          "subcategory": "Living Storage",
+          "url": "/living-cabinets",
+          "items": [
+            {
+              "name": "Bookshelves",
+              "url": "/bookshelves"
+            },
+            {
+              "name": "Chest of Drawers",
+              "url": "/chest-of-drawers"
+            },
+            {
+              "name": "Cabinet & Sideboards",
+              "url": "/cabinet-sideboards"
+            },
+            {
+              "name": "Display Units",
+              "url": "/display-units"
+            },
+            {
+              "name": "Wall Shelves",
+              "url": "/wall-shelves"
+            },
+            {
+              "name": "Home Temples",
+              "url": "/home-temple"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Wardrobes",
+          "url": "/wardrobes",
+          "items": [
+            {
+              "name": "All Wardrobe",
+              "url": "/wardrobes"
+            },
+            {
+              "name": "Solid Wood Wardrobes",
+              "url": "/solid-wood-wardrobes"
+            },
+            {
+              "name": "Engineered Wood Wardrobes",
+              "url": "/modular-wardrobes"
+            },
+            {
+              "name": "1 Door Wardrobes",
+              "url": "/single-door-wardrobe"
+            },
+            {
+              "name": "2 Door Wardrobes",
+              "url": "/2-door-wardrobe"
+            },
+            {
+              "name": "3 Door Wardrobes",
+              "url": "/3-door-wardrobe"
+            },
+            {
+              "name": "4+ Door Wardrobes",
+              "url": "/4-door-wardrobe"
+            },
+            {
+              "name": "Sliding Door",
+              "url": "/sliding-door-wardrobes"
+            }
+          ]
+        },
+        {
+          "subcategory": "Bedroom Storage",
+          "url": "/bedroom-cabinets",
+          "items": [
+            {
+              "name": "Dressing Table",
+              "url": "/dressing-tables"
+            },
+            {
+              "name": "Chest of Drawers",
+              "url": "/chest-of-drawers"
+            },
+            {
+              "name": "Bedside Tables",
+              "url": "/bedside-tables"
+            },
+            {
+              "name": "Showcase",
+              "url": "/wooden-showcase"
+            },
+            {
+              "name": "Trunk & Blanket Box",
+              "url": "/trunk-blanket-boxes"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Kitchen Storage",
+          "url": "/kitchen-storage",
+          "items": [
+            {
+              "name": "Kitchen Cabinets",
+              "url": "/kitchen-cabinets"
+            },
+            {
+              "name": "Kitchen Trolley",
+              "url": "/kitchen-trolley"
+            },
+            {
+              "name": "Crockery Unit",
+              "url": "/crockery-units"
+            },
+            {
+              "name": "Kitchen Racks",
+              "url": "/kitchen-racks"
+            },
+            {
+              "name": "Microwave Stand",
+              "url": "/microwave-stand"
+            },
+            {
+              "name": "Hutch Cabinets",
+              "url": "/hutch-cabinets"
+            }
+          ]
+        },
+        {
+          "subcategory": "Bar Furniture",
+          "url": "/bar-furniture",
+          "items": [
+            {
+              "name": "Bar Cabinets",
+              "url": "/bar-cabinets"
+            },
+            {
+              "name": "Bar Trolleys",
+              "url": "/bar-trolleys"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "category": "Study & Office",
+    "url": "/study-room-furniture",
+    "image": {
+      "url": "/study-tables",
+      "src": "/images/mega-menu/study-menu.jpg",
+      "alt": "Study Furniture"
+    },
+    "subcategories": [
+      [
+        {
+          "subcategory": "Tables",
+          "url": "/study-tables",
+          "items": [
+            {
+              "name": "Study Tables",
+              "url": "/all-study-tables"
+            },
+            {
+              "name": "Computer Tables",
+              "url": "/computer-tables"
+            },
+            {
+              "name": "Laptop Tables",
+              "url": "/laptop-tables"
+            },
+            {
+              "name": "Folding Study Tables",
+              "url": "/folding-study-table"
+            },
+            {
+              "name": "Corner Study Table",
+              "url": "/corner-study-table"
+            },
+            {
+              "name": "Wall Mounted Study Table",
+              "url": "/wall-mounted-study-table"
+            },
+            {
+              "name": "Height Adjustable Table",
+              "url": "/height-adjustable-table"
+            },
+            {
+              "name": "Office Tables",
+              "url": "/office-tables"
+            },
+            {
+              "name": "Work Stations",
+              "url": "/work-stations"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Seating & Chairs",
+          "url": "/chairs",
+          "items": [
+            {
+              "name": "Office Chairs",
+              "url": "/office-chairs"
+            },
+            {
+              "name": "Study Chairs",
+              "url": "/study-chairs"
+            },
+            {
+              "name": "Gaming Chairs",
+              "url": "/gaming-chair"
+            },
+            {
+              "name": "Executive & Director Chairs",
+              "url": "/executive-chair"
+            },
+            {
+              "name": "Cafeteria & Visitor Chairs",
+              "url": "/cafe-chairs"
+            },
+            {
+              "name": "Office Sofas",
+              "url": "/office-sofas"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Storage",
+          "url": "/storage-furniture",
+          "items": [
+            {
+              "name": "File Cabinets",
+              "url": "/file-cabinets"
+            },
+            {
+              "name": "Office Bookcases",
+              "url": "/bookshelves"
+            },
+            {
+              "name": "Wall Shelves",
+              "url": "/wall-shelves"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "category": "Outdoor & Balcony",
+    "url": "/outdoor-furniture",
+    "image": {
+      "url": "/balcony-sets",
+      "src": "/images/mega-menu/outdoor.jpg",
+      "alt": "Outdoor"
+    },
+    "subcategories": [
+      [
+        {
+          "subcategory": "Balcony Furniture",
+          "url": "/balcony-furniture",
+          "items": [
+            {
+              "name": "Balcony Sets",
+              "url": "/balcony-sets"
+            },
+            {
+              "name": "Balcony Chairs",
+              "url": "/balcony-chairs"
+            },
+            {
+              "name": "Balcony Tables",
+              "url": "/balcony-tables"
+            },
+            {
+              "name": "Swings",
+              "url": "/swing-chairs"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Outdoor Furniture",
+          "url": "/outdoor-furniture",
+          "items": [
+            {
+              "name": "All Outdoor Sets",
+              "url": "/outdoor-sets"
+            },
+            {
+              "name": "Table & Chair Sets",
+              "url": "/outdoor-table-and-chair-sets"
+            },
+            {
+              "name": "Sofa Sets",
+              "url": "/outdoor-sofas"
+            },
+            {
+              "name": "Loungers",
+              "url": "/outdoor-loungers"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Home Garden",
+          "url": "/home-garden",
+          "items": [
+            {
+              "name": "Artificial Flowers",
+              "url": "/artificial-flowers"
+            },
+            {
+              "name": "Planters & Stands",
+              "url": "/outdoor-planters"
+            },
+            {
+              "name": "Artificial Plants",
+              "url": "/artificial-plants"
+            },
+            {
+              "name": "Fountain",
+              "url": "/fountain"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "category": "Furnishings",
+    "url": "/home-furnishing",
+    "subcategories": [
+      [
+        {
+          "subcategory": "Sofa Covers",
+          "new": "New",
+          "url": "/sofa-covers",
+          "items": [
+            {
+              "name": "2 Seater Sofa Cover",
+              "url": "/2-seater-settee-covers"
+            },
+            {
+              "name": "1 Seater Sofa Cover",
+              "url": "/single-sofa-cover"
+            },
+            {
+              "name": "3+1+1 Seater Sofa Cover",
+              "url": "/sofa-cover-3-1-1-seater"
+            },
+            {
+              "name": "L shape Sofa Covers",
+              "url": "/l-shape-sofa-cover"
+            }
+          ]
+        },
+        {
+          "subcategory": "Chair Covers",
+          "new": "New",
+          "url": "/chair-covers",
+          "items": []
+        }
+      ],
+      [
+        {
+          "subcategory": "Cushion Covers",
+          "url": "/cushion-covers",
+          "items": [
+            {
+              "name": "16 x 16 Inches",
+              "url": "/16x16-cushion-covers"
+            },
+            {
+              "name": "18 x 18 Inches",
+              "url": "/18x18-cushion-covers"
+            },
+            {
+              "name": "20 x 20 Inches",
+              "url": "/20x20-cushion-covers"
+            },
+            {
+              "name": "24 x 24 Inches",
+              "url": "/24x24-cushion-covers"
+            },
+            {
+              "name": "20 x 12 Inches",
+              "url": "/20x12-cushion-covers"
+            },
+            {
+              "name": "Cushion Fillers",
+              "url": "/cushion-fillers"
+            },
+            {
+              "name": "Sofa Throws",
+              "url": "/sofa-throws"
+            },
+            {
+              "name": "Sofa Covers",
+              "url": "/sofa-covers"
+            },
+            {
+              "name": "Diwan Sets",
+              "url": "/diwan-sets"
+            },
+            {
+              "name": "Chair Covers",
+              "url": "/chair-covers"
+            },
+            {
+              "name": "Chair Cushions",
+              "url": "/chair-cushions"
+            },
+            {
+              "name": "Floor Cushions",
+              "url": "/floor-cushions"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Bed Sheets",
+          "url": "/bed-sheets",
+          "items": [
+            {
+              "name": "King Bed Sheets",
+              "url": "/king-size-bed-sheets"
+            },
+            {
+              "name": "Queen Bed Sheets",
+              "url": "/queen-size-bed-sheets"
+            },
+            {
+              "name": "Single Bed Sheets",
+              "url": "/single-bed-sheets"
+            },
+            {
+              "name": "Double Bed Sheets",
+              "url": "/double-bed-sheets"
+            },
+            {
+              "name": "Cotton Bed Sheets",
+              "url": "/cotton-bed-sheets"
+            },
+            {
+              "name": "Fitted Bed Sheets",
+              "url": "/fitted-bedsheets"
+            },
+            {
+              "name": "Flat Bed Sheets",
+              "url": "/flat-sheets"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Bed Linen",
+          "url": "/bed-linen",
+          "items": [
+            {
+              "name": "Bed Covers",
+              "url": "/bed-covers"
+            },
+            {
+              "name": "Pillows",
+              "url": "/pillow"
+            },
+            {
+              "name": "Pillow Covers",
+              "url": "/pillow-covers"
+            },
+            {
+              "name": "Diwan Sets",
+              "url": "/diwan-sets"
+            },
+            {
+              "name": "Quilts & Comforters",
+              "url": "/quilts"
+            },
+            {
+              "name": "Blankets",
+              "url": "/blankets"
+            },
+            {
+              "name": "Dohar",
+              "url": "/dohar"
+            },
+            {
+              "name": "Bolsters",
+              "url": "/bolsters"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Rugs & Carpets",
+          "url": "/rugs-and-carpets",
+          "items": [
+            {
+              "name": "5 Ft X 7 Ft",
+              "url": "/5-ft-x-7-ft-carpets"
+            },
+            {
+              "name": "4 Ft X 6 Ft",
+              "url": "/4-ft-x-6-ft-carpets"
+            },
+            {
+              "name": "3 Ft X 5 Ft",
+              "url": "/3-ft-x-5-ft-carpets"
+            },
+            {
+              "name": "6 Ft X 9 Ft",
+              "url": "/6-ft-x-9-ft-carpets"
+            },
+            {
+              "name": "8 Ft X 10 Ft",
+              "url": "/8-ft-x-10-ft-carpets"
+            },
+            {
+              "name": "9 Ft X 12 Ft",
+              "url": "/9-ft-x-12-ft-carpets"
+            },
+            {
+              "name": "Round Carpets",
+              "url": "/round-carpet"
+            },
+            {
+              "name": "Kashmiri Carpets",
+              "url": "/kashmiri-carpets"
+            },
+            {
+              "name": "Runners",
+              "url": "/runners"
+            },
+            {
+              "name": "Dhurries",
+              "url": "/dhurries"
+            },
+            {
+              "name": "Shaggy Carpets",
+              "url": "/shaggy-carpets"
+            },
+            {
+              "name": "Jute Carpets",
+              "url": "/jute-carpets"
+            },
+            {
+              "name": "Rugs",
+              "url": "/rugs"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Table Linen",
+          "url": "/table-linen",
+          "items": [
+            {
+              "name": "Table Runners",
+              "url": "/table-runner"
+            },
+            {
+              "name": "Table Mats",
+              "url": "/table-mats"
+            },
+            {
+              "name": "Table Covers",
+              "url": "/table-cloth"
+            }
+          ]
+        },
+        {
+          "subcategory": "Mats",
+          "url": "#",
+          "items": [
+            {
+              "name": "Table Mats",
+              "url": "/table-mats"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Fabrics",
+          "url": "/fabrics",
+          "items": [
+            {
+              "name": "Cotton Fabric",
+              "url": "/cotton-fabric"
+            },
+            {
+              "name": "Velvet Fabric",
+              "url": "/velvet-fabric"
+            },
+            {
+              "name": "Leather Fabric",
+              "url": "/leather-fabric"
+            }
+          ]
+        },
+        {
+          "subcategory": "Kids Furnishing",
+          "url": "/kids-furnishing",
+          "items": [
+            {
+              "name": "Kids Bedsheets",
+              "url": "/kids-bedsheets"
+            },
+            {
+              "name": "Kids Room Curtains",
+              "url": "/kids-room-curtains"
+            },
+            {
+              "name": "Kids Cushion Covers",
+              "url": "/kids-cushion-covers"
+            },
+            {
+              "name": "Kids Carpets",
+              "url": "/kids-carpet"
+            },
+            {
+              "name": "Kids Pillows",
+              "url": "/kids-pillows"
+            },
+            {
+              "name": "Kids Mattress",
+              "url": "/baby-mattress"
+            },
+            {
+              "name": "Kids Mats",
+              "url": "/kids-floor-mats"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "category": "Lighting & Decor",
+    "url": "/home-decors",
+    "image": {
+      "url": "/table-lamps",
+      "src": "/images/mega-menu/lighting.jpg",
+      "alt": "Lightings"
+    },
+    "subcategories": [
+      [
+        {
+          "subcategory": "Wall Decor",
+          "url": "/wall-decor",
+          "items": [
+            {
+              "name": "Wall Shelves",
+              "url": "/wall-shelves"
+            },
+            {
+              "name": "Key Holders",
+              "url": "/key-holders"
+            },
+            {
+              "name": "Wall Mirror",
+              "url": "/wall-mirrors"
+            },
+            {
+              "name": "Wall Paintings",
+              "url": "/wall-paintings"
+            },
+            {
+              "name": "Wall Arts",
+              "url": "/wall-arts"
+            },
+            {
+              "name": "Wall Plates",
+              "url": "/wall-plates"
+            },
+            {
+              "name": "Jharokhas",
+              "url": "/jharokhas"
+            }
+          ]
+        },
+        {
+          "subcategory": "Clocks",
+          "url": "/clocks",
+          "items": [
+            {
+              "name": "Wall Clocks",
+              "url": "/wall-clocks"
+            },
+            {
+              "name": "Table Clocks",
+              "url": "/table-clock"
+            }
+          ]
+        },
+        {
+          "subcategory": "Photo Frames",
+          "url": "/photo-frames",
+          "items": [
+            {
+              "name": "Wall Photo Frames",
+              "url": "/wall-frames"
+            },
+            {
+              "name": "Table Photo Frames",
+              "url": "/table-photo-frames"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Mirrors",
+          "url": "/mirrors",
+          "items": [
+            {
+              "name": "All Mirrors",
+              "url": "/mirrors"
+            },
+            {
+              "name": "Wall Mirror",
+              "url": "/wall-mirrors"
+            },
+            {
+              "name": "Bathroom Mirrors",
+              "url": "/bathroom-mirrors"
+            },
+            {
+              "name": "Full Length Mirrors",
+              "url": "/full-length-mirrors"
+            },
+            {
+              "name": "LED Mirrors",
+              "url": "/led-mirrors"
+            }
+          ]
+        },
+        {
+          "subcategory": "Spiritual",
+          "url": "/spiritual",
+          "items": [
+            {
+              "name": "Home Temples",
+              "url": "/home-temple"
+            },
+            {
+              "name": "Pooja Shelves",
+              "url": "/wall-mounted-pooja-mandir"
+            },
+            {
+              "name": "Chowkies",
+              "url": "/chowki"
+            },
+            {
+              "name": "Religious Idols",
+              "url": "/religious-idol"
+            },
+            {
+              "name": "Religious Frames",
+              "url": "/religious-frames"
+            },
+            {
+              "name": "Pooja Essentials",
+              "url": "/pooja-essentials"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "subcategory": "Table Decor",
+          "url": "/table-decor",
+          "items": [
+            {
+              "name": "Vases",
+              "url": "/vases"
+            },
+            {
+              "name": "Artificial Flowers",
+              "url": "/artificial-flowers"
+            },
+            {
+              "name": "Showpieces & Figurines",
+              "url": "/table-showpiece"
+            },
+            {
+              "name": "Candles",
+              "url": "/candles"
+            },
+            {
+              "name": "Candle Holders",
+              "url": "/candle-stands"
+            },
+            {
+              "name": "Desk Organisers",
+              "url": "/table-organizer"
+            }
+          ]
+        },
+        {
+          "subcategory": "Bathroom Accessories",
+          "url": "/bathroom-accessories",
+          "items": [
+            {
+              "name": "Soap Dispenser Sets",
+              "url": "/soap-dispenser-sets"
+            },
+            {
+              "name": "Towel Hanger",
+              "url": "/towel-hanger"
+            }
+          ]
+        },
+        {
+          "subcategory": "Home Improvement",
+          "url": "/home-improvements",
+          "items": []
+        },
+        {
+          "subcategory": "Room Dividers",
+          "url": "/room-dividers",
+          "items": []
+        }
+      ],
+      [
+        {
+          "subcategory": "Lamps",
+          "url": "/lamps",
+          "items": [
+            {
+              "name": "All Lamps",
+              "url": "/lamps"
+            },
+            {
+              "name": "Floor Lamps",
+              "url": "/floor-lamps"
+            },
+            {
+              "name": "Table Lamps",
+              "url": "/table-lamps"
+            },
+            {
+              "name": "Study Lamps",
+              "url": "/study-lamps"
+            }
+          ]
+        },
+        {
+          "subcategory": "Chandeliers",
+          "url": "/chandeliers",
+          "items": [
+            {
+              "name": "All Lamps",
+              "url": "/lamps"
+            },
+            {
+              "name": "All Chandeliers",
+              "url": "/chandeliers"
+            },
+            {
+              "name": "Chandelier Fans",
+              "url": "/chandelier-fans"
+            }
+          ]
+        },
+        {
+          "subcategory": "Lights",
+          "url": "/lighting",
+          "items": [
+            {
+              "name": "Wall Lights",
+              "url": "/wall-lights"
+            },
+            {
+              "name": "Hanging Lights",
+              "url": "/hanging-lights"
+            },
+            {
+              "name": "Gate Lights",
+              "url": "/gate-lights"
+            },
+            {
+              "name": "Picture Lights",
+              "url": "/picture-lights"
+            },
+            {
+              "name": "Kids Lights",
+              "url": "/kids-bedside-lamp"
+            }
+          ]
+        },
+        {
+          "subcategory": "Lamp Shades",
+          "url": "/lamp-shades",
+          "items": []
+        }
+      ]
+    ]
+  },
+  {
+    "category": "Interiors",
+    "url": "/modular-kitchen-designs"
+  },
+  {
+    "category": "WS Luxe",
+    "url": "/luxury-furniture"
+  }
+]

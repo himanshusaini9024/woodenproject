@@ -1,0 +1,115 @@
+.shopsofasizesection {
+    padding: 30px 0px 20px;
+
+
+
+    .shopsofasizeheading {
+        margin-bottom: 20px;
+        text-align: center;
+
+
+        .title {
+            font-size: 28px;
+            line-height: 32px;
+            color: #333333;
+            letter-spacing: 0.5px;
+            font-weight: 400;
+            font-family: "pangrammedium";
+            margin: 0px 0px 2px;
+            text-transform: capitalize;
+        }
+
+        .sub-title {
+            font-size: 14px;
+            line-height: 20px;
+            font-family: "pangramregular";
+            color: #515151;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+            margin: 0px;
+        }
+    }
+
+    .shopsofasizecard {
+        display: block;
+        margin-bottom: 10px;
+
+
+        figure {
+            position: relative;
+            overflow: hidden;
+            border-radius: 3px;
+
+            &:before {
+                content: "";
+                padding-top: 86%;
+                display: block;
+            }
+
+            img {
+                position: absolute;
+                right: 0;
+                left: 0;
+                top: 0;
+                bottom: 0;
+                transition: 0.3s all ease-in-out;
+                transform: scale(1);
+                margin: auto;
+                width: auto;
+                height: auto;
+                border-radius: 3px;
+            }
+        }
+
+        .shopsofasizetext {
+            padding: 8px 0px 10px;
+            text-align: center;
+
+            .price {
+                display: block;
+                font-size: 14px;
+                line-height: 21px;
+                color: #4A4A4A;
+                letter-spacing: 0.02em;
+                font-family: "pangramregular";
+
+
+
+                .offprice {
+                    font-family: "pangramregular";
+                    color: #646464;
+                    font-size: 14px;
+                    margin: 0 4px;
+                }
+
+                .discountoff {
+                    color: #4CAF4F;
+                    display: inline-block;
+                    font-size: 14px;
+                }
+            }
+
+
+
+            .col-name {
+                font-family: "pangrammedium";
+                font-size: 15px;
+                line-height: 20px;
+                color: #333333;
+                letter-spacing: 0.02em;
+                margin: 0px 0px 3px;
+                display: block;
+                text-align: left;
+                text-overflow: ellipsis;
+                white-space: nowrap;
+                overflow: hidden;
+            }
+        }
+
+        &:hover {
+            img {
+                transform: scale(1.04);
+            }
+        }
+    }
+}

@@ -1,0 +1,60 @@
+.qty-section {
+  padding: 15px 0 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  span {
+    font-size: 13px;
+    color: #515151;
+    margin-right: 10px;
+    font-weight: 400;
+    line-height: 15px;
+  }
+
+  .title-head {
+    color: #515151;
+    margin-bottom: 10px;
+    font-size: 0.9375rem;
+    position: relative;
+    display: inline-block;
+    vertical-align: top;
+    letter-spacing: 0.01em;
+    font-family: robotomedium;
+    margin-right: 30px;
+  }
+
+  .qty-box {
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  .qty-btn {
+    font-size: 15px;
+    padding: 7px 9px;
+    cursor: pointer;
+    border: 1px solid #e5e5e5;
+    line-height:17px;
+    overflow: visible;
+        color: #333;
+  }
+
+  .qty-input {
+    line-height: 1.15;
+    margin: 0;
+    font-size: 15px;
+    padding: 7px;
+    cursor: pointer;
+    border: 1px solid #e5e5e5;
+    width: 41px;
+    text-align: center;
+    border-left: 0;
+    border-right: 0;
+
+    &:read-only {
+      background-color: #fff;
+      cursor: not-allowed;
+    }
+  }
+}

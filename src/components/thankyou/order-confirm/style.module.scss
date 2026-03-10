@@ -1,0 +1,557 @@
+/* OrderConfirmation.module.css */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.sectionConfrim {
+  background-color: #e5e5e5;
+  min-height: 100vh;
+}
+
+.order-confirmation {
+  margin-top: 100px;
+
+  .thankyoutitle {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    padding-bottom: 20px;
+  }
+
+  .title {
+    font-family: 'pangramregular';
+    margin: 0 !important;
+    font-size: 13px;
+    color: #515151;
+    line-height: 20px;
+    letter-spacing: 0.02em;
+
+    b {
+      display: block;
+      color: #333;
+      font-family: 'pangrammedium';
+      font-size: 20px;
+    }
+  }
+
+  .addressSection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 10px;
+    padding: 0 10px;
+  }
+
+  .addressTitle {
+    font-size: 16px;
+    line-height: 24px;
+    font-family: 'pangrammedium';
+    color: #333;
+    letter-spacing: 0.02em;
+  }
+
+  .addressDetails {
+    font-size: 0.875rem;
+    color: #4b5563;
+
+    .name {
+      font-size: 0.92rem;
+      margin-bottom: 5px;
+    }
+  }
+
+  .orderItem {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    border-top: 1px solid #e7e7e7;
+
+    &:nth-child(1) {
+      border: 0;
+    }
+
+    .proImage {
+      width: 13%;
+
+      img {
+        filter: brightness(1);
+        height: auto;
+      }
+
+      &:hover {
+        img {
+          filter: brightness(1.1);
+        }
+      }
+    }
+  }
+
+  .orderItemImage {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+  }
+
+  .orderItemsContainer {
+    border-bottom: 1px solid #e5e5e5;
+    margin-bottom: 15px;
+  }
+
+  .TotalQtyBox {
+    .QuantityPrice {
+      margin: 0;
+      font-size: 20px;
+      line-height: 24px;
+      font-family: 'pangramregular';
+      color: #333;
+      letter-spacing: 0.02em;
+
+      span {
+        color: #e37a24;
+        font-family: 'pangrammedium';
+      }
+    }
+
+    .savedprice {
+      color: #4caf4f;
+      font-family: 'pangramregular';
+      font-size: 14px;
+      line-height: 20px;
+      letter-spacing: 0.02em;
+
+      span {
+        font-family: 'pangrammedium';
+        font-size: 15px;
+      }
+    }
+
+    .confirmationText {
+      color: #333;
+      font-size: 13px;
+      line-height: 18px;
+      font-family: 'pangramregular';
+      letter-spacing: 0.02em;
+      padding-top: 10px;
+      border-top: 1px solid #e7e7e7;
+      margin-top: 15px;
+    }
+  }
+
+  .orderItemDetails {
+    .orderItemName {
+      font-size: 15px;
+      line-height: 20px;
+      font-family: 'pangrammedium';
+      color: #333;
+      letter-spacing: 0.02em;
+      transition: 0.3s all ease-in-out;
+      margin: 0 0 5px;
+      display: block;
+
+      &:hover {
+        color: #e37a24;
+      }
+    }
+
+    .orderItemsku,
+    .orderItemQty {
+      font-size: 13px;
+      color: #646464;
+      font-family: 'pangramregular';
+      line-height: 20px;
+      margin-bottom: 5px;
+    }
+
+    .orderItemPrice {
+      font-size: 16px;
+      line-height: 20px;
+      font-family: 'pangrammedium';
+      color: #333;
+    }
+  }
+
+  .button {
+    background-color: #e37a24;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.375rem;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+
+  .button:hover {
+    background-color: #ea580c;
+  }
+
+  .order-confirmation-content {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    width: 100%;
+    gap: 20px;
+    font-family: 'pangrammedium';
+    padding-bottom: 100px;
+
+    .order-confirmation-content-left {
+      width: 75%;
+      background-color: #fff;
+      padding: 20px 15px;
+
+      .button {
+        display: block;
+        max-width: 200px;
+      }
+
+      .title {
+        margin-bottom: 20px;
+      }
+
+      .DeliveryDetails {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: row;
+        padding: 10px;
+        border-top: 1px solid #e7e7e7;
+        background: #f5f5f5;
+
+        .DeliveryDetailsTitle {
+          color: #333;
+          font-size: 15px;
+          line-height: 20px;
+          font-family: 'pangrammedium';
+          letter-spacing: 0.02em;
+        }
+
+        .DeliveryDetailsID {
+          font-size: 14px;
+          line-height: 20px;
+          color: #333;
+          letter-spacing: 0.01em;
+        }
+      }
+    }
+
+    .order-confirmation-content-right {
+      width: 25%;
+
+      .card {
+        margin-bottom: 20px;
+        border-radius: 3px;
+        background: #fff;
+        padding: 15px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+
+        .button {
+          margin: 0 auto;
+          display: block;
+          max-width: 200px;
+        }
+
+        .cardTitle {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          font-size: 17px;
+          line-height: 21px;
+          color: #333;
+          letter-spacing: 0.01em;
+          margin-bottom: 10px;
+
+          img {
+            margin-bottom: 10px;
+          }
+        }
+
+        .cardContent {
+          p {
+            font-size: 14px;
+            line-height: 18px;
+            color: #646464;
+            letter-spacing: 0.01em;
+            font-family: 'pangramregular';
+          }
+        }
+
+        .call-link {
+          font-size: 18px;
+          line-height: 21px;
+          color: #e37a24;
+          margin-bottom: 20px;
+          display: block;
+        }
+
+        .button {
+          margin-top: 5px;
+        }
+      }
+    }
+
+    .estimationdate {
+      padding: 20px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 1px solid #e7e7e7;
+
+      .estimationtext {
+        color: #333;
+        font-family: 'pangramregular';
+        font-size: 14px;
+        line-height: 20px;
+        letter-spacing: 0.02em;
+
+        b {
+          color: #4caf4f;
+          font-size: 20px;
+          line-height: 24px;
+          display: block;
+          font-family: 'pangrammedium';
+        }
+      }
+
+      .buttonTrack {
+        padding: 6px 12px;
+        border: 1px solid;
+        color: #e37a24;
+        font-family: 'pangramregular';
+        border-radius: 50px;
+        font-size: 14px;
+        letter-spacing: 0.02em;
+      }
+    }
+
+    .orderList {
+      .productlist {
+        padding: 10px;
+        display: flex;
+      }
+    }
+
+    .requestblock {
+      text-align: center;
+      border-top: 10px solid #f5f5f5;
+      background: #fff;
+    }
+  }
+}
+
+.paymentLoader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  .loader {
+    width: 16px;
+    height: 16px;
+    position: relative;
+    left: 0px;
+    border-radius: 50%;
+    color: #fff;
+    background: currentColor;
+    box-shadow:
+      32px 0,
+      -32px 0,
+      64px 0;
+    z-index: 11111;
+
+    &::after {
+      content: '';
+      position: absolute;
+      left: -32px;
+      top: 0;
+      width: 16px;
+      height: 16px;
+      border-radius: 10px;
+      background: #e27a34;
+      animation: move 3s linear infinite alternate;
+    }
+  }
+
+  @keyframes move {
+    0%,
+    5% {
+      left: -32px;
+      width: 16px;
+    }
+
+    15%,
+    20% {
+      left: -32px;
+      width: 48px;
+    }
+
+    30%,
+    35% {
+      left: 0px;
+      width: 16px;
+    }
+
+    45%,
+    50% {
+      left: 0px;
+      width: 48px;
+    }
+
+    60%,
+    65% {
+      left: 32px;
+      width: 16px;
+    }
+
+    75%,
+    80% {
+      left: 32px;
+      width: 48px;
+    }
+
+    95%,
+    100% {
+      left: 64px;
+      width: 16px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .sectionConfrim {
+    padding-top: 50px;
+
+    .order-confirmation-content {
+      display: flex !important;
+      flex-direction: column !important;
+
+      .addressSection {
+        grid-template-columns: 1fr !important;
+      }
+
+      .order-confirmation-content-left {
+        width: 100%;
+      }
+
+      .order-confirmation-content-right {
+        width: 100%;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .sectionConfrim {
+    padding-top: 0;
+    margin-bottom: 0px;
+    background: #f5f5f5;
+    padding-bottom: 60px;
+
+    .order-confirmation-content {
+      padding-bottom: 0;
+      display: block !important;
+
+      .addressSection {
+        padding: 0;
+      }
+
+      .estimationdate {
+        padding: 20px 0;
+      }
+
+      .order-confirmation-content-left {
+        .orderItem {
+          padding: 10px 0;
+
+          .proImage {
+            width: auto;
+          }
+        }
+      }
+    }
+  }
+
+  .order-confirmation {
+    margin-top: 0;
+    padding: 0;
+
+    .orderItemDetails {
+      flex: 1;
+
+      .orderItemPrice {
+        font-size: 15px;
+      }
+
+      .orderItemName {
+        font-family: 'pangramregular';
+        font-size: 14px;
+      }
+    }
+
+    .TotalQtyBox {
+      text-align: center;
+
+      .QuantityPrice {
+        font-size: 17px;
+        padding-bottom: 5px;
+
+        span {
+          font-size: 19px;
+        }
+      }
+
+      .confirmationText {
+        border-top: 1px solid #e7e7e7;
+        margin-top: 17px;
+      }
+    }
+
+    .order-confirmation-content {
+      .order-confirmation-content-right {
+        .card {
+          margin: 20px auto 0;
+          box-shadow: none;
+          border-bottom: 15px solid #f5f5f5;
+          padding: 20px 15px;
+
+          .button {
+            font-size: 15px;
+            padding: 12px 10px;
+            line-height: 20px;
+            letter-spacing: 0.02em;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 320px) {
+  .sectionConfrim {
+    padding-bottom: 80px;
+  }
+
+  .order-confirmation {
+    .order-confirmation-content {
+      .estimationdate {
+        .estimationtext {
+          font-size: 13px;
+
+          b {
+            font-size: 16px;
+            line-height: 20px;
+          }
+        }
+      }
+    }
+  }
+}

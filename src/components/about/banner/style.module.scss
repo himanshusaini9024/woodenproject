@@ -1,0 +1,138 @@
+.hero-banner-breadcump {
+  padding: 11px 0;
+
+  ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      color: #515151;
+      font-weight: 400;
+      font-size: 12px;
+      position: relative;
+
+      &:nth-child(2) {
+        padding-left: 14px;
+
+        &:before {
+          position: absolute;
+          background-image: url('/images/about/angle-banner.svg');
+          background-repeat: no-repeat;
+          content: '';
+          background-size: 5px;
+          height: 100%;
+          width: 100%;
+          top: 4px;
+          left: 5px;
+        }
+      }
+
+      a {
+        font-size: 12px;
+        text-decoration: none;
+        color: #515151;
+        cursor: pointer;
+
+        &.active {
+          color: #acacac;
+        }
+      }
+    }
+  }
+}
+
+.banner-img-mobile {
+  display: none;
+}
+
+// about banner start
+.about-hero-banner {
+  .banner-img {
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+  }
+}
+
+// about banner start
+
+@media only screen and (max-width: 767px) {
+  // .about-hero-banner {
+  //   padding-top: 60px;
+  // }
+
+  // about hero banner start
+  .banner-img {
+    display: none;
+  }
+
+  .banner-img-mobile {
+    display: block;
+
+    img {
+      height: auto;
+
+      .section-about-stroies {
+        padding: 30px 0 40px;
+
+        .section-about-stroies-details {
+          margin: 0;
+          display: flex;
+          flex-wrap: nowrap;
+          overflow: auto;
+
+          .about-stories-card {
+
+            // &.card-two{
+            //     display: none;            
+            // }  
+            &.card-three {
+              display: none;
+            }
+
+            width: auto;
+            display: flex;
+            flex-direction: column;
+            flex-shrink: 0;
+
+            .about-stories-card-img {
+              flex-shrink: 0;
+
+              img {
+                flex-shrink: 0;
+                width: 100%;
+                height: auto;
+                object-fit: cover;
+              }
+            }
+
+            h5 {
+              font-size: 16px;
+              line-height: 20px;
+              letter-spacing: 0.5px;
+              font-weight: 500;
+              color: #333333;
+            }
+
+            span {
+              font-weight: 400;
+              font-size: 13px;
+              line-height: 18px;
+              letter-spacing: 0.5px;
+              color: #E27A34;
+            }
+          }
+        }
+      }
+
+      width: 100%;
+      object-fit: cover;
+    }
+  }
+
+  // about hero banner end
+}

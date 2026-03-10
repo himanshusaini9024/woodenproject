@@ -1,0 +1,167 @@
+{
+    "url": "luxury-furniture",
+    "image": "https://images.woodenstreet.de/image/data/ws-nextjs/ws-luxe-1.png?v=10",
+    "name": "WS Luxe",
+    "submenu": [
+        {
+            "category": "Living Room",
+            "items": [
+                {
+                    "name": "Fabric Sofas",
+                    "url": "/fabric-sofas?catid=11&sort=p.best_seller&order=DESC&pricerange=Under-19999,20000-29999",
+                    "image": "/images/sofa-sets/icon1.jpg"
+                },
+                {
+                    "name": "Wooden Sofas",
+                    "url": "/wooden-sofa?catid=303,12&sort=p.best_seller&order=DESC&pricerange=Under-19999,20000-29999",
+                    "image": "/images/sofa-sets/icon2.jpg"
+                },
+                {
+                    "name": "Sofa Cum Beds",
+                    "url": "/sofa-cum-beds?catid=13&sort=p.best_seller&order=DESC&pricerange=Under-19999,20000-29999",
+                    "image": "/images/sofa-sets/icon4.jpg"
+                },
+                {
+                    "name": "TV Units",
+                    "url": "/tv-units?catid=17&sort=p.best_seller&order=DESC&pricerange=Under-1999,2000-2499,2500-2999,3500-3999,4000-4499,4500-4999",
+                    "image": "/images/living-room-furniture/icon3.jpg"
+                },
+                {
+                    "name": "Bookshelves",
+                    "url": "/bookshelves?catid=22&sort=p.best_seller&order=DESC&pricerange=Under-1499,1500-1999,2000-2499,2500-2999,3000-3499,3500-3999",
+                    "image": "/images/living-room-furniture/icon4.jpg"
+                },
+                {
+                    "name": "Shoe Racks",
+                    "url": "/shoe-racks?catid=19&sort=p.best_seller&order=DESC&pricerange=Under-9999",
+                    "image": "/images/furniture-new/icon5.jpg"
+                },
+                {
+                    "name": "Lounge Chairs",
+                    "url": "/lounge-chairs?catid=36&sort=p.best_seller&order=DESC&pricerange=Under-19999",
+                    "image": "/images/living-room-furniture/icon9.jpg"
+                },
+                {
+                    "name": "Coffee Tables",
+                    "url": "/coffee-tables?catid=25&sort=p.best_seller&order=DESC&pricerange=Under-4499,4500-5999",
+                    "image": "/images/living-room-furniture/icon1.jpg"
+                },
+                {
+                    "name": "Cabinet & Sideboard",
+                    "url": "/cabinet-sideboards?catid=54&sort=p.best_seller&order=DESC&pricerange=Under-19999",
+                    "image": "/images/living-room-furniture/icon10.jpg"
+                },
+                {
+                    "name": "Side & End Tables",
+                    "url": "side-tables?catid=135&sort=p.best_seller&order=DESC&pricerange=Under-1499,1500-1999,2000-2499,2500-2999",
+                    "image": "/images/living-room-furniture/icon11.jpg"
+                },
+                {
+                    "name": "Console Table",
+                    "url": "/console-tables?catid=26&sort=p.best_seller&order=DESC&pricerange=Under-19999",
+                    "image": "/images/tables/icon10.jpg"
+                },
+                {
+                    "name": "Benches",
+                    "url": "benches?catid=43&fastShipVal=43&pricerange=Under-9999,10000-19999",
+                    "image": "/images/living-room-furniture/icon12.jpg"
+                }
+            ]
+        },
+        {
+            "category": "Bedroom Furniture",
+            "items": [
+                {
+                    "name": "Beds",
+                    "url": "/beds?catid=55&fastShipVal=55&pricerange=Under-19999",
+                    "image": "/images/bedroom/icon1.jpg"
+                },
+                {
+                    "name": "Sofa Cum Beds",
+                    "url": "/sofa-cum-beds?catid=13&fastShipVal=13&pricerange=Under-19999,20000-29999",
+                    "image": "/images/bedroom/icon8.jpg"
+                },
+                {
+                    "name": "Dressing Tables",
+                    "url": "dressing-tables?catid=68&sort=p.best_seller&order=DESC&pricerange=Under-4499,4500-5999,6000-7499",
+                    "image": "/images/storage-furniture/icon3.jpg"
+                },
+                {
+                    "name": "Bedside Tables",
+                    "url": "/bedside-tables?catid=67&sort=p.best_seller&order=DESC&pricerange=Under-1999,2000-2499,2500-2999",
+                    "image": "/images/storage-furniture/icon2.jpg"
+                },
+                {
+                    "name": "Wardrobes",
+                    "url": "/wardrobes?catid=91&sort=p.best_seller&order=DESC&pricerange=Under-19999",
+                    "image": "/images/storage-furniture/icon7.jpg"
+                },
+                {
+                    "name": "Mattresses",
+                    "url": "/mattress-online?catid=548&sort=p.best_seller&order=DESC&pricerange=Under-2999,4500-5999,6000-7499,7500-8999",
+                    "image": "/images/matters/icon2.jpg"
+                },
+                {
+                    "name": "Chest Of Drawers",
+                    "url": "/chest-of-drawers?catid=101&sort=p.best_seller&order=DESC&pricerange=Under-9999,10000-19999",
+                    "image": "/images/storage-furniture/icon8.jpg"
+                },
+                {
+                    "name": "Trunk & Blanket Box",
+                    "url": "/trunk-blanket-boxes?catid=154&fastShipVal=154&pricerange=Under-14999",
+                    "image": "/images/bedroom/icon9.jpg"
+                }
+            ]
+        },
+        {
+            "category": "Dining Furniture",
+            "items": [
+                {
+                    "name": "6 Seater Dining Sets",
+                    "url": "/6-seater-dining-table-sets?catid=47&sort=p.best_seller&order=DESC&pricerange=Under-49999",
+                    "image": "/images/dining/icon1.jpg"
+                },
+                {
+                    "name": "4 Seater Dining Sets",
+                    "url": "/4-seater-dining-table-sets?catid=46,46&sort=p.best_seller&order=DESC&pricerange=Under-19999,20000-29999",
+                    "image": "/images/dining-table-sets/icon2.jpg"
+                },
+                {
+                    "name": "Folding Dining Table",
+                    "url": "/folding-dining-table-sets?catid=51&fastShipVal=51&pricerange=Under-29999",
+                    "image": "/images/dining/icon6.jpg?v=45"
+                },
+                {
+                    "name": "Dining Chairs",
+                    "url": "/dining-chairs?catid=383,383&fastShipVal=383,383&pricerange=Under-9999,10000-14999",
+                    "image": "/images/dining/icon8.jpg"
+                }
+            ]
+        },
+        {
+            "category": "Study & Office",
+            "items": [
+                {
+                    "name": "Study Tables",
+                    "url": "/study-tables?catid=29&sort=p.best_seller&order=DESC&pricerange=Under-2499,3000-3499,4000-4499,4500-4999,5000-5499,5500-5999",
+                    "image": "/images/study-room/icon1.jpg"
+                },
+                {
+                    "name": "Office Tables",
+                    "url": "/office-tables?catid=681&sort=p.best_seller&order=DESC&pricerange=Under-19999",
+                    "image": "/images/study-room/icon2.jpg"
+                },
+                {
+                    "name": "File Cabinets",
+                    "url": "/file-cabinets?catid=1140&fastShipVal=1140&pricerange=Under-9999,10000-19999",
+                    "image": "/images/study-room/icon10.jpg"
+                },
+                {
+                    "name": "Office Chairs",
+                    "url": "office-chairs?catid=674&sort=p.best_seller&order=DESC&pricerange=Under-9999",
+                    "image": "/images/study-room/icon7.jpg"
+                }
+            ]
+        }
+    ]
+}

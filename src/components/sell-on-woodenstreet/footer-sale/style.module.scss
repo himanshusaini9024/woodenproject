@@ -1,0 +1,51 @@
+
+.footer-sale{
+  display: none;
+}
+
+//  Mobile
+
+@media (max-width:767px) {
+
+  .footer-sale {
+    background: #fff;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    bottom: 0px;
+    left: 0;
+    width: 100%;
+    z-index: 9;  
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.3);
+     .footer-list {
+      text-align: left;
+      padding: 12px 8px 12px 45px;
+      width: 50%;
+      text-transform: capitalize;
+      position: relative;
+      color: #333;
+      &.store-list{
+        background: #FFF4F2;
+      }
+      svg{
+        display: inline-block;
+      position: absolute;
+      left: 12px;
+      top: 10px;
+      }
+      p{
+        font-size: 13px;
+        font-family: 'robotomedium';
+      letter-spacing: 0.02em;
+      line-height: 1.15;
+      span{
+        display: block;
+        color: #E27A34;
+      }
+      }
+  }
+  }
+
+}
+

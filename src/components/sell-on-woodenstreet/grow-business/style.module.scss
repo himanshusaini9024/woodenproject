@@ -1,0 +1,372 @@
+.grow-business-inner {
+    border-bottom: 1px solid #dadada;
+    margin-top: 50px;
+
+
+
+    .heading {
+        margin-bottom: 20px;
+
+        .common-text {
+
+            text-align: center;
+            font-size: 1.875rem;
+            color: #000;
+            margin-bottom: 0px;
+            border: none;
+            line-height: normal;
+            overflow: hidden;
+            font-family: 'robotolight';
+            margin: 0;
+            font-weight: 400;
+
+            strong {
+                font-family: 'robotomedium';
+                font-weight: 400;
+            }
+        }
+
+        p {
+            font-size: .875rem;
+            line-height: 25px;
+            text-align: center !important;
+            padding: 15px 0;
+            font-family: 'robotolight';
+
+        }
+
+
+        .sellon-icons-heading {
+            background-image: url('/images/sell-on-wooden/sell-icons.png');
+            background-repeat: no-repeat;
+            background-position: 0 -213px;
+            display: block;
+            width: 55px;
+            height: 17px;
+            margin: 10px auto;
+
+        }
+    }
+
+    .grow-circle-main {
+        display: flex;
+        position: relative;
+        margin-top: 30px;
+
+        .grow-img {
+            width: 1005px;
+            height: 444px;
+            display: inline-block;
+            margin: 0 auto;
+        }
+
+        .grow-process {
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 0;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            font-family: 'robotoregular';
+            font-size: 14px;
+            line-height: normal;
+
+            .million {
+                top: 85px;
+                left: 0;
+                right: 0;
+            }
+
+            .support {
+                top: 250px;
+                left: 240px;
+            }
+
+            .shipping {
+                top: 275px;
+                right: 200px;
+            }
+
+            .contact {
+                top: 320px;
+                left: 0px;
+                right: 0px;
+                text-align: center;
+
+                .number {
+                    color: #000;
+                    font-size: 1.25rem;
+                    display: inline-block;
+                    font-family: 'robotomedium';
+
+                    small {
+                        font-size: 1.125rem;
+                        display: inline-block;
+                        font-family: 'robotolight';
+                    }
+                }
+            }
+
+            li {
+                position: absolute;
+                width: 262px;
+                margin: 0 auto;
+
+                span {
+                    font-size: 1.125rem;
+                    color: #e57200;
+                    font-family: 'robotomedium';
+                    display: block;
+                    padding-top: 10px;
+                    text-align: center;
+                }
+
+                p {
+
+                    font-size: .875rem;
+                    color: #000;
+                    line-height: 25px;
+                    text-align: center;
+                    font-family: 'robotolight';
+                }
+            }
+        }
+
+    }
+
+    .btn-selling {
+        background: #e57200;
+        font-size: .9375rem;
+        margin-top: 20px;
+        color: #fff;
+        display: inline-block;
+        padding: 12px 40px;
+        -moz-border-radius: 3px;
+        -webkit-border-radius: 3px;
+        -khtml-border-radius: 3px;
+        border-radius: 3px;
+        box-sizing: border-box;
+
+        &:hover {
+            background: #cb661d;
+        }
+    }
+}
+
+.grow-business-mobile {
+    display: none;
+}
+
+// Mobile section
+@media (max-width:1280px) {
+    .grow-business-inner {
+        .grow-circle-main {
+            .grow-process {
+                .support {
+                    left: 177px;
+
+                }
+
+                .shipping {
+                    right: 158px;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width:1160px) {
+    .grow-business-inner {
+        .grow-circle-main {
+            .grow-process {
+                .support {
+                    left: 68px;
+
+                }
+
+                .shipping {
+                    right: 66px;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width:991px) {
+    .grow-business-inner {
+        .btn-selling {
+            margin-top: 15px;
+        }
+
+        .grow-circle-main {
+            max-width: 730px;
+            margin-left: auto;
+            margin-right: auto;
+
+            .grow-img {
+                height: 335px;
+                width: 100%;
+            }
+
+            .grow-process {
+                li {
+                    width: 210px;
+
+                    p {
+                        font-size: 12px;
+                        line-height: 20px;
+                    }
+
+                    span {
+                        font-size: 14px;
+                    }
+                }
+
+                .million {
+                    top: 63px;
+                }
+
+                .support {
+                    left: 39px;
+                    top: 188px;
+                }
+
+                .shipping {
+                    right: 38px;
+                    top: 203px;
+                }
+
+                .contact {
+                    top: 233px;
+
+                    .number {
+                        font-size: 16px;
+
+                        small {
+                            font-size: 14px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width:767px) {
+    .grow-business-inner {
+        display: none;
+    }
+
+    .grow-business-mobile {
+        padding: 25px 0;
+        text-align: center;
+        background: #fff;
+        display: block;
+
+        .heading {
+            h2 {
+                font-size: 23px;
+                text-align: center;
+                position: relative;
+                margin-top: 0;
+                margin-bottom: 10px;
+                position: relative;
+                font-family: 'pangrammedium';
+                color: #333;
+
+                &::after {
+                    content: "";
+                    width: 120px;
+                    height: 1px;
+                    background: #a8a8a8;
+                    margin: 7px auto 0;
+                    display: block;
+                }
+            }
+
+            p {
+                font-family: 'pangramregular';
+                padding: 0;
+                text-align: center;
+                font-size: 14px;
+                line-height: 20px;
+                color: #646464;
+                letter-spacing: 0.02em;
+            }
+        }
+
+        .business-option {
+            overflow: hidden;
+
+            .common-slider {
+                overflow: auto;
+                white-space: nowrap;
+                padding: 25px 0;
+                margin-bottom: 0;
+                margin-right: -10px;
+
+                li {
+                    width: 255px;
+                    display: inline-table;
+                    vertical-align: top;
+                    padding: 15px;
+                    border: 1px solid #e7e7e7;
+                    margin-right: 15px;
+                    border-radius: 3px;
+                    min-height: 185px;
+
+                    img {
+                        width: 60px;
+                        height: 60px;
+                    }
+
+                    span {
+                        font-size: 0.9375rem;
+                        padding: 10px 0 5px;
+                        display: block;
+                        font-family: 'pangrammedium';
+                        color: #333;
+                        line-height: 18px;
+                        letter-spacing: 0.02em;
+                    }
+
+                    p {
+                        font-family: 'pangramregular';
+                        white-space: normal;
+                        font-size: 13px;
+                        color: #646464;
+                        line-height: 18px;
+                    }
+                }
+            }
+        }
+
+        .btn {
+            background: #E37a34;
+            padding: 10px 0;
+            display: inline-block;
+            width: 185px;
+            color: #fff;
+            border-radius: 3px;
+            text-transform: uppercase;
+            font-family: 'pangrammedium';
+            font-size: 16px;
+            letter-spacing: 0.02em;
+        }
+
+        .number {
+            padding-top: 20px;
+            font-size: 20px;
+            font-family: 'pangrammedium';
+            color: #333;
+
+            span {
+                color: #E37a34;
+            }
+        }
+
+
+
+    }
+}

@@ -1,0 +1,75 @@
+.exploresofasection{
+    padding: 40px 0px;
+    background-color: #f5faff;
+  
+    .exploresofainner{
+        max-width: 96%;
+        margin: auto;
+    }
+    .exploresofaheading{
+        margin-bottom: 20px;
+        text-align: center;
+        h2{
+            font-size: 28px;
+            line-height: 32px;
+            color: #333333;
+            font-weight: 500;
+            font-family: pangrammedium;
+            margin: 0px 0px 4px;
+        }
+        p{
+            font-size: 14px;
+            line-height: 20px;
+            font-family: pangramregular;
+            color: #515151;
+            font-weight: 400;
+            letter-spacing: 0.02em;
+            margin: 0px;
+        }
+      
+    }
+    .exploresofacard{
+       display: block;
+       margin-bottom: 20px;
+       background-color: #fff;
+       padding: 4px;
+       box-shadow: 0 2px 4px rgba(0, 0, 0, .1);
+       transition: .3s all ease;
+       border-radius: 4px;
+        .exploresofaimg{
+            img{
+                width: 100%;
+                height: auto;
+            }
+        }
+   
+        .exploresofatext{
+            padding: 8px;
+            text-align: center;
+            p{
+                font-size: 13px;
+                line-height: 20px;
+                color: #515151;
+                letter-spacing: .05em;
+                font-weight: 300;
+                margin: 0px;
+                font-family: pangramregular;
+            }
+            h4{
+                font-family: "pangrammedium";
+                font-size: 15px;
+                line-height: 20px;
+                color: #333333;
+                font-weight: 500;
+                letter-spacing: .05em;
+                margin: 0px 0px 3px;
+            }
+        }
+
+        &:hover{
+            box-shadow: 0 4px 8px rgba(0, 0, 0, .1);
+            margin-top: -3px;
+        }
+    }
+}
+

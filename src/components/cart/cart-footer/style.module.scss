@@ -1,0 +1,41 @@
+.cart-footer {
+    background: #fff;
+    position: relative;
+    left: 0;
+    right: 0px;
+    bottom: 0;
+    width: 100%;
+    overflow: hidden;
+    padding: 20px 0;
+    // border-top: 1px solid #E7E7E7;
+    z-index: 5;
+    .cart-footer-content{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+
+    }
+    .left{
+        span{
+            font-size: 15px;
+            color: #646464;
+            line-height: 18px;
+            font-weight: 400;
+            display: inline-block;
+            letter-spacing: 0.5px;
+            font-family: "pangramregular";
+        }
+    }
+    .right {
+        .pay-img{
+            margin-left: 5px;
+            display: inline-block;
+              img{
+            height: auto;
+        }
+        }
+      
+    }
+}
+

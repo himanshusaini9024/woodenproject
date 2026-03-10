@@ -1,0 +1,349 @@
+.moduleCategorySection {
+  padding: 40px 0 80px 0;
+  background-color: #f5f5f5;
+
+  .container1295 {
+    max-width: 1325px;
+    width: 100%;
+    padding: 0 15px;
+    margin: 0 auto;
+  }
+
+  .filterSortRow {
+    margin-bottom: 20px;
+
+    .filterRow,
+    .sortRow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    label {
+      font-size: 14px;
+      font-weight: 800;
+      line-height: 16px;
+      color: #333333;
+      display: block;
+      margin-right: 22px;
+      font-family: 'pangramregular';
+    }
+
+    ul {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      margin: 0 -7px;
+    }
+
+    .selectForm {
+      padding: 0 7px;
+
+      select {
+        border: 1px solid #d1d1d1;
+        border-radius: 100px;
+        padding: 9px 50px 9px 14px;
+        background-color: transparent;
+        color: #333333;
+        font-size: 12px;
+        font-weight: 400;
+        line-height: 16px;
+        text-transform: capitalize;
+        font-family: 'pangramregular';
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        background-image: url(/images/module-kitchen/downarrow.svg);
+        background-repeat: no-repeat;
+        background-position: 90% 12px;
+        background-size: 15px;
+        cursor: pointer;
+      }
+    }
+
+    .sortRow {
+      justify-content: flex-end;
+    }
+  }
+
+
+  .moduleCategoryCol {
+    padding: 10px;
+    background-color: #fff;
+    box-shadow: 0px 1px 6px 0px #0000001a;
+    border-radius: 4px;
+    height: 100%;
+    display: block;
+    transition: all 0.2s;
+    min-height: 420px;
+    height: 420px;
+
+    .moduleCategoryImg {
+      width: 100%;
+      margin-bottom: 10px;
+      position: relative;
+
+      .quickView {
+        border: 1px solid #E27A34;
+        padding: 10px;
+        font-size: 14px;
+        font-family: 'pangrammedium';
+        letter-spacing: 0.02em;
+        color: #fff;
+        transition: 0.3s all ease-in-out;
+        max-width: 150px;
+        border-radius: 50px;
+        opacity: 0;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        text-align: center;
+        background: #E27A34;
+      }
+
+      &:hover {
+        .quickView {
+          opacity: 1;
+          bottom: 15%;
+        }
+      }
+    }
+
+    .moduleCategoryCont {
+      p {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 18px;
+        color: #333333;
+        font-family: 'pangramregular';
+      }
+    }
+
+    &.startProject {
+      padding: 0;
+      position: relative;
+
+      .moduleCategoryImg {
+        margin-bottom: 0;
+        height: 100%;
+      }
+
+      .moduleCategoryCont {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        margin: 0 auto;
+        bottom: 13px;
+        max-width: 288px;
+        width: 100%;
+        margin: 0 auto;
+        text-align: center;
+        color: #fff;
+
+        h2 {
+          font-size: 31px;
+          font-weight: 800;
+          line-height: 28px;
+          margin: 0 0 3px 0;
+          font-family: 'Abhay-Libre Bold';
+        }
+
+        p {
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 18px;
+          letter-spacing: 2%;
+          color: #fff;
+        }
+
+        .projectBtn {
+          margin: 12px 0;
+
+          a {
+            font-size: 15px;
+            font-weight: 500;
+            line-height: 17.58px;
+            letter-spacing: 0.01em;
+            text-align: center;
+            margin: 0;
+          }
+        }
+      }
+    }
+
+    &.hover {
+      .moduleCategoryImg {
+        img {
+          transform: scale(1.01);
+        }
+      }
+
+      .moduleCategoryCont {
+        p {
+          color: #000;
+        }
+      }
+    }
+  }
+
+
+  .loadBtn {
+    margin: 55px auto 0 auto;
+    text-align: center;
+
+    a {
+      font-size: 18px;
+      line-height: 24px;
+      font-weight: 500;
+      font-family: 'pangramregular';
+      padding: 8px 44px;
+      border-radius: 100px;
+      margin: 0;
+    }
+  }
+}
+
+.description {
+  margin: 20px auto;
+
+  li {
+    display: flex;
+    font-family: 'pangrammedium';
+    color: #333;
+    padding: 0 0 10px;
+  }
+
+  p {
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+    width: 140px;
+  }
+
+  span {
+    font-family: 'pangramregular';
+    color: #515151;
+    position: relative;
+    padding-left: 10px;
+
+  }
+
+  span::before {
+    content: ':';
+    display: inline-block;
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+}
+
+@media screen and (min-width: 1366px) and (max-width: 1430px) {
+  .moduleCategorySection {
+
+    .moduleCategoryCol {
+      min-height: 380px;
+      height: 380px;
+    }
+
+  }
+}
+
+@media (max-width: 1170px) {
+  .moduleCategorySection {
+    .filterSortRow {
+      label {
+        margin-right: 8px;
+      }
+
+      ul {
+        margin: 0;
+      }
+
+      .selectForm {
+        padding: 0 3px;
+
+        select {
+          padding: 9px 30px 9px 14px;
+          background-position: 90% 12px;
+          background-size: 13px;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 991px) {
+  .moduleCategorySection {
+    padding: 20px 0;
+
+    .filterSortRow {
+      display: none;
+    }
+
+
+    .moduleCategoryCol {
+      &.startProject {
+        .moduleCategoryCont {
+          padding: 5px;
+
+          h2 {
+            font-size: 20px;
+            line-height: 1.2;
+          }
+
+          p {
+            font-size: 12px;
+            line-height: 1.1;
+          }
+
+          .projectBtn {
+            margin: 12px 0;
+
+            a {
+              font-size: 12px;
+              line-height: 1;
+              padding: 10px 15px;
+            }
+          }
+        }
+      }
+    }
+
+
+    .loadBtn {
+      margin: 30px auto 5px auto;
+
+      a {
+        padding: 10px 37px;
+        font-size: 16px;
+        line-height: 18px;
+        font-weight: 500;
+      }
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .moduleCategorySection {
+
+    .moduleCategoryCol {
+      padding: 5px;
+      min-height: 330px;
+      height: 330px;
+
+      .moduleCategoryImg .quickView {
+        opacity: 1;
+        bottom: 15%;
+        bottom: 65px;
+      }
+
+      .moduleCategoryCont {
+        p {
+          font-size: 13px;
+        }
+      }
+    }
+
+  }
+}

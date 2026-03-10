@@ -1,0 +1,495 @@
+.category-filter {
+  width: 100%;
+  text-align: center;
+  background: #f3601d;
+  padding: 20px 0 15px;
+  overflow: hidden;
+}
+.common-details.container-1200 {
+  padding: 0 !important;
+}
+.category-filter .heading {
+  font-size: 0.9375rem;
+  padding: 0 10px 0;
+  color: #fff;
+  text-align: left;
+}
+.category-filter .more-beds {
+  white-space: nowrap;
+  overflow: scroll;
+  padding: 10px 0px 1.923rem 10px;
+  margin-bottom: -1.923rem;
+}
+.category-filter .more-beds li {
+  text-transform: uppercase;
+  border-radius: 3px;
+  display: inline-block;
+  margin: 0 5px 0 0;
+  padding: 6px 10px;
+  border: 1px solid #fff;
+}
+.category-filter .more-beds li a {
+  color: #fff;
+  font-size: 0.75rem;
+  display: block;
+  padding: 2px 8px;
+}
+.category-filter .more-beds .active a {
+  color: #000;
+}
+
+.category-filter .more-beds .active {
+  background: #fff;
+}
+.clearfix:before,
+.clearfix:after {
+  content: '';
+  display: table;
+}
+.clearfix:after {
+  clear: both;
+}
+body {
+  font-size: 14px;
+}
+.container {
+  padding: 0 10px;
+}
+.bulk-furniture {
+  line-height: normal;
+}
+.bulk-furniture .in .heading {
+  font-size: 1.125rem;
+  text-align: center;
+  padding: 20px 15px 15px;
+}
+.bulk-furniture .in .heading p {
+  font-size: 0.875rem;
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  position: relative;
+}
+.bulk-furniture .in .heading p:before {
+  width: 120px;
+  height: 1px;
+  content: '';
+  background: #a8a8a8;
+  margin: 8px auto;
+  display: block;
+}
+.bulk-furniture .consultation-btn {
+  padding: 10px 25px;
+  display: inline-block;
+  text-transform: uppercase;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+  color: #fff;
+  margin-top: 20px;
+  background-image: linear-gradient(
+    to right,
+    #f0931a 0%,
+    #fe5430 41%,
+    #f0931a 100%
+  );
+  background-size: 200% auto;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+}
+.bulk-furniture .sub-head {
+  position: relative;
+}
+.bulk-furniture .sub-head:before {
+  border-bottom: 1px solid #a8a8a8;
+  content: '';
+  position: absolute;
+  margin: auto;
+  width: 120px;
+  left: 0;
+  right: 0;
+  bottom: 5px;
+}
+.bulk-furniture .slick-prev,
+.bulk-furniture .slick-next {
+  z-index: 1;
+  top: 35%;
+  position: absolute;
+  font-size: 0px;
+  background: rgba(111, 112, 107, 0.8);
+  width: 30px;
+  height: 45px;
+  -moz-border-radius: 0 3px 3px 0;
+  -webkit-border-radius: 0 3px 3px 0;
+  -khtml-border-radius: 0 3px 3px 0;
+  border-radius: 0 3px 3px 0;
+}
+.bulk-furniture .slick-prev:before,
+.bulk-furniture .slick-next:before {
+  border: solid #fff;
+  border-width: 0 3px 3px 0;
+  padding: 4px;
+  content: '';
+  position: inherit;
+  top: 16px;
+  left: 10px;
+}
+.bulk-furniture .slick-prev {
+  left: 0;
+}
+.bulk-furniture .slick-prev:before {
+  -webkit-transform: rotate(-220deg);
+  -moz-transform: rotate(-220deg);
+  -ms-transform: rotate(-220deg);
+  -o-transform: rotate(-220deg);
+  transform: rotate(-220deg);
+}
+.bulk-furniture .slick-next {
+  right: 0;
+  -moz-border-radius: 3px 0 0 3px;
+  -webkit-border-radius: 3px 0 0 3px;
+  -khtml-border-radius: 3px 0 0 3px;
+  border-radius: 3px 0 0 3px;
+}
+.bulk-furniture .slick-next:before {
+  -webkit-transform: rotate(-48deg);
+  -moz-transform: rotate(-48deg);
+  -ms-transform: rotate(-48deg);
+  -o-transform: rotate(-48deg);
+  transform: rotate(-48deg);
+}
+.bulk-furniture .call {
+  color: #fff;
+  padding-top: 5px;
+  display: block;
+  font-size: 1.0625rem;
+  font-family: 'robotomedium', Arial, Helvetica, sans-serif;
+}
+.bulk-furniture .call span {
+  color: #fbce00;
+}
+.bulk-furniture .common-text {
+  margin: 20px 10px !important;
+}
+.full-house-detail {
+  background: #fff;
+}
+.full-house-detail .banner-twobhk {
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/mobile/images-m/two-bhk/top-banner.jpg')
+    no-repeat 0 0/100% 100%;
+  padding: 65px 10px;
+  text-align: center;
+  color: #fff;
+}
+.full-house-detail .banner-twobhk .consultation-btn {
+  text-transform: capitalize;
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  margin-top: 5px;
+  padding: 7px 15px;
+}
+.full-house-detail .banner-twobhk .consultation-btn strong {
+  font-size: 20px;
+  padding-left: 10px;
+  vertical-align: sub;
+  color: #fff;
+}
+.full-house-detail .banner-twobhk .banner-heading {
+  font-size: 1.875rem;
+}
+.full-house-detail .banner-twobhk.banner-tthree {
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/mobile/images-m/two-bhk/three-bhk-banner.jpg')
+    no-repeat 0 0/100% 100%;
+}
+.full-house-detail .category-filter {
+  text-align: left;
+}
+.full-house-detail .all-package {
+  overflow: hidden;
+  text-align: center;
+  padding: 15px 0 30px;
+  background: #fff;
+}
+.full-house-detail .all-package-list {
+  padding: 15px 0 40px;
+  overflow: scroll;
+  white-space: nowrap;
+  margin-bottom: -40px;
+  padding-left: 10px;
+  margin-left: 0 !important;
+}
+.full-house-detail .all-package-list li {
+  border: 1px solid #7e614f;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  width: 150px;
+  display: inline-block;
+  vertical-align: top;
+  padding: 20px 10px;
+  white-space: normal;
+  margin-right: 10px;
+}
+.full-house-detail .all-package-list li .title {
+  display: block;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  padding: 0 0 10px;
+  border-bottom: 1px solid #e5e5e5;
+  margin-bottom: 8px;
+}
+.full-house-detail .all-package-list li span {
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+}
+.full-house-detail .all-package-list li strong {
+  display: block;
+  font-size: 1.5rem;
+  padding-top: 5px;
+}
+.full-house-detail .all-package-list li a {
+  background: #965a38;
+  color: #fff;
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  display: inline-block;
+  padding: 4px 10px;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  margin-top: 10px;
+}
+.full-house-detail .all-package-list .silver {
+  border-color: #a8a8a8;
+}
+.full-house-detail .all-package-list .silver a {
+  background: #a8a8a8;
+}
+.full-house-detail .all-package-list .gold {
+  border-color: #c98910;
+}
+.full-house-detail .all-package-list .gold a {
+  background: #c98910;
+}
+.full-house-detail .all-package-list .platinum {
+  border-color: #a8a8a8;
+}
+.full-house-detail .all-package-list .platinum a {
+  background: #a8a8a8;
+}
+.full-house-detail .bronze-package {
+  margin-bottom: 30px;
+  background: #f8f8f8;
+  padding-bottom: 20px;
+}
+.full-house-detail .bronze-package .tabs {
+  text-align: center;
+}
+.full-house-detail .bronze-package .tabs .tab-links {
+  padding: 20px 0 10px;
+  border-bottom: 1px solid #e5e5e5;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+.full-house-detail .bronze-package .tabs .tab-links ul {
+  justify-content: space-between;
+  white-space: nowrap;
+  overflow: auto;
+  padding-bottom: 20px;
+  margin-bottom: -20px;
+  margin-left: 0 !important;
+}
+.full-house-detail .bronze-package .tabs .tab-links ul li {
+  text-align: center;
+  display: inline-block;
+  width: 100px;
+}
+.full-house-detail .bronze-package .tabs .tab-links ul li a {
+  color: #000;
+}
+.full-house-detail .bronze-package .tabs .tab-links ul .active a {
+  border-bottom: 2px solid #f3601d;
+  padding-bottom: 8px;
+  color: #f3601d;
+}
+.full-house-detail .bronze-package .tabs .tab-content .tab {
+  display: none;
+}
+.full-house-detail .bronze-package .tabs .tab-content .tab.active {
+  display: block;
+}
+.full-house-detail .bronze-package .prod-name {
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  padding: 10px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  background: #fff;
+}
+.full-house-detail .package-details {
+  padding: 0 10px;
+}
+.full-house-detail .package-details .top {
+  text-align: center;
+  font-size: 1rem;
+  padding: 10px 0;
+}
+.full-house-detail .package-details .btn-callback {
+  background: #f4611e;
+  display: block;
+  color: #fff;
+  padding: 8px 20px;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border-radius: 3px;
+  text-transform: uppercase;
+  width: 200px;
+  text-align: center;
+  margin: 20px auto 0;
+}
+.full-house-detail .details {
+  padding-top: 5px;
+}
+.full-house-detail .details li {
+  font-size: 0.8125rem;
+  font-family: 'robotoregular', Arial, Helvetica, sans-serif;
+  color: #545454;
+  padding-bottom: 3px;
+}
+.full-house-detail .details span {
+  float: right;
+}
+.full-house-detail .accordion_example1 .accordion_in {
+  margin-bottom: 10px;
+  background: #fff;
+  padding: 10px;
+}
+.full-house-detail .accordion_example1 .accordion_in .acc_head {
+  position: relative;
+  font-size: 0.875rem;
+  color: #000;
+  display: block;
+  cursor: pointer;
+}
+.full-house-detail .accordion_example1 .accordion_in .acc_icon_expand:before {
+  content: '';
+  right: 5px;
+  top: 5px;
+  position: absolute;
+  -webkit-transform: rotate(-45deg);
+  -moz-transform: rotate(-45deg);
+  -ms-transform: rotate(-45deg);
+  -o-transform: rotate(-45deg);
+  transform: rotate(-45deg);
+  border: solid #828282;
+  border-width: 0 2px 2px 0;
+  padding: 3px;
+}
+.full-house-detail .accordion_example1 .accordion_in .acc_content {
+  border: 0;
+  line-height: 22px;
+  padding: 10px 0;
+  display: none;
+  background: none;
+}
+.full-house-detail
+  .accordion_example1
+  .accordion_in.acc_active
+  .acc_icon_expand:before {
+  -webkit-transform: rotate(45deg);
+  -moz-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  -o-transform: rotate(45deg);
+  transform: rotate(45deg);
+  border-color: #f4611e;
+}
+.full-house-detail .accordion_example1 .accordion_in.acc_active .acc_content {
+  display: block;
+}
+.slick-slider {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -ms-touch-action: pan-y;
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+}
+.slick-list {
+  position: relative;
+  overflow: hidden;
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+.slick-list:focus {
+  outline: none;
+}
+.slick-list.dragging {
+  cursor: pointer;
+  cursor: hand;
+}
+.slick-slider .slick-track,
+.slick-slider .slick-list {
+  -webkit-transform: translate3d(0, 0, 0);
+  -moz-transform: translate3d(0, 0, 0);
+  -ms-transform: translate3d(0, 0, 0);
+  -o-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
+}
+.slick-track {
+  position: relative;
+  left: 0;
+  top: 0;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.slick-track:before,
+.slick-track:after {
+  content: '';
+  display: table;
+}
+.slick-track:after {
+  clear: both;
+}
+.slick-loading .slick-track {
+  visibility: hidden;
+}
+.slick-slide {
+  float: left;
+  height: 100%;
+  min-height: 1px;
+  display: none;
+}
+[dir='rtl'] .slick-slide {
+  float: right;
+}
+.slick-slide img {
+  display: block;
+}
+.slick-slide.slick-loading img {
+  display: none;
+}
+.slick-slide.dragging img {
+  pointer-events: none;
+}
+.slick-initialized .slick-slide {
+  display: block;
+}
+.slick-loading .slick-slide {
+  visibility: hidden;
+}
+.slick-vertical .slick-slide {
+  display: block;
+  height: auto;
+  border: 1px solid transparent;
+}
+.slick-arrow.slick-hidden {
+  display: none;
+}
+/*# sourceMappingURL=full-house-detail.css.map */

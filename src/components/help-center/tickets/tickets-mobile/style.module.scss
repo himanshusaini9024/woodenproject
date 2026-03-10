@@ -1,0 +1,48 @@
+
+.tickelist {
+    padding-bottom: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 14px !important;
+
+    .type {
+        border: none;
+        font-size: 13px;
+        padding: 10px 10px 0px 10px;
+    }
+
+    .date {
+        span {
+            display: block;
+        }
+    }
+    .flex {
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+    }
+}
+
+.orders {
+    background: #fff;
+    color: #3D3D3D;
+    margin-bottom: 15px;
+    // box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.1);
+
+    .flex {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+        border-bottom: 1px solid #e5e5e5;
+
+        span {
+            font-family: "robotomedium", Arial, Helvetica, sans-serif;
+        }
+    }
+}
+
+
+
+

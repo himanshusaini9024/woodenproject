@@ -1,0 +1,116 @@
+.arrivalsection {
+    padding: 30px 10px;
+    border-top: 1px solid #e7e7e7;
+
+    .head-title {
+        font-size: 20px;
+        line-height: 20px;
+        color: #333333;
+        letter-spacing: 0.02em;
+        font-family: "pangrammedium";
+        margin: 0px 0px 2px;
+        text-transform: capitalize;
+        text-align: center;
+    }
+
+    .sub-title {
+        font-size: 13px;
+        line-height: 20px;
+        font-family: "pangramregular";
+        color: #646464;
+        margin-bottom: 15px;
+        text-align: center;
+        letter-spacing: 0.02em;
+    }
+
+    .arrivalcontent {
+        overflow: auto;
+        white-space: nowrap;
+        margin-right: -10px;
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+    }
+
+    .arrivalcard {
+        display: inline-block;
+        overflow: hidden;
+        margin-right: 10px;
+        width: 65%;
+
+        figure {
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 5px;
+
+            &:before {
+                padding-top: 86%;
+                content: "";
+                display: block;
+            }
+
+            img {
+                position: absolute;
+                top: 0;
+                bottom: 0;
+                right: 0;
+                left: 0;
+                margin: auto;
+                width: auto;
+                height: auto;
+                border-radius: 3px;
+                transform: scale(1);
+                transition: 0.3s all ease-in-out;
+            }
+        }
+
+        .name {
+            font-size: 14px;
+            line-height: 20px;
+            color: #333333;
+            letter-spacing: 0.01em;
+            margin: 0 0 1px;
+            font-family: "pangramregular";
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .price {
+            font-family: "pangrammedium";
+            font-size: 14px;
+            line-height: 20px;
+            color: #333333;
+            letter-spacing: 0.01em;
+        }
+
+        .offprice,
+        .discountoff {
+            font-family: "pangramregular";
+            display: inline-block;
+            font-size: 13px;
+        }
+
+        .offprice {
+            color: #646464;
+            margin: 0 4px;
+        }
+
+        .discountoff {
+            color: #4CAF4F;
+        }
+
+        &:hover {
+            figure {
+                img {
+                    transform: scale(1.04);
+                }
+            }
+
+            .name {
+                color: #e57200;
+            }
+        }
+    }
+}

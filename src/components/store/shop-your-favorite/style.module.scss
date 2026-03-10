@@ -1,0 +1,94 @@
+.shop-favorit-section {
+    padding: 53px 0px 0px;
+
+    .heading {
+        text-align: center;
+        margin-bottom: 54px;
+
+        .sub-title {
+            font-size: 32px;
+            line-height: 36px;
+            font-weight: 800;
+            font-family: "Abhay-Libre Extra Bold";
+            letter-spacing: 0.05px;
+            color: #333;
+            margin: 0 0px 1px;
+        }
+        h2 {
+            font-size: 32px;
+            line-height: 36px;
+            font-weight: 800;
+            font-family: "Abhay-Libre Extra Bold";
+            letter-spacing: 0.05px;
+            color: #333;
+            margin: 0 0px 1px;
+        }
+
+        p {
+            font-size: 14px;
+            line-height: 18px;
+            color: #646464;
+            font-weight: 400;
+            font-family: "pangramregular";
+            margin: 0px;
+        }
+    }
+
+    .shop-favorit-content {
+        padding-bottom: 15px;
+    }
+
+    .shop-favorit-card {
+        margin-bottom: 40px;
+        text-align: center;
+        width: 100%;
+        max-width: 170px;
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+
+        .shop-favorit-card-img {
+            margin-bottom: 10px;
+
+            img {
+                width: auto;
+                height: auto;
+                transition: all .3s ease;
+                display: block;
+            }
+
+        }
+
+        .shop-favorit-card-text {
+            .categoryname {
+                font-size: 15px;
+                line-height: 20px;
+                color: #333333;
+                font-weight: 500;
+                font-family: 'pangrammedium';
+                text-transform: capitalize;
+                letter-spacing: 0.2px;
+                margin: 0px;
+                transition: 0.3s all ease-in-out;
+                max-width: 85%;
+            }
+        }
+
+        &:hover {
+            .shop-favorit-card-img {
+                img {
+                    opacity: .8;
+                }
+            }
+
+            .shop-favorit-card-text {
+                .categoryname {
+                    color: #E27A34;
+                }
+            }
+
+        }
+    }
+
+
+}

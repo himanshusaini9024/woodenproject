@@ -1,0 +1,118 @@
+.store-tour-section {
+    .store-tour-heading {
+        margin-bottom: 10px;
+        max-width: 404px;
+        padding-top: 35px;
+
+        h2 {
+            font-size: 36px;
+            line-height: 40px;
+            font-weight: 800;
+            font-family: "Abhay-Libre Extra Bold";
+            letter-spacing: 0.05px;
+            color: #333;
+            margin: 0 0px 18px;
+            text-transform: capitalize;
+            position: relative;
+
+            &:after {
+                background-color: #F6DFDF;
+                position: absolute;
+                content: '';
+                width: 4px;
+                height: 64px;
+                left: -17px;
+                top: 6px;
+            }
+        }
+        .store-tour-title {
+            font-size: 36px;
+            line-height: 40px;
+            font-weight: 800;
+            font-family: "Abhay-Libre Extra Bold";
+            letter-spacing: 0.05px;
+            color: #333;
+            margin: 0 0px 18px;
+            text-transform: capitalize;
+            position: relative;
+
+            &:after {
+                background-color: #F6DFDF;
+                position: absolute;
+                content: '';
+                width: 4px;
+                height: 64px;
+                left: -17px;
+                top: 6px;
+            }
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 24px;
+            color: #333333;
+            font-weight: 500;
+            letter-spacing: 0.05px;
+            font-family: "pangrammedium";
+            margin: 0px;
+            padding-right: 59px;
+        }
+    }
+
+    .store-tour-content {
+        background-color: #FFF7F4;
+        padding: 26px 48px 30px 93px;
+        background-image: url("/images/store/store-tour-img.png");
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        border-radius: 14px;
+
+        .cust-video-img {
+            overflow: hidden;
+            position: relative;
+        }
+
+        .store-video-img {
+            width: 100%;
+            height: auto;
+            border-radius: 11px;
+            transition: all .3s ease;
+            display: block;
+        }
+
+        .cust-video-play {
+            background-color: #fffffff2;
+            border: 2px solid #FF0000;
+            border-radius: 50%;
+            width: 66px;
+            height: 66px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            z-index: 1;
+            top: 50%;
+            transform: translate(0, -50%);
+            left: 0px;
+            right: 0px;
+            margin: auto;
+
+            img {
+                width: 18px;
+            }
+        }
+    }
+}
+
+@media (max-width:991px) {
+    .store-tour-section {
+        .store-tour-heading {
+            padding-top: 15px;
+            max-width: 100%;
+        }
+
+        .store-tour-content {
+            padding: 26px 30px 30px 45px;
+        }
+    }
+}

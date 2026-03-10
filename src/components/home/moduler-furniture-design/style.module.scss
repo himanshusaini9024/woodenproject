@@ -1,0 +1,159 @@
+.modfurnituresectiopn {
+    padding: 50px 0;
+
+    .modfurnitureheading {
+        margin-bottom: 30px;
+        text-align: center;
+
+        .headingNew {
+            font-size: 38px;
+            line-height: 40px;
+            color: #333333;
+            font-family: "Abhay-Libre Bold";
+            text-transform: capitalize;
+            margin: 0px;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 20px;
+            font-family: "pangramregular";
+            color: #515151;
+            font-weight: normal;
+            letter-spacing: 0.02em;
+            margin: 0px;
+        }
+
+    }
+
+    .modfurniturbottom {
+        text-align: center;
+
+        .btn-primary {
+            text-align: center;
+            background: var(--bg-orange-light);
+            border: 1px solid var(--bg-orange-light);
+            padding: 10px 35px;
+            margin: 40px auto 0;
+            border-radius: 3px;
+            color: #fff;
+            font-size: 17px;
+            transition: 0.3s ease-in-out;
+            border: 1px solid transparent;
+            display: block;
+            font-family: "pangramregular";
+            display: inline-flex;
+            align-items: center;
+
+            img {
+                width: 18px;
+                height: 18px;
+                filter: brightness(10);
+            }
+
+            &:hover {
+                color: var(--bg-orange-light);
+                background-color: #fff;
+                border-color: var(--bg-orange-light);
+            }
+
+        }
+    }
+
+    .modfurniturecard {
+
+        .modfurnitureimg {
+
+            figure {
+                position: relative;
+                overflow: hidden;
+                border-radius: 4px;
+
+                &:before {
+                    content: "";
+                    display: block;
+                    padding-top: 86%;
+
+                }
+
+                img {
+                    position: absolute;
+                    bottom: 0;
+                    left: 0;
+                    right: 0;
+                    top: 0;
+                    margin: auto;
+                    width: auto;
+                    height: auto;
+                    transform: scale(1);
+                    transition: 0.3s ease-in-out;
+                }
+            }
+
+        }
+
+        .modfurnituretext {
+            padding: 10px 0px 0px;
+
+            p {
+                font-size: 15px;
+                line-height: 20px;
+                letter-spacing: 0.01em;
+                margin: 0px;
+                color: #515151;
+                font-family: "pangramregular";
+            }
+
+            .modfurniturename {
+                font-family: "pangrammedium";
+                font-size: 17px;
+                line-height: 21px;
+                color: #333333;
+                letter-spacing: 0.01em;
+                margin: 0px 0px 3px;
+                display: block;
+            }
+        }
+
+        &:hover {
+            .modfurnitureimg {
+                img {
+                    transform: scale(1.04);
+                }
+            }
+
+        }
+    }
+}
+
+@media (max-width:767px) {
+    .modfurnituresectiopn {
+        .modfurnitureheading {
+            margin: 0 0 30px;
+
+            h2 {
+                font-size: 30px;
+                line-height: 40px;
+            }
+
+            .headingNew {
+                font-size: 30px;
+                line-height: 40px;
+            }
+
+            p {
+                font-size: 14px;
+                line-height: 20px;
+            }
+        }
+
+    }
+
+}
+
+@media (max-width:575px) {
+    .modfurnituresectiopn {
+        padding: 40px 0;
+
+    }
+}

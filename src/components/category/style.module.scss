@@ -1,0 +1,157 @@
+@media (min-width: 768px) {
+  .category-wrapper {
+    padding-top: 59px;
+  }
+}
+
+@media screen and (max-width:767px) {
+  .category-wrapper {
+    background: #f5f5f5;
+  }
+}
+
+.fabricsofasection {
+  padding: 24px 0px 35px;
+
+  .fabricsofaheading {
+    text-align: center;
+    margin-bottom: 20px;
+
+    h2 {
+      font-size: 24px;
+      line-height: 26px;
+      color: #303837;
+      font-weight: 400;
+      letter-spacing: 3%;
+      font-family: 'pangramregular';
+      margin: 0px 0px 4px;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 22px;
+      font-family: 'pangramregular';
+      color: #646464;
+      font-weight: 400;
+      letter-spacing: 2%;
+      position: relative;
+      overflow: hidden;
+      height: 20px;
+      margin: 0px auto;
+      max-width: 829px;
+
+      b {
+        font-weight: 500;
+        color: #333;
+        font-size: 15px;
+      }
+    }
+
+    .textreadmore {
+      margin-top: 5px;
+    }
+
+    .readmore {
+      color: #e27a34;
+      position: absolute;
+      right: 0px;
+      z-index: 1;
+      top: 0px;
+      background-color: #fff;
+      padding: 1px 4px;
+      cursor: pointer;
+      //  &:after{
+      //      content: "+";
+      //      font-size: 30px;
+      //      line-height: 32px;
+      //  }
+    }
+  }
+
+  .fabricsofacard {
+    display: block;
+    margin-bottom: 10px;
+    text-align: center;
+
+    .fabricsofaimg {
+      position: relative;
+      min-height: 154px;
+
+      img {
+        width: auto;
+        height: auto;
+      }
+    }
+
+    .sofashover {
+      position: absolute;
+      left: 0px;
+      right: 0px;
+      top: 61%;
+      transform: translate(0, -61%);
+      display: none;
+      transition: all 0.3s ease-in-out;
+
+      img {
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+      }
+    }
+
+    .fabricsofatext {
+      padding: 5px 0px;
+
+      p {
+        font-size: 13px;
+        line-height: 18px;
+        color: #303837;
+        font-weight: 400;
+        margin: 0px 0px;
+        font-family: pangramregular;
+      }
+    }
+
+    &:hover {
+      .fabricsofatext {
+        p {
+          color: #000;
+        }
+      }
+
+      .sofashover {
+        display: block;
+      }
+    }
+  }
+}
+
+.d-none {
+  display: none !important;
+}
+
+.category-summery-wrapper-test {
+  animation: fadeInOut 1s ease-in-out;
+  opacity: 0;
+
+  &.visible {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@media screen and (max-width:1280px) {
+  .fabricsofasection {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}

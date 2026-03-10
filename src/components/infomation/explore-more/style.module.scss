@@ -1,0 +1,100 @@
+.explore-more-section {
+    padding: 50px 0;
+    border-bottom: 1px solid #e7e7e7;
+
+    .heading {
+        font-size: 28px;
+        text-align: center;
+        text-transform: uppercase;
+        margin-bottom: 30px;
+        color: #333;
+        text-transform: capitalize;
+        font-family: "pangrammedium";
+        margin: 0 0 20px;
+        display: block;
+        position: relative;
+    }
+
+    .flexGrid {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+        justify-content: space-between;
+        -webkit-box-align: start;
+        -ms-flex-align: start;
+        align-items: flex-start;
+        padding-top: 10px;
+
+        .leftGrid {
+            width: 50%;
+
+            img {
+                max-width: 100%;
+                height: unset !important;
+            }
+        }
+
+        .rightGrid {
+            display: grid;
+            -ms-grid-columns: 1fr 15px 1fr;
+            grid-template-columns: 1fr 1fr;
+            grid-column-gap: 15px;
+            grid-row-gap: 15px;
+            margin-left: 20px;
+            width: 59%;
+
+            .name {
+                font-size: 0.9375rem;
+                line-height: 20px;
+                color: #333333;
+                font-family: "pangrammedium";
+                letter-spacing: 0.02em;
+                margin-top: 5px;
+            }
+
+            figure {
+                overflow: hidden;
+                position: relative;
+                display: block;
+                margin: 0px;
+
+                &::before {
+                    padding-top: 69%;
+                    content: "";
+                    display: block;
+                }
+
+                img {
+                    position: absolute;
+                    right: 0;
+                    left: 0;
+                    top: 0;
+                    bottom: 0;
+                    -webkit-transition: 0.3s all ease-in-out;
+                    transition: 0.3s all ease-in-out;
+                    -webkit-transform: scale(1);
+                    transform: scale(1);
+                    margin: auto;
+                    width: auto;
+                    height: auto;
+                    border-radius: 3px;
+                }
+            }
+        }
+
+        @media screen and (max-width: 1366px) {
+            .rightGrid {
+                width: 57%;
+            }
+        }
+    }
+
+    @media screen and (max-width: 1280px) {
+        .headingNew {
+            font-size: 1.375rem;
+            line-height: 26px;
+        }
+    }
+}

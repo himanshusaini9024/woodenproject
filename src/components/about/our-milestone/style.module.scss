@@ -1,0 +1,362 @@
+// section our milestone start
+.our-milestone {
+    padding-bottom: 50px;
+    padding-top: 40px;
+    background-color: #F5F5F5;
+
+    .our-milestone-title {
+        max-width: 33%;
+
+        // padding-bottom: 30px;
+        h2 {
+            font-size: 32px;
+            line-height: 36px;
+            letter-spacing: 0.5px;
+            color: #333333;
+            font-weight: 500;
+            margin-bottom: 10px;
+            margin-top: 0;
+            font-family: "pangrammedium";
+        }
+
+        p {
+            font-size: 14px;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+            line-height: 20px;
+            color: #515151;
+            font-family: "pangramregular";
+        }
+    }
+
+    .our-milestone-details {
+        position: relative;
+        padding: 30px 0px 0px;
+
+
+        ul {
+            cursor: move;
+            display: flex;
+            align-items: flex-end;
+            list-style: none;
+            overflow-x: scroll;
+            overflow-y: hidden;
+            padding-bottom: 70px;
+
+            &::-webkit-scrollbar {
+                background: transparent;        
+              }               
+              &::-webkit-scrollbar-thumb {
+                  background: transparent;
+              }
+              &::-webkit-scrollbar-track {
+                  background: transparent;
+              }
+
+            li {
+                list-style: none;
+                margin-right: 28px;
+
+                &:last-child {
+                    margin-right: 0;
+                }
+                // &:first-child{
+                //         .our-milestone-card {
+                //               width: 232px;
+                //         }
+                // }
+
+                .our-milestone-card {
+                    background-color: #fff;
+                    width: 240px;
+                    position: relative;
+                    box-shadow: 0 2px 5px rgba(0, 0, 0, .2);
+
+                    .card-img {
+                        display: flex;
+                        box-shadow: 0 2px 4px rgba(0, 0, 0, .1);
+                        padding: 8px 10px 9px;
+                        justify-content: start;
+
+                        img {
+                            max-width: 75px;
+                            height: 73px !important;
+                        }
+
+                        p {
+                            font-size: 14px;
+                            line-height: 17px;
+                            color: #333333;
+                            line-height: 17px;
+                            padding-left: 8px;
+                            font-family: "pangrammedium";
+                        }
+                    }
+
+                    .card-list {
+                        padding: 13px 30px 12px 12px;
+
+                        ul {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: flex-start;
+                            overflow: unset;
+                            padding-bottom: 20px;
+
+                            li {
+                                list-style: none;
+                                position: relative;
+                                color: #333333;
+                                display: inline-block;
+                                margin-right: 0;
+                                padding-left: 16px;
+                                font-size: 14px;
+                                line-height: 20px;
+                                font-weight: 400;
+                                letter-spacing: 0.5px;
+                                margin-bottom: 6px;
+                                font-family: "pangramregular";
+
+                                &:last-child {
+                                    margin-bottom: 0;
+                                }
+
+                                &:before {
+                                    content: '';
+                                    position: absolute;
+                                    top: 10px;
+                                    left: 0;
+                                    background-color: #333333;
+                                    height: 1px;
+                                    width: 5px;
+                                }
+                            }
+                        }
+                    }
+
+                    .card-btm {
+                        background: #515151;
+                        width: 14px;
+                        height: 14px;
+                        display: inline-block;
+                        border-radius: 100%;
+                        position: absolute;
+                        bottom: -45px;
+                        left: -6px;
+
+                        &:before {
+                            content: '';
+                            border: 1px solid #515151;
+                            top: -20px;
+                            position: absolute;
+                            height: 25px;
+                            left: 6px;
+                        }
+
+                        &:after {
+                            content: '';
+                            border: 1px solid #acacac;
+                            top: 6px;
+                            position: absolute;
+                            left: 14px;
+                            width: 260px;
+                        }
+
+                        span {
+                            font-size: 15px;
+                            line-height: 22px;
+                            letter-spacing: 2px;
+                            color: #333333;
+                            display: block;
+                            padding-top: 18px;
+                            margin-left: -12px;
+                            font-family: "pangramregular";
+                        }
+                    }
+
+
+                }
+            }
+
+        }
+    }
+
+
+}
+
+// section our milestone end
+
+@media only screen and (max-width: 1366px) {
+
+    // our milestone start
+    .our-milestone {
+        padding-bottom: 45px;
+
+        .our-milestone-title {
+            h2 {
+                font-size: 30px;
+                line-height: 32px;
+                margin-bottom: 8px;
+            }
+        }
+
+        .our-milestone-details {
+            padding: 25px 20px 0px;
+            
+        }
+
+
+    }
+
+    // our milestone end
+
+
+
+}
+
+@media only screen and (max-width: 1199px) {
+
+    // section our-milestone start
+    .our-milestone {
+        padding-bottom: 40px;
+
+        .our-milestone-title {
+            max-width: 408px;
+
+            H2 {
+                font-size: 28px;
+                line-height: 30px;
+                margin-bottom: 6px;
+            }
+
+            p {
+                line-height: 18px;
+            }
+        }
+
+        .our-milestone-details {
+            ul {
+                li {
+                    margin-right: 25px;
+                }
+            }
+        }
+    }
+
+    // section our-milestone end
+
+
+}
+
+@media only screen and (max-width: 991px) {
+    // our-milestone start
+
+    .our-milestone {
+        padding: 35px 0;
+
+        .our-milestone-title {
+            h2 {
+                font-size: 26px;
+            }
+        }
+    }
+
+    // our-milestone end
+}
+
+@media only screen and (max-width: 767px) {
+    .main-wrapper {
+        background-color: #f5f5f5;
+    }
+
+    // our milestone start
+    .our-milestone {
+        padding: 20px 10px;
+        margin-top: 31px;
+        background-color: #FAE9E6;
+        overflow: hidden;
+
+        .our-milestone-title {
+            width: 100%;
+            max-width: 100%;
+            padding-bottom: 40px;
+
+            h2 {
+                font-size: 20px;
+                font-weight: 500;
+                line-height: 26px;
+                letter-spacing: 0.5px;
+                color: #333333;
+                margin-bottom: 5px;
+            }
+
+            p {
+                color: #515151;
+                font-size: 13px;
+                letter-spacing: 0.5px;
+                line-height: 20px;
+                font-weight: 400;
+
+            }
+        }
+
+        .our-milestone-details {
+            padding-top: 0;
+            padding-left: 0;
+            margin-right: -40px;
+
+            ul {
+     
+                li {
+                    .our-milestone-card {
+                        .card-list {
+                            padding: 12px 10px 8px 10px;
+
+                            ul {
+                                li {
+                                    font-size: 12px;
+                                    line-height: 16px;
+                                    font-weight: 400;
+                                    color: #333333;
+                                    margin-bottom: 10px;
+
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    // our milestone end
+}
+
+// common css start
+.our-milestone-active .our-milestone-details {
+    overflow-x: scroll;
+    overflow-y: hidden;
+    &::-webkit-scrollbar {
+        background: transparent;        
+      }               
+      &::-webkit-scrollbar-thumb {
+          background: transparent;
+      }
+      &::-webkit-scrollbar-track {
+          background: transparent;
+      }
+}
+
+// .our-milestone-active .our-milestone-details::-webkit-scrollbar {
+//     width: 20%;
+//     height: 8px;
+// }
+
+.our-milestone-active .our-milestone-details::-webkit-scrollbar-thumb {
+    background: #888;
+}
+.our-milestone-active .our-milestone-details::-webkit-scrollbar {
+    display: none; // Safari and Chrome
+}
+
+// common css end

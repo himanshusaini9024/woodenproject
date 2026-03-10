@@ -1,0 +1,458 @@
+// ReferAFriend.module.scss
+
+.referafriend {
+    // background: #f9f9f9;
+    // font-family: Arial, sans-serif;
+}
+
+.container1440 {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 0;
+}
+
+.container1100 {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.btn {
+    background: #fff;
+    padding: 7px 30px;
+    -moz-border-radius: 4px;
+    -webkit-border-radius: 4px;
+    -khtml-border-radius: 4px;
+    border-radius: 4px;
+    font-size: .875rem;
+    font-family: "robotomedium";
+    color: #e57200;
+    text-transform: uppercase;
+}
+
+
+.btn-refer {
+    background: #e57200;
+    color: #fff !important;
+}
+
+.btnRefer {
+    background: #e57200;
+    color: #fff !important;
+}
+
+
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+
+    figure {
+        flex: 1;
+
+        a {
+            display: block;
+
+            img {
+                width: 100%;
+                height: auto;
+                display: block;
+            }
+        }
+    }
+}
+
+.howItOptions {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #e5e5e5;
+    
+
+    article {
+        text-align: center;
+        width: 48%;
+        text-align: center;
+        padding: 60px 0 0;
+        margin-bottom: 40px;
+        border-right: 1px solid #e5e5e5;
+
+        &:nth-child(2) {
+            border: 0 !important;
+        }
+
+        span {
+            font-size: 25px;
+            font-family: "robotolight";
+            color: #202020;
+        }
+
+        p {
+            font-size: 45px;
+            font-family: "robotolight";
+            padding: 30px 0;
+        }
+
+        // .btnRefer {
+        //     display: inline-block;
+        //     background-color: #007bff;
+        //     color: white;
+        //     padding: 10px 20px;
+        //     text-decoration: none;
+        //     border-radius: 5px;
+
+        //     &:hover {
+        //         background-color: #0056b3;
+        //     }
+        // }
+
+        .socialIcon {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+
+            li {
+                margin: 0 10px;
+                font-size: 24px;
+            }
+        }
+
+        small {
+            font-size: 14px;
+            color: #000;
+            font-weight: 500;
+            display: block;
+
+            a {
+                color: #e57200;
+                margin-right: 3px;
+
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+        }
+    }
+}
+
+.howItWorks {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+
+    position: relative;
+    margin-top: 45px;
+    text-align: center;
+
+    figure {
+        flex: 1;
+
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    }
+
+    .inner {
+        position: absolute;
+        left: 0;
+        bottom: 75px;
+        right: 0;
+        display: flex;
+        justify-content: space-between;
+
+        article {
+          
+                width: 30%;
+            
+            span {
+                font-size: 30px;
+                color: #4A4949;
+                font-family: "robotomedium";
+                display: block;
+            }
+
+            p {
+                font-size: 14px;
+                padding: 15px 0;
+                color: #4A4949;
+            }
+
+            // .btnRefer {
+            //     display: inline-block;
+            //     background-color: #007bff;
+            //     color: white;
+            //     padding: 10px 20px;
+            //     text-decoration: none;
+            //     border-radius: 5px;
+
+            //     &:hover {
+            //         background-color: #0056b3;
+            //     }
+            // }
+        }
+
+        
+    }
+}
+
+.inner .sliderContainer {
+    width: 30%;
+}
+
+.referafriends figure {
+    position: relative;
+    margin: 0px;
+    display: block;
+}
+
+.referafriends figure:before {
+    padding-top: 50%;
+    content: '';
+    display: block;
+}
+
+.referafriends .slideContent span {
+    font-size: 30px;
+    color: #4A4949;
+    font-family: "robotomedium";
+    display: block;
+}
+
+.referafriends .slideContent p {
+    font-size: 14px;
+    padding: 15px 0;
+    color: #4A4949;
+    padding-bottom: 0;
+}
+
+.referafriends figure img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    margin: auto;
+    width: auto;
+    max-width: 100%;
+}
+
+
+.tnc {
+    background: #fff;
+    padding: 20px 0;
+
+    article {
+        margin: 50px auto 0;
+        border-top: 1px solid #e5e5e5;
+        padding: 20px 0;
+
+        span {
+            font-size: 30px;
+            margin: 15px 0;
+            display: block;
+            color: #4A4949;
+        }
+
+        .title {
+            font-size: 20px;
+            font-family: "robotoregular";
+            margin: 7px 0;
+            color: #4A4949;
+            padding: 0;
+        }
+
+        p {
+            font-size: .875rem;
+            color: #4A4949;
+            padding-bottom: 15px;
+        }
+        
+
+        ul {
+            list-style: disc;
+            margin-left: 30px;
+
+            li {
+                font-size: 13px;
+                color: #4A4949;
+                line-height: 30px;
+            }
+        }
+    }
+}
+
+.mobileBanner {
+    display: none !important;
+}
+
+.referafriend .socialIcon { 
+    display: none !important;
+}
+
+.bannerWebHow {
+    display: block;
+}
+
+.bannerWebHowMobile {
+    display: none !important;
+}
+
+.btnweb {
+    display: block !important;
+    max-width: 210px;
+    margin: 10px auto;
+}
+.btnmobile {
+    display: none !important;
+}
+
+
+@media (max-width: 992px) {
+
+    .btnweb {
+        display: none !important;
+    }
+    .btnmobile {
+        display: block !important;
+        max-width: 210px;
+        margin: 10px auto;
+    }
+
+    .bannerWebHow {
+        display: none !important;
+    }
+    
+    .bannerWebHowMobile {
+        display: block !important;
+    }
+
+    .banner figure {
+        display: none !important;
+    }
+    .banner .mobileBanner {
+        display: block !important;
+    } 
+    
+    .howItOptions {
+        flex-direction: column;
+
+        article {
+            width: 100%;
+        }
+    }
+
+    .howItWorks {
+        flex-direction: column;
+        max-width: 100% !important;
+
+       .inner {
+        position: unset;
+        padding: 0 20px;
+        flex-direction: column;
+
+        .sliderContainer {
+            width: 100vw;
+        }
+        article {
+            width: 100vw;
+            padding-bottom: 40px;
+        }
+       }
+        
+    }
+
+
+    .referafriends figure {
+
+        position: unset;
+
+        &::before {
+            padding: 0;
+        }
+
+        img {
+            position: unset;
+        }
+    }
+
+
+    .tnc {
+        border-top: 1px solid #e5e5e5;
+        padding: 30px 15px;
+        margin-top: 20px;
+        text-align: left;
+        color: #4A4949;
+    
+        article {
+           
+
+            margin: 20px auto 0;
+                padding: 10px 0;
+                border-top: 1 solid #e5e5e5;
+            &:nth-child(1) {
+                margin: 0 auto 0;
+                border-top: 0 solid #e5e5e5;
+                padding: 0 0;
+            }
+        }
+    }
+
+    .howItOptions {
+        padding: 30px 0 0;
+
+        small {
+            display: none !important;
+        }
+
+        article {
+            padding: 0px 0;
+
+
+            p  {
+                font-size: 2.8125rem;
+                text-align: center;
+                line-height: 45px;
+                padding-top: 10px;
+                color: #494949;
+            }
+        }
+    }
+
+    .referafriend .socialIcon {
+        padding-top: 10px !important;
+        display: block !important;
+    }
+    .referafriend .socialIcon li {
+        display: inline-block;
+        margin: 20px 5px
+    }
+    
+    .referafriend .socialIcon img {
+        display: block;
+        margin: 0 auto 15px;
+        width: 45px
+    }
+    
+    .referafriend .socialIcon a {
+        font-size: .8125rem;
+        color: #494949
+    }
+    
+    .referafriend .refer_code {
+        display: none
+    }
+
+    .socialIcon a {
+        font-size: .8125rem;
+        color: #494949;
+    }
+    
+}

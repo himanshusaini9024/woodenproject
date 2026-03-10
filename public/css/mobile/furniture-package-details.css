@@ -1,0 +1,116 @@
+.clearfix {
+  *zoom: 1;
+}
+.clearfix:before,
+.clearfix:after {
+  content: '';
+  display: table;
+}
+.clearfix:after {
+  clear: both;
+}
+body {
+  font-size: 14px;
+}
+.container {
+  padding: 0 10px;
+}
+.furniture-package {
+  padding: 0;
+  background: #fff;
+}
+.furniture-package .banner img {
+  vertical-align: bottom;
+}
+.furniture-package .price {
+  background: #f4611e;
+  text-align: center;
+  color: #fff;
+  font-size: 1.0625rem;
+  padding: 8px 0;
+}
+.furniture-package .price strong {
+  font-weight: 400;
+  color: #fff;
+}
+.furniture-package .content {
+  text-align: center;
+  padding: 10px;
+  border-bottom: 1px solid #e5e5e5;
+}
+.furniture-package .content h1 {
+  font-size: 1.125rem;
+  font-weight: 400;
+  margin: 5px 0;
+}
+.furniture-package .content p {
+  font-size: 0.8125rem;
+  line-height: 24px;
+}
+.furniture-package .tab {
+  padding: 25px 0px 40px;
+  border-bottom: 1px solid #e5e5e5;
+}
+.furniture-package .title {
+  font-size: 1rem;
+  padding-bottom: 25px;
+  text-align: center;
+}
+.furniture-package .product-list {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  text-align: center;
+  margin-left: 0 !important;
+}
+.furniture-package .product-list li {
+  width: 48%;
+  margin-bottom: 15px;
+  font-size: 0.8125rem;
+  letter-spacing: 0;
+}
+.furniture-package .product-list li a {
+  color: #333;
+}
+.furniture-package .product-list figure {
+  margin-bottom: 10px;
+}
+.furniture-package .product-detail {
+  text-align: center;
+  padding-top: 10px;
+}
+.furniture-package .product-detail small {
+  display: block;
+  font-size: 0.875rem;
+}
+.furniture-package .product-detail .total-price {
+  font-size: 1.5625rem;
+  display: block;
+  color: #333;
+  padding-top: 8px;
+  padding-bottom: 10px;
+}
+.furniture-package .btn {
+  font-size: 1rem;
+  width: 300px;
+  font-family: robotoregular, Arial, Helvetica, sans-serif;
+  color: #fff;
+  background: #f4611e;
+  margin: 0 auto;
+  -moz-border-radius: 4px;
+  -webkit-border-radius: 4px;
+  -khtml-border-radius: 4px;
+  border-radius: 4px;
+  padding: 12px 0;
+  display: block;
+}
+.furniture-package .inquery {
+  text-align: center;
+  padding: 30px 0;
+}
+.furniture-package .inquery p {
+  line-height: 24px;
+}
+.furniture-package .inquery .title {
+  padding-bottom: 5px;
+}

@@ -1,0 +1,146 @@
+.hide {
+  display: none;
+}
+
+@-moz-keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-30px);
+  }
+  60% {
+    transform: translateY(-15px);
+  }
+}
+
+@-webkit-keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-30px);
+  }
+  60% {
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-30px);
+  }
+  60% {
+    transform: translateY(-15px);
+  }
+}
+
+.timesEnter {
+  padding: 40px 0;
+
+  img {
+    margin: 20px auto;
+    display: block;
+  }
+
+  .title {
+    font-size: 20px;
+    color: #fff;
+    background: #000;
+    display: inline-block;
+    padding: 5px 35px 5px 15px;
+    margin: 10px 0;
+    position: relative;
+
+    &:after {
+      position: absolute;
+      font-family: FontAwesome;
+      content: '\f0d9';
+      color: #fff;
+      font-size: 65px;
+      right: 0;
+    }
+  }
+
+  p {
+    font-size: 14px;
+    padding: 10px 0;
+  }
+
+  .cHeading {
+    font-size: 22px;
+    text-align: center;
+
+    .textOrange {
+      color: #e57200;
+    }
+
+    strong {
+      font-family: 'robotoregular';
+      font-weight: 400;
+    }
+  }
+}
+
+.bigheading {
+  text-align: center;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.h1-heading {
+  font-family: 'robotomedium';
+  font-weight: 400;
+  line-height: normal;
+  display: inline-block;
+  background: #f5f5f5;
+  padding: 10px 20px;
+  margin: 15px 0;
+}
+
+@media only screen and (max-width: 767px) {
+  .timesEnter {
+    background: #fff;
+    padding: 20px 15px;
+
+    .cHeading {
+      font-size: 14px;
+      line-height: 22px;
+    }
+
+    .title {
+      &:after {
+        display: none;
+      }
+    }
+
+    p {
+      line-height: 22px;
+    }
+  }
+
+  .h1-heading {
+    background: none;
+    font-size: 20px;
+    margin: 0;
+    padding-top: 0;
+  }
+
+  .bigheading {
+    border-bottom-color: #e2dfdf;
+  }
+}

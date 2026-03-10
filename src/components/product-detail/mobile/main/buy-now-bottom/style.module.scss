@@ -1,0 +1,109 @@
+.buy-now-bottom {
+    background: #fff;
+    padding: 10px;
+    width: 100%;
+    z-index: 9;
+    transition: all .3s ease;
+    box-shadow: 0 13px 9px 12px rgba(0, 0, 0, .5);
+
+    .shop-btn {
+        display: flex;
+        margin: 0;
+        align-items: center;
+
+        .buy-now {
+            background: #fff;
+            color: #515151;
+            border: 1px solid #a7a7a7;
+            text-transform: capitalize;
+            font-size: 14px;
+            padding: 6px;
+            border-radius: 2px;
+            display: inline-block;
+            margin: 0 5px;
+            text-align: center;
+            min-height: 42px;
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            svg {
+                width: 21px;
+                vertical-align: sub;
+                height: 20px;
+            }
+
+            &.disabled {
+                pointer-events: none;
+                opacity: 0.5;
+                cursor: not-allowed;
+                background: #e0e0e0;
+                border-color: #ccc;
+            }
+
+            &.disabled:hover {
+                content: 'Out of Stock';
+            }
+        }
+
+        .cart-old {
+            background: #515151;
+            border-color: #515151;
+            color: #fff;
+            text-transform: uppercase;
+            display: none;
+        }
+
+        .button-Buy-Now {
+            background: #E37A34;
+            border-color: #E37A34;
+            padding: 10px 0;
+            color: #fff;
+            text-transform: uppercase;
+
+            &.disabled {
+                background: #ddd;
+                border-color: #ccc;
+                color: #aaa;
+            }
+        }
+
+        .button-Add-Cart {
+            padding: 10px 0;
+            width: 15%;
+            flex: unset;
+        }
+
+        .button-pay-Now {
+            padding: 4px 0;
+            background: unset;
+            color: #515151;
+            border: 1px solid #a7a7a7;
+            text-transform: capitalize;
+            font-size: 13px;
+            flex-direction: column;
+            font-family: "pangrammedium";
+
+            small {
+                display: block;
+                font-size: 10px;
+                line-height: 12px;
+                color: #646464;
+            }
+
+            &.disabled {
+                background: unset;
+                color: #aaa;
+                border-color: #ddd;
+                pointer-events: none;
+                cursor: not-allowed;
+            }
+        }
+    }
+}
+
+.stick {
+    position: fixed;
+    bottom: 0;
+}

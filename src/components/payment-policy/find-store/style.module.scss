@@ -1,0 +1,66 @@
+.find-store-section {
+    padding: 10px;
+    margin: 10px 0px;
+
+    .find-store-inner {
+        background-image: url('/images/find-store-img.png');
+        background-size: cover;
+        background-repeat: no-repeat;
+        padding: 360px 10px 15px;
+        border-radius: 4px;
+        background-position: bottom;
+
+        .find-store-content {
+            text-align: center;
+
+            h2 {
+                font-size: 19px;
+                line-height: 23px;
+                color: #fff;
+                font-weight: 500;
+                font-family: "pangrammedium";
+                letter-spacing: 0.4px;
+                margin: 0px 0px 1px;
+                text-transform: uppercase;
+            }
+
+            p {
+                font-size: 15px;
+                line-height: 17px;
+                color: #fff;
+                font-weight: 400;
+                font-family: "pangramregular";
+                letter-spacing: 0.4px;
+                margin: 0px 0px 8px;
+
+                span {
+                    font-weight: 600;
+                    color: #FFC94C;
+                    display: inline-block;
+                    padding: 0px 2px;
+                }
+            }
+        }
+    }
+
+}
+
+@media(max-width:575px) {
+    .find-store-section {
+        .find-store-inner {
+            padding: 262px 10px 15px;
+
+        }
+
+    }
+}
+
+@media(max-width:480px) {
+    .find-store-section {
+        .find-store-inner {
+            padding: 130px 10px 15px;
+
+        }
+
+    }
+}

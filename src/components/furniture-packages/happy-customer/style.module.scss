@@ -1,0 +1,104 @@
+.happy-customer{
+    padding-bottom: 60px;
+    .customerRow{
+        align-items: center;
+    }
+    .happy-customer-left-text{
+        display: flex;
+        align-items: flex-start;
+        .left-img{
+            flex-shrink: 0;
+            img{
+                height: 130px;
+                width: 140px;
+            }
+        }
+        .left-content{
+            h2{
+                font-size: 53px;
+                line-height: normal;
+                color: #000;
+                font-family: robotomedium;
+                margin-top: 0;
+                margin-bottom: 5px;
+            }
+            p{
+                font-size: 16px;
+                font-family: robotolight;
+                line-height: normal;
+                color: #000;
+                padding-right: 50px;
+            }
+            .view-all-btn{
+                font-size: 14px;
+                line-height: normal;
+                color: #202020;
+                border: 2px solid #000;
+                margin-top: 20px;
+                text-align: center;
+                display: inline-block;
+                padding: 9px 40px;
+                transition: 0.5s ease-in-out;
+                &:hover{
+                    border: 2px solid #a1a1a1;
+                }
+            }
+        }
+    }
+    .vedio-img{      
+        img{
+            max-height: 445px;
+            width: 100%;
+            display: block;
+        }
+    }
+}
+@media only screen and (max-width: 1280px){
+    .happy-customer{
+        padding: 0 40px 60px;
+    }
+}
+// responsive start
+@media only screen and (max-width: 1199px) {
+.happy-customer{
+    padding: 0 40px 60px;
+    .happy-customer-left-text{
+        // display: block;
+
+    }
+    .vedio-img{      
+        img{
+            max-height: 351px;
+            width: 100%;
+            display: block;
+        }
+    }
+
+  }
+}
+@media only screen and (max-width: 991px) {
+    .happy-customer{
+        padding: 0 40px 40px;
+        .happy-customer-left-text{
+            display: block;
+            .left-content{
+                h2{
+                font-size: 45px;
+
+                }
+            }
+    
+        }
+        .vedio-img{      
+            img{
+                max-height: 270px;
+                width: 100%;
+                
+                display: block;
+            }
+        }
+    
+      }
+    }
+  
+// responsive end

@@ -1,0 +1,351 @@
+@media only screen and (max-width: 767px) {
+    .manufacture-section {
+        padding: 30px 0 30px;
+
+        .section-title {
+            text-align: center;
+            // max-width: 660px;
+            margin-bottom: 25px;
+
+            h2 {
+                font-family: "Abhay-Libre ExtraBold";
+                font-size: 26px;
+                line-height: 30px;
+                letter-spacing: 0.5px;
+                color: #333333;
+                font-weight: 800;
+                margin-top: 0;
+                margin-bottom: 10px;
+            }
+
+            p {
+                font-family: "Pangramregular";
+                font-size: 13px;
+                line-height: 20px;
+                letter-spacing: 0.5px;
+                color: #646464;
+                font-weight: 400;
+            }
+        }
+
+        .manufacure-details {
+            .manufacure-card-one {
+                display: block;
+                margin-bottom: 10px;
+
+                .top-img {
+                    height: auto;
+                    width: 100%;
+                    position: relative;
+                    border-radius: 3px;
+                    overflow: hidden;
+
+                    &:hover {
+                        .overlay {
+                            opacity: 1;
+                        }
+                        img{
+                            transform: scale(1.1);
+                        }
+                    }
+
+                    img {
+                        width: 100%;
+                        height: 100%;
+                        display: block;
+                        border-radius: 3px;
+                        object-fit: cover;
+                        transition: 0.5s ease-in-out;
+                    }
+
+                    .overlay {
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        background: rgba(51, 51, 51, 0.55);
+                        height: 100%;
+                        width: 100%;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        transition: 0.5s ease-in-out;
+                        opacity: 0;
+
+                        img {
+                            height: 21px;
+                            width: 21px;
+                        }
+                    }
+                }
+            }
+
+            .manufacure-card-two {
+                display: flex;
+                margin-bottom: 10px;
+
+                .top-img {
+                    height: auto;
+                    width: 100%;
+                    margin-right: 10px;
+                    position: relative;
+                    overflow: hidden;
+                    border-radius: 3px;
+
+                    &:hover {
+                        .overlay {
+                            opacity: 1;
+                        }
+                        img{
+                            transform: scale(1.1);
+                        }
+                    }
+
+                    img {
+                        width: 100%;
+                        height: 100%;
+                        display: block;
+                        border-radius: 3px;
+                        object-fit: cover;
+                        transition: 0.5s ease-in-out;
+                    }
+
+                    .overlay {
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        background: rgba(51, 51, 51, 0.55);
+                        height: 100%;
+                        width: 100%;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        transition: 0.5s ease-in-out;
+                        opacity: 0;
+
+                        img {
+                            height: 21px;
+                            width: 21px;
+                        }
+                    }
+                }
+
+                .btm-img {
+                    height: auto;
+                    width: 100%;
+                    position: relative;
+                    border-radius: 3px;
+                    overflow: hidden;
+                    &:hover {
+                        .overlay {
+                            opacity: 1;
+                        }
+                        img{
+                            transform: scale(1.1);
+                        }
+                    }
+
+                    img {
+                        width: 100%;
+                        height: 100%;
+                        display: block;
+                        border-radius: 3px;
+                        object-fit: cover;
+                        transition: 0.5s ease-in-out;
+                    }
+
+                    .overlay {
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        background: rgba(51, 51, 51, 0.55);
+                        height: 100%;
+                        width: 100%;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        transition: 0.5s ease-in-out;
+                        opacity: 0;
+
+                        img {
+                            height: 21px;
+                            width: 21px;
+                        }
+                    }
+                }
+            }
+
+            .manufacure-card-three {
+                display: flex;
+
+                .top-img {
+                    height: auto;
+                    width: 100%;
+                    margin-right: 10px;
+                    position: relative;
+                    overflow: hidden;
+                    border-radius: 3px;
+                    &:hover {
+                        .overlay {
+                            opacity: 1;
+                        }
+                        img{
+                            transform: scale(1.1);
+                        }
+                    }
+
+                    img {
+                        width: 100%;
+                        height: 100%;
+                        display: block;
+                        border-radius: 3px;
+                        object-fit: cover;
+                        transition: 0.5s ease-in-out;
+                    }
+
+                    .overlay {
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        background: rgba(51, 51, 51, 0.55);
+                        height: 100%;
+                        width: 100%;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        transition: 0.5s ease-in-out;
+                        opacity: 0;
+
+                        img {
+                            height: 21px;
+                            width: 21px;
+                        }
+                    }
+
+                }
+
+                .btm-img {
+                    height: auto;
+                    width: 100%;
+                    position: relative;
+                    border-radius: 3px;
+                    overflow: hidden;
+
+                    &:hover {
+                        .overlay {
+                            opacity: 1;
+                        }
+                        img{
+                            transform: scale(1.1);
+                        }
+                    }
+
+                    img {
+                        width: 100%;
+                        border-radius: 3px;
+                        height: 100%;
+                        display: block;
+                        object-fit: cover;
+                        transition: 0.5s ease-in-out;
+                    }
+
+                    .overlay {
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        background: rgba(51, 51, 51, 0.55);
+                        height: 100%;
+                        width: 100%;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        transition: 0.5s ease-in-out;
+                        opacity: 0;
+
+                        img {
+                            height: 21px;
+                            width: 21px;
+                        }
+                    }
+
+                }
+
+
+            }
+        }
+    }
+}
+
+
+@media only screen and (max-width: 575px) {
+    .manufacture-section {        
+        .section-title {
+            text-align: center;
+            // max-width: 660px;
+            margin-bottom: 25px;
+
+            h2 {
+                font-family: "Abhay-Libre ExtraBold";
+                font-size: 26px;
+                line-height: 30px;
+                letter-spacing: 0.5px;
+                color: #333333;
+                font-weight: 800;
+                margin-top: 0;
+                margin-bottom: 10px;
+            }
+
+            p {
+                font-family: "Pangramregular";
+                font-size: 13px;
+                line-height: 20px;
+                letter-spacing: 0.5px;
+                color: #646464;
+                font-weight: 400;
+            }
+        }
+
+        .manufacure-details {
+            .manufacure-card-one {
+                display: block;
+                margin-bottom: 10px;
+
+                .top-img {
+                    height: 286px;
+                    width: 100%;
+                    position: relative;
+                }
+            }
+            .manufacure-card-two {
+                display: flex;
+                margin-bottom: 10px;
+    
+                .top-img {
+                    height: 135px !important;
+                }
+    
+                .btm-img {
+                    height: 135px !important;
+    
+                }
+    
+           
+            }
+            .manufacure-card-three {
+                display: flex;
+    
+                .top-img {
+                    height: 135px !important;
+                }
+    
+                .btm-img {
+                    height: 135px !important;
+    
+                }
+    
+    
+            }
+        }
+
+        
+    }
+}

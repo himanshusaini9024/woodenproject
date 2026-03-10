@@ -1,0 +1,44 @@
+// menu
+
+
+
+.categorynemu{
+    background-color: #fff;
+    padding: 15px 0;
+    .catgnemulist{
+        display: flex;
+        align-items: center;
+         li{
+            position: relative;
+            &:last-child{
+                &:after{
+                    content: none;
+                }
+             }
+             &:after{
+                content: '';
+                position: absolute;
+                top: 7px;
+                right: -5px;
+                background-image: url(/images/categories/menu-arrow.svg);
+                background-repeat: no-repeat;
+                width: 9px;
+                height: 9px;
+                background-size: contain;
+             }
+             a{
+                color: #646464;
+                font-size: 12px;
+                line-height: 14px;
+                font-weight: 400;
+                display: inline-block;
+                letter-spacing: 1%;
+                font-family: "robotoregular";
+                padding: 0px 9px;
+                &.active{
+                    color: #515151;
+                }
+            }
+        }
+    }
+}

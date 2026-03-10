@@ -1,0 +1,60 @@
+// .tab {
+//     padding: 10px 20px;
+//     cursor: pointer;
+//     border: none;
+// }
+
+// .activeTab {
+//     padding: 10px 20px;
+//     cursor: pointer;
+//     background-color: #ccc;
+//     border: none;
+//     border-bottom: 2px solid #000;
+// }
+
+// .verticalTabContainer {
+//     display: flex;
+//     flex-direction: column;
+//     margin-right: 10px; /* Adjust as needed */
+// }
+
+// .horizontalTabContainer {
+//     display: inline-block;
+//     margin-right: 10px; /* Adjust as needed */
+// }
+
+.tab {
+    color: #000;
+    display: block;
+    border-right: 3px solid #fff;
+    padding: 11px 0 11px 5px;
+    font-size: .875rem;
+    cursor: pointer;
+    font-family: "robotoregular";
+    &:hover{
+        border-right-color: #e57200;
+        color: #e57200;
+        background: #f6f6f6;
+    }
+}
+.activeTab {
+    border-right-color: #e57200;
+    color: #e57200;
+    background: #f6f6f6;
+}
+
+.verticalTabContainer {
+    display: flex;
+    flex-direction: column;
+}
+
+.horizontalTabContainer {
+    display: inline-block;
+}
+
+.verticalTabContainer .activeTab {
+    border-right: 3px solid #e57200;
+    border-bottom: none;
+    background: #f6f6f6;
+    color: #e57200;
+}

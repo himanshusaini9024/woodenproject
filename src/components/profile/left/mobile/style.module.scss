@@ -1,0 +1,281 @@
+.profileleft {
+    margin-top: 0px;
+    width: 100%;
+    // border-bottom: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 2px;
+    // box-shadow: 0px 4px 12px 0px #0000001A;
+    background-color: transparent;
+}
+
+.profile {
+    text-align: left;
+    margin-bottom: 00px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    padding: 20px;
+    border-bottom: 1px solid rgba(245, 245, 245, 1);
+    background-color: #fff;
+    margin: 0 -15px;
+    overflow: hidden;
+}
+
+.profile figure {
+    margin-right: 10px;
+}
+
+.profile figure img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-bottom: 0;
+}
+
+.profile h2 {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 22px;
+    letter-spacing: 0.5px;
+    text-align: left;
+    color: rgba(100, 100, 100, 1);
+    margin: 0 0 5px 0;
+}
+
+.profile .editaccount {
+    font-family: var(--fontfamilybody);
+    font-size: var(--fontsizexs);
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: 0.5px;
+    text-align: center;
+    color: rgba(100, 100, 100, 1);
+    display: flex;
+}
+
+.nav {
+    box-shadow: none;
+}
+
+.menu {
+    width: 100%;
+    display: flex;
+    align-items: center;
+
+    ul {
+        list-style: none;
+        padding: 20px 0;
+        margin: 0;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+
+        li,
+        .menuList {
+            margin: 0 0 12px 0;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            background: #fff;
+            border: 1px solid #E7E7E7;
+            color: #333;
+            padding: 12px 42px 12px 12px;
+            font-size: 14px;
+            line-height: 18px;
+            position: relative;
+            border-radius: 3px;
+
+            &:after {
+                content: '';
+                background-image: url("data:image/svg+xml,%3Csvg width='7' height='12' viewBox='0 0 7 12' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0.75293 1L5.84552 6L0.75293 11' stroke='%23515151' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E%0A");
+                background-repeat: no-repeat;
+                height: 18px;
+                width: 10px;
+                position: absolute;
+                right: 30px;
+                top: 23px;
+                background-size: 8px;
+            }
+
+            &.active,
+            &:hover {
+                border-radius: 4px;
+
+                i {
+                    filter: brightness(0) saturate(100%) invert(46%) sepia(94%) saturate(744%) hue-rotate(335deg) brightness(103%) contrast(104%);
+                }
+
+                div {
+                    width: 100%;
+                    display: flex;
+                    align-items: flex-start;
+                    justify-content: flex-start;
+                    flex-direction: column;
+
+                    p {
+                        color: rgba(243, 96, 30, 1);
+                    }
+                }
+            }
+
+            i {
+                margin-right: 0px;
+
+            }
+
+
+            .iconbg {
+                background-color: #F5F5F5;
+                width: 40px;
+                height: 40px;
+                border-radius: 100px;
+                margin-right: 12px;
+                display: block;
+                padding: 7px;
+            }
+
+            .rightText {
+                width: 100%;
+                display: flex;
+                align-items: flex-start;
+                justify-content: flex-start;
+                flex-direction: column;
+
+                p {
+                    font-family: 'robotomedium';
+                    color: #333;
+                    letter-spacing: 0.02em;
+                    font-size: 14px;
+                }
+
+                span {
+                    font-size: 12px;
+                    line-height: 18px;
+                    color: #646464;
+                    font-family: 'robotoregular';
+                    letter-spacing: 0.01em;
+                }
+            }
+
+            a {
+                .iconbg {
+                    background-color: #F5F5F5;
+                    width: 40px;
+                    height: 40px;
+                    border-radius: 100px;
+                    margin-right: 12px;
+                    display: block;
+                    padding: 8px;
+                }
+            }
+        }
+    }
+}
+
+.backarrow {
+    background-image: url('/images/account/edit.svg');
+    background-repeat: no-repeat;
+    height: 20px;
+    width: 20px;
+    display: inline;
+    margin-right: 5px;
+}
+
+.ordersicon {
+    background-image: url('/images/account/Package.svg');
+    background-repeat: no-repeat;
+    height: 24px;
+    width: 24px;
+    display: block;
+    margin-right: 20px;
+}
+
+.addressicon {
+    background-image: url('/images/account/MapPin.svg');
+    background-repeat: no-repeat;
+    height: 24px;
+    width: 24px;
+    display: block;
+    margin-right: 20px;
+}
+
+.wishlisticon {
+    background-image: url('/images/account/HeartStraight.svg');
+    background-repeat: no-repeat;
+    height: 24px;
+    width: 24px;
+    display: block;
+    margin-right: 20px;
+}
+
+// .refer-icon {
+//     background-image: url('refer-icon.png');
+// }
+
+.supporticon {
+    background-image: url('/images/account/Headphones.svg');
+    background-repeat: no-repeat;
+    height: 24px;
+    width: 24px;
+    display: block;
+    margin-right: 20px;
+}
+
+.helpicon {
+    background-image: url('/images/account/hand.svg');
+    background-repeat: no-repeat;
+    height: 24px;
+    width: 24px;
+    display: block;
+    margin-right: 20px;
+}
+
+.walleticon {
+    background-image: url('/images/account/Wallet.svg');
+    background-repeat: no-repeat;
+    height: 24px;
+    width: 24px;
+    display: block;
+    margin-right: 20px;
+}
+
+.logout {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 20px;
+    border-top: 1px solid rgba(245, 245, 245, 1);
+}
+
+.logout a {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #fff;
+    border-radius: 4px;
+    color: rgba(243, 96, 30, 1);
+    border: 1px solid rgba(243, 96, 30, 1);
+    width: 100%;
+    max-width: 196px;
+    border-radius: 100px;
+    text-align: center;
+}
+
+.logout a:hover {
+    background-color: rgba(243, 96, 30, 1);
+    ;
+    color: #fff;
+}
+
+@media (max-width: 767px) {
+    // .myaccountleft {margin-top: 70px;}
+
+    .profile h2 {
+        font-weight: 600;
+    }
+}

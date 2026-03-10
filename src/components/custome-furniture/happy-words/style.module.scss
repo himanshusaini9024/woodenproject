@@ -1,0 +1,229 @@
+.happyword-section {
+    background-color: #f5f5f5;
+    padding: 50px 0;
+
+
+    .happyword-heading {
+        margin-bottom: 50px;
+        text-align: center;
+
+        h2 {
+            font-size: 32px;
+            line-height: 36px;
+            color: #333333;
+            font-weight: 800;
+            font-family: "Abhay-Libre ExtraBold";
+            text-transform: capitalize;
+            margin: 0px 0 5px;
+        }
+
+        p {
+            font-size: 14px;
+            line-height: 18px;
+            font-family: "pangramregular";
+            color: #646464;
+            font-weight: 400;
+            letter-spacing: 0.03em;
+            margin: 0px;
+        }
+
+    }
+
+    .happyword-content {
+        margin: 0 10px 30px;
+    }
+
+    .viewallbtn {
+        text-align: center;
+    }
+
+    .happyword-card {
+        display: block;
+        // padding: 15px 20px;
+        background-color: #fff;
+        box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1);
+        margin-bottom: 10px;
+        text-align: center;
+        border-radius: 3px 3px 0 0;
+
+        .btn-view-product {
+            border: 0;
+            background-color: #fff;
+            color: #333333;
+            position: absolute;
+            left: 0;
+            right: 0;
+            max-width: 145px;
+            margin: 0 auto;
+            bottom: 12px;
+            font-size: 12px;
+            line-height: 17px;
+            padding: 8px 15px;
+            font-weight: 300;
+            text-align: center;
+            font-family: "pangramregular";
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+            transition: 0.3s all ease;
+            display: none;
+
+        }
+
+        .happyword-img {
+            position: relative;
+            overflow: hidden;
+            height: 203px;            
+            width: 100%;
+            img {
+                width: 100%;                
+                height: 100%;
+                transition: all .3s ease;
+                border-radius: 3px 3px 0 0;
+                object-fit: cover;
+            }
+        }
+
+        .happyword-text {
+            padding: 15px 18px 18px;
+            p {
+                font-size: 14px;
+                line-height: 20px;
+                font-weight: 400;
+                color: #646464;
+                font-family: "pangramregular";
+                margin-bottom: 16px;
+                padding-bottom: 20px;
+                height: 64px;
+                overflow: auto;
+                display: -webkit-box;
+                -webkit-line-clamp: 3; /* Number of lines to show */
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+                text-overflow: ellipsis;
+
+                &::-webkit-scrollbar {
+                     width: 3px;
+                     background-color: #F5F5F5;
+                     padding-right: 10px
+                }
+
+                &::-webkit-scrollbar-track {
+                   background-color: #F5F5F5
+                }
+
+                &::-webkit-scrollbar-thumb {
+                   background: #707070
+                }
+            }
+
+            h4 {
+                font-family: "pangrammedium";
+                font-size: 17px;
+                line-height: 21px;
+                color: #333333;
+                font-weight: 500;
+                letter-spacing: 0.02em;
+                margin: 0px 0px 3px;
+            }
+
+            h5 {
+                margin: 0;
+                font-size: 15px;
+                line-height: 18px;
+                color: #333333;
+                font-weight: 500;
+                font-family: "pangramregular";
+
+                span {
+                    font-size: 13px;
+                    line-height: 15px;
+                    color: #515151;
+                    padding-top: 3px;
+                    display: block;
+                }
+            }
+
+            .reviewerName {
+                margin: 0;
+                font-size: 15px;
+                line-height: 18px;
+                color: #333333;
+                font-weight: 500;
+                font-family: "pangramregular";
+
+                span {
+                    font-size: 13px;
+                    line-height: 15px;
+                    color: #515151;
+                    padding-top: 3px;
+                    display: block;
+                }
+            }
+            
+
+            .rating {
+                span{display: flex;justify-content: center;margin-bottom: 5px;}
+                ul {
+                    display: inline-block;
+                    padding-top: 15px;
+                    margin-bottom: 8px;
+                    border-top: 1px solid #e5e5e5;
+                    text-align: center;
+
+                    li {
+                        display: inline-block;
+
+                        img {
+                            width: 20px;
+                            height: 20px;
+                        }
+                    }
+                }
+            }
+        }
+
+        &:hover {
+            .btn-view-product {
+                display: block;
+            }
+
+        }
+    }
+}
+@media(max-width:1280px){
+    .happyword-section{
+        padding: 50px 40px;
+        
+       
+    }
+}
+@media(max-width:1199px){
+    .happyword-section{
+        padding: 50px 40px;
+        .happyword-heading{
+            margin-bottom: 35px;
+            h2{
+                font-size: 30px;
+                line-height: 32px;
+            }
+        }
+        .happyword-content{
+            margin: 0 10px 20px;
+        }
+       
+    }
+}
+@media(max-width:991px){
+    .happyword-section{
+        padding: 40px 40px;
+        .happyword-heading{
+            margin-bottom: 25px;
+            h2{
+                font-size: 28px;
+                line-height: 30px;
+            }
+        }
+     
+       
+    }
+}
+

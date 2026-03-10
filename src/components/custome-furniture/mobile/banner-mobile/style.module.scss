@@ -1,0 +1,70 @@
+@media only screen and (max-width: 767px) {
+  .banner-section {
+    background-image: url(/images/custome-furniture/banner-mobile.png);
+    width: 100%;
+    background-size: cover;
+    // min-height: 520px;
+    padding: 130px 0 35px;
+    background-repeat: no-repeat;
+    position: relative;
+    .banner-content {
+      text-align: center;
+      h1 {
+        font-size: 36px;
+        line-height: 49px;
+        letter-spacing: 2px;
+        color: #fff;
+        font-family: 'Abhay-Libre ExtraBold';
+        margin: 0;
+        font-weight: 800;
+        letter-spacing: 1px;
+        span {
+          font-size: 42px;
+          color: #ffaa00;
+          display: block;
+          letter-spacing: 1px;
+        }
+      }
+      p {
+        color: #fff;
+      }
+      .banner-btn {
+        cursor: pointer;
+        font-size: 16px;
+        font-family: 'pangrammedium';
+        letter-spacing: 0.5px;
+        line-height: 18px;
+        background-color: #e27a34;
+        color: #fff;
+        padding: 11px 26px;
+        border-radius: 50px;
+        display: inline-block;
+        margin-top: 20px;
+        transition: 0.5s ease-in-out;
+        &:hover {
+          background-color: #f9763a;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 481px) {
+  .banner-section {
+    padding: 115px 0 35px;
+  }
+}
+@media only screen and (max-width: 359px) {
+  .banner-section {
+    .banner-content {
+      h1 {
+        letter-spacing: 1px;
+        font-size: 32px;
+        line-height: 46px;
+        span {
+          font-size: 40px;
+        }
+      }
+    }
+  }
+}

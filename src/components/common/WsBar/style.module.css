@@ -1,0 +1,19 @@
+
+.filledBar {
+    height: 100%;
+    border-radius: 5px;
+    height: 8px;
+}
+.leftReviews .bar-1, .leftReviews .bar-2, .leftReviews .bar-3, .leftReviews .bar-4, .leftReviews .bar-5{
+    height: 8px;
+}
+.leftReviews .bar-5{
+    background-color: #4caf50;
+    width: 85%;
+
+}
+@media(max-width:767px){
+    .filledBar {
+        height: 6px;
+    } 
+}

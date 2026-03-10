@@ -1,0 +1,145 @@
+.arrivalsection {
+    .arrivalinner {
+        padding: 50px 0;
+        border-top: 2px solid #f5f5f5;
+    }
+
+    .arrivalheading {
+        margin-bottom: 30px;
+
+        .title {
+            font-size: 38px;
+            line-height: 40px;
+            color: #333333;
+            letter-spacing: 0.01em;
+            font-family: "pangrammedium";
+            text-transform: capitalize;
+        }
+        .sub-title {
+            font-size: 14px;
+            line-height: 20px;
+            font-family: "pangramregular";
+            color: #646464;
+            letter-spacing: 0.02em;
+        }
+
+    }
+
+    .arrivalcard {
+        display: block;
+
+        .arrivalimg {
+            figure {
+                position: relative;
+                overflow: hidden;
+                border-radius: 4px;
+                background: #f5f5f5;
+
+                &:before {
+                    padding-top: 103% !important;
+                    content: "";
+                    display: block;
+                }
+            }
+
+            img {
+
+                transform: scale(1.2);
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                top: 0;
+                margin: auto;
+                width: auto;
+                transition: 0.3s ease-in;
+                display: inline-block;
+                mix-blend-mode: darken;
+                height: auto !important;
+                max-width: 100%;
+            }
+        }
+
+        .arrinewbtn {
+            position: absolute;
+            left: 6px;
+            top: 6px;
+            background-color: #4CAF4F;
+            padding: 0px 10px 0;
+            line-height: 28px;
+            color: #fff;
+            font-size: 14px;
+            font-weight: 500;
+            text-transform: capitalize;
+            border-radius: 4px;
+        }
+
+        .arrivaltext {
+            padding: 6px 0px;
+
+            p {
+                font-size: 0.875rem;
+                line-height: 18px;
+                letter-spacing: 0.02em;
+                font-weight: normal;
+                margin: 0px;
+                color: #E27A34;
+                font-family: "pangramregular";
+            }
+
+            h4 {
+                font-family: "pangrammedium";
+                font-size: 1.0625rem;
+                line-height: 21px;
+                color: #333333;
+                letter-spacing: 0.02em;
+                margin: 0px 0px 3px;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+        }
+    }
+}
+
+@media (max-width:1280px) {
+    .arrivalsection {
+        .arrivalheading {
+            margin-bottom: 20px;
+
+            h2 {
+                font-size: 32px;
+                line-height: 36px;
+            }
+        }
+    }
+}
+
+
+@media (max-width:767px) {
+    .arrivalsection {
+        .arrivalheading {
+            margin: 0 0 30px;
+
+            h2 {
+                font-size: 30px;
+                line-height: 40px;
+            }
+
+            p {
+                font-size: 14px;
+                line-height: 20px;
+            }
+        }
+
+    }
+
+}
+
+@media (max-width:575px) {
+    .arrivalsection {
+        .arrivalinner {
+            padding: 40px 0;
+        }
+    }
+}

@@ -1,0 +1,227 @@
+.profileleft {
+    margin-top: 40px;
+    width: 100%;
+    background-color: #fff;
+    // border-bottom: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 2px;
+    box-shadow: 0px 4px 12px 0px #0000001A;
+    min-height: 690px;
+}
+
+.profile {
+    text-align: left;
+    margin-bottom: 00px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    padding: 20px;
+    border-bottom: 1px solid rgba(245, 245, 245, 1);
+
+
+}
+
+.profile figure {
+    margin-right: 10px;
+    overflow: hidden;
+}
+
+.profile figure img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-bottom: 0;
+}
+
+.profile h2 {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 22px;
+    letter-spacing: 0.5px;
+    text-align: left;
+    color: #515151;
+    margin: 0 0 3px 0;
+    font-family: "pangrammedium";
+}
+
+.profile .editaccount {
+    font-family: "pangramregular";
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 14px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    color: #646464;
+    display: flex;
+}
+
+.nav {
+    box-shadow: none;
+}
+
+.menu {
+    width: 100%;
+    display: flex;
+    align-items: center;
+
+    ul {
+        list-style: none;
+        padding: 20px 0;
+        margin: 0;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+
+        li {
+            margin: 0 0 15px 0;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+
+            a {
+                text-decoration: none;
+                color: #515151;
+                font-size: 16px;
+                line-height: 20px;
+                letter-spacing: 0.5px;
+                font-weight: 500;
+                display: flex;
+                align-items: center;
+                width: 100%;
+                padding: 12px 25px;
+                font-family: "pangrammedium";
+
+                .icon {
+                    width: 24px;
+                    height: 24px;
+                    margin-right: 10px;
+                    background-size: contain;
+                    background-repeat: no-repeat;
+                }
+
+                &.active,
+                &:hover {
+                    background-color: #f5f5f5;
+                    border-radius: 4px;
+                    color: rgba(243, 96, 30, 1);
+
+                    i {
+                        filter: brightness(0) saturate(100%) invert(46%) sepia(94%) saturate(744%) hue-rotate(335deg) brightness(103%) contrast(104%);
+
+                    }
+
+                }
+            }
+        }
+    }
+}
+
+.backarrow {
+    background-image: url('/images/account/edit.svg');
+    background-repeat: no-repeat;
+    height: 15px;
+    width: 15px;
+    display: inline;
+    margin-right: 4px;
+}
+
+.ordersicon {
+    background-image: url('/images/account/Package.svg');
+    background-repeat: no-repeat;
+    height: 24px;
+    width: 24px;
+    display: block;
+    margin-right: 20px;
+}
+
+.addressicon {
+    background-image: url('/images/account/MapPin.svg');
+    background-repeat: no-repeat;
+    height: 24px;
+    width: 24px;
+    display: block;
+    margin-right: 20px;
+}
+
+.wishlisticon {
+    background-image: url('/images/account/HeartStraight.svg');
+    background-repeat: no-repeat;
+    height: 24px;
+    width: 24px;
+    display: block;
+    margin-right: 20px;
+}
+
+// .refer-icon {
+//     background-image: url('refer-icon.png');
+// }
+
+.supporticon {
+    background-image: url('/images/account/Headphones.svg');
+    background-repeat: no-repeat;
+    height: 24px;
+    width: 24px;
+    display: block;
+    margin-right: 20px;
+}
+
+.helpicon {
+    background-image: url('/images/account/hand.svg');
+    background-repeat: no-repeat;
+    height: 24px;
+    width: 24px;
+    display: block;
+    margin-right: 20px;
+}
+
+.walleticon {
+    background-image: url('/images/account/Wallet.svg');
+    background-repeat: no-repeat;
+    height: 24px;
+    width: 24px;
+    display: block;
+    margin-right: 20px;
+}
+
+.logout {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 20px;
+    border-top: 1px solid rgba(245, 245, 245, 1);
+}
+
+.logout a {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #fff;
+    border-radius: 4px;
+    color: rgba(243, 96, 30, 1);
+    border: 1px solid rgba(243, 96, 30, 1);
+    width: 100%;
+    max-width: 196px;
+    border-radius: 100px;
+    text-align: center;
+}
+
+.logout a:hover {
+    background-color: rgba(243, 96, 30, 1);
+    ;
+    color: #fff;
+}
+
+@media (max-width: 767px) {
+    .myaccountleft {
+        margin-top: 80px;
+    }
+
+    .profileleft {
+        margin-top: 0;
+    }
+}

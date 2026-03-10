@@ -1,0 +1,274 @@
+.container {
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+.sectionTitle {
+  text-align: center;
+  width: 100%;
+  margin-bottom: 30px;
+  h2 {
+    font-size: 1.25rem;
+    color: #000;
+    padding: 0 18px;
+    font-weight: 400;
+    font-family: "robotoregular";
+    margin: 0;
+    strong {
+      font-family: "robotomedium";
+      font-weight: 400;
+      margin: 0;
+    }
+  }
+  p {
+    color: #646464;
+    font-size: 14px;
+    line-height: 25px;
+    font-family: "robotoregular";
+    margin: 0;
+  }
+}
+
+.woodenFurnitureSection {
+  padding: 50px 0 0 0;
+  .woodenFurnitureRow {
+    .wfCol {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      .wfColInner {
+        -webkit-box-shadow: 0 0 8px rgba(0, 0, 0, 0.08);
+        box-shadow: 0 0 8px rgba(0, 0, 0, 0.08);
+        border: 1px solid #ebebeb;
+        padding: 12px 0;
+        margin-bottom: 30px;
+        height: 100%;
+      }
+    }
+    .title {
+      h3 {
+        font-size: 1.25rem;
+        color: #e57200;
+        padding: 0 18px;
+        font-weight: 400;
+        margin: 0;
+      }
+    }
+    .wfColRow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 18px;
+      .wfColLeftImg {
+        flex: 1;
+
+        img {
+          width: 100%;
+          height: 100%;
+          display: block;
+          object-fit: scale-down;
+        }
+      }
+      .wfColMiddle {
+        padding: 0 15px;
+        width: 165px;
+        article {
+          padding: 10px 0;
+          p {
+            font-size: 0.8125rem;
+            line-height: 18px;
+            color: #000;
+            font-family: "robotoregular";
+            strong {
+              font-family: "robotomedium";
+              font-weight: 400;
+            }
+            &.desc {
+              font-size: 0.75rem;
+              color: #656565;
+              line-height: 18px;
+              font-family: "robotoregular";
+            }
+          }
+        }
+      }
+      .wfColrightImgs {
+        width: 72px;
+        .imgsList {
+          li {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #ddd;
+            margin-bottom: 10px;
+            img {
+              width: 72px;
+              height: 72px;
+              display: block;
+              object-fit: scale-down;
+            }
+          }
+        }
+      }
+    }
+    .inquireRow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 18px 0;
+      border-top: 1px solid #eae6e6;
+      .inquireCont {
+        max-width: 320px;
+        width: 100%;
+        p {
+          color: #656565;
+          line-height: 20px;
+          font-size: 0.8125rem;
+          font-family: "robotoregular";
+          font-weight: normal;
+        }
+      }
+      .inquireBtn {
+        a,span,
+        button {
+          cursor: pointer;
+          font-size: 0.875rem;
+          line-height: normal;
+          border-radius: 3px;
+          padding: 3px 30px;
+          background-color: #e57200;
+          color: #fff;
+          display: inline-block;
+          transition: all 0.5s ease;
+          text-align: center;
+          margin: 0;
+          &:hover {
+            background-color: #bc5e00;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1099px) {
+  .container {
+    max-width: 980px;
+  }
+  .woodenFurnitureSection {
+    .woodenFurnitureRow {
+      .wfColRow {
+        .wfColLeftImg {
+          max-width: 150px;
+          width: 100%;
+        }
+      }
+      .inquireRow {
+        .inquireBtn {
+          a,
+          button {
+            padding: 3px 10px;
+            font-size: 0.75rem;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .container {
+    max-width: 750px;
+  }
+
+  .woodenFurnitureSection {
+    .woodenFurnitureRow {
+      .wfColRow {
+        flex-wrap: nowrap;
+
+        .wfColLeftImg {
+          flex: unset;
+          flex-shrink: 0;
+        }
+
+        .wfColrightImgs {
+          width: 46px;
+          flex-shrink: 0;
+          .imgsList {
+            li {
+              img {
+                width: 46px;
+                height: 46px;
+              }
+            }
+          }
+        }
+      }
+      .inquireRow {
+        flex-wrap: nowrap;
+        .inquireCont {
+          max-width: 228px;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .woodenFurnitureSection {
+    .woodenFurnitureRow {
+      .wfColRow {
+        flex-wrap: wrap;
+        .wfColLeftImg {
+          max-width: 40%;
+          width: 100%;
+        }
+        .wfColMiddle {
+          max-width: 60%;
+          width: 100%;
+          padding: 0 0 0 20px;
+        }
+        .wfColrightImgs {
+          width: 100%;
+          text-align: center;
+          margin-top: 10px;
+          .imgsList {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            li {
+              margin-bottom: 5px;
+              img {
+                width: 72px;
+                height: 72px;
+              }
+            }
+          }
+        }
+      }
+      .inquireRow {
+        border: unset;
+        .inquireCont {
+          display: none;
+        }
+        .inquireBtn {
+          text-align: center;
+          width: 100%;
+          a,
+          button {
+            padding: 7px 15px;
+            display: inline-block;
+          }
+        }
+      }
+    }
+  }
+}
+@media (max-width: 767px) {
+  .container {
+    padding: 0 20px;
+  }
+}

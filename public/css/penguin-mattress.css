@@ -1,0 +1,2187 @@
+.hide {
+  display: none;
+}
+
+.figure,
+.accessories-block .grid-4\/4 .single-grid figure,
+.best-sellers a figure,
+.testimonials .singleblock figure,
+.compare-mattress .mattress-card figure {
+  position: relative;
+  overflow: hidden;
+  border-radius: 3px;
+}
+
+.figure:before,
+.accessories-block .grid-4\/4 .single-grid figure:before,
+.best-sellers a figure:before,
+.testimonials .singleblock figure:before,
+.compare-mattress .mattress-card figure:before {
+  content: '';
+  display: block;
+  padding-top: 86%;
+}
+
+.figure img,
+.accessories-block .grid-4\/4 .single-grid figure img,
+.best-sellers a figure img,
+.testimonials .singleblock figure img,
+.compare-mattress .mattress-card figure img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: auto;
+  height: auto;
+  margin: 0 auto;
+  -webkit-transition: 0.3s all ease-in-out;
+  transition: 0.3s all ease-in-out;
+  -webkit-transform: scale(1);
+  transform: scale(1);
+}
+
+.figure:hover img,
+.accessories-block .grid-4\/4 .single-grid figure:hover img,
+.best-sellers a figure:hover img,
+.testimonials .singleblock figure:hover img,
+.compare-mattress .mattress-card figure:hover img {
+  -webkit-transform: scale(1.04);
+  transform: scale(1.04);
+}
+
+.mattress-topsection {
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/penguin/mattress-banner.jpg') no-repeat;
+  background-size: cover;
+  height: 730px;
+  background-position: center;
+}
+
+.overlay.active {
+  background: #000;
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  left: 0;
+  bottom: 0;
+  height: 100%;
+  z-index: 11111;
+  opacity: 0.6;
+}
+
+.mb-view {
+  display: none;
+}
+
+.mattress-info {
+  background: #f5f5f5;
+  padding: 20px 10px;
+  text-align: center;
+  border-bottom: 1px solid #e5e5e5;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  width: 100%;
+}
+
+.top-section .more-content {
+  font-size: 0.875rem;
+  line-height: 20px;
+  color: #515151;
+  font-family: 'red_hat_displayregular';
+  letter-spacing: 0.02em;
+  max-width: 830px;
+  margin: 0 auto;
+  height: 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+.top-section .more-content.more {
+  height: auto;
+}
+
+.top-section .more-content.more .moreButton::after {
+  right: unset;
+  content: '-';
+  bottom: 0;
+  font-size: 31px;
+}
+
+.top-section .moreButton {
+  cursor: pointer;
+}
+
+.top-section .moreButton::after {
+  content: '+';
+  position: absolute;
+  right: 0;
+  bottom: 2px;
+  color: #f3601e;
+  font-family: 'Red Hat Display Medium';
+  background: #fff;
+  padding: 0 6px;
+  font-size: 1.5625rem;
+}
+
+.space-70 {
+  padding: 70px 0;
+}
+
+.mattress-info-list li {
+  margin: 0 50px;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  font-size: 1.0625rem;
+  line-height: 20px;
+  letter-spacing: 0.01em;
+  font-family: 'red_hat_displayregular';
+}
+
+.mattress-info-list li img {
+  margin-right: 10px;
+}
+
+.heading-block {
+  text-align: center;
+  position: relative;
+}
+
+.heading-block .title {
+  font-size: 2.375rem;
+  line-height: 40px;
+  margin-bottom: 5px;
+  color: #1e385d;
+  font-family: 'Abhay-Libre Bold';
+  letter-spacing: 0.02em;
+}
+
+.heading-block .subtitle {
+  font-size: 0.9375rem;
+  line-height: 18px;
+  color: #333333;
+  font-family: 'red_hat_displayregular';
+  letter-spacing: 0.01em;
+}
+
+.heading-block:after {
+  content: '';
+  width: 205px;
+  border: 1px solid #dadada;
+  position: absolute;
+  margin: 0 auto;
+  left: 0;
+  right: 0;
+  margin-top: 20px;
+}
+
+.mattress-category-section {
+  background: #fff;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.mattress-category-section .icons-list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+.mattress-category-section .icons-list a {
+  width: 14%;
+  display: inline-block;
+  text-align: center;
+  margin: 0 12px 0px;
+  white-space: normal;
+  vertical-align: top;
+}
+
+.mattress-category-section .icons-list a .category-name {
+  color: #333333;
+  font-family: 'red_hat_displayregular';
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.01em;
+  margin-top: 5px;
+  -webkit-transition: 0.2s all ease-in-out;
+  transition: 0.2s all ease-in-out;
+}
+
+.mattress-layer {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  -webkit-box-align: start;
+  -ms-flex-align: start;
+  align-items: flex-start;
+  padding-top: 0;
+  -webkit-column-gap: 40px;
+  -moz-column-gap: 40px;
+  column-gap: 40px;
+}
+
+.mattress-layer .left-panel {
+  position: relative;
+}
+
+.mattress-layer .left-panel figure img {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.mattress-layer .right-panel {
+  width: 40%;
+}
+
+.mattress-layer .right-panel.mobileslider {
+  display: none;
+}
+
+.mattress-layer .right-panel .content-tabination li {
+  font-family: 'red_hat_displayregular';
+  color: #333333;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0.01em;
+  margin: 0 0 25px;
+}
+
+.mattress-layer .tabination-slides figure {
+  overflow: hidden;
+  position: relative;
+}
+
+.mattress-layer .tabination-slides figure:before {
+  content: '';
+  display: block;
+  padding-top: 64%;
+}
+
+.mattress-layer .tabination-slides figure img {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.mattress-layer .tabination-slides .image-tab {
+  position: absolute;
+  top: 0;
+  right: 0;
+  -webkit-transition: 0.5s all ease-in-out;
+  transition: 0.5s all ease-in-out;
+}
+
+.mattress-layer .tabination-slides .image-tab.layer1.active,
+.mattress-layer .tabination-slides .image-tab.layer2.active,
+.mattress-layer .tabination-slides .image-tab.layer3.active,
+.mattress-layer .tabination-slides .image-tab.layer4.active,
+.mattress-layer .tabination-slides .image-tab.layer5.active {
+  -webkit-transition: 0.5s all ease-in-out;
+  transition: 0.5s all ease-in-out;
+}
+
+.mattress-layer .tabination-slides .image-tab.layer1.active .Button.active,
+.mattress-layer .tabination-slides .image-tab.layer2.active .Button.active,
+.mattress-layer .tabination-slides .image-tab.layer3.active .Button.active,
+.mattress-layer .tabination-slides .image-tab.layer4.active .Button.active,
+.mattress-layer .tabination-slides .image-tab.layer5.active .Button.active {
+  background: #0055a4;
+  color: #fff;
+  border: 0;
+}
+
+.mattress-layer .tabination-slides .image-tab.layer1.active .Button.active::after,
+.mattress-layer .tabination-slides .image-tab.layer2.active .Button.active::after,
+.mattress-layer .tabination-slides .image-tab.layer3.active .Button.active::after,
+.mattress-layer .tabination-slides .image-tab.layer4.active .Button.active::after,
+.mattress-layer .tabination-slides .image-tab.layer5.active .Button.active::after {
+  opacity: 1;
+}
+
+.mattress-layer .tabination-slides .image-tab.layer1 {
+  right: unset !important;
+  top: 70px !important;
+  left: 36%;
+}
+
+.mattress-layer .tabination-slides .image-tab.layer2 {
+  right: unset !important;
+  left: 51%;
+  top: 33% !important;
+}
+
+.mattress-layer .tabination-slides .image-tab.layer3 {
+  right: unset !important;
+  left: 60%;
+  top: 43% !important;
+}
+
+.mattress-layer .tabination-slides .image-tab.layer4 {
+  right: unset !important;
+  left: 68%;
+  top: unset !important;
+  bottom: 43%;
+}
+
+.mattress-layer .tabination-slides .image-tab.layer5 {
+  top: 73%;
+  right: 33%;
+}
+
+.mattress-layer .tabination-slides .image-tab .Button {
+  position: absolute;
+  right: 0px;
+  top: 0px;
+  font-size: 18px;
+  border: 1px solid #fff;
+  background: #fff;
+  color: #333333;
+  border-radius: 100%;
+  padding: 5px;
+  width: 32px;
+  height: 32px;
+  font-family: 'Red Hat Display Medium';
+}
+
+.mattress-layer .tabination-slides .image-tab .Button:before {
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0px;
+  right: 0px;
+  border-radius: 50%;
+  content: '';
+}
+
+@-webkit-keyframes pulse {
+  from {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+    opacity: 0.8;
+  }
+
+  to {
+    -webkit-transform: scale(1.3);
+    transform: scale(1.3);
+    opacity: 0;
+  }
+}
+
+@keyframes pulse {
+  from {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+    opacity: 0.8;
+  }
+
+  to {
+    -webkit-transform: scale(1.3);
+    transform: scale(1.3);
+    opacity: 0;
+  }
+}
+
+.mattress-layer .accordion {
+  width: 100%;
+  overflow: hidden;
+}
+
+.mattress-layer .accordion .accordion-item {
+  border-bottom: 1px solid #ddd;
+  position: relative;
+}
+
+.mattress-layer .accordion .accordion-item:nth-last-child(1) {
+  border-bottom: 0;
+}
+
+.mattress-layer .accordion .accordion-header {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  justify-content: flex-start;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding: 20px 0px;
+  cursor: pointer;
+  -webkit-transition: 0.3s ease-in-out;
+  transition: 0.3s ease-in-out;
+  color: #333333;
+  font-family: 'Red Hat Display Medium';
+  font-size: 1.0625rem;
+  line-height: 20px;
+}
+
+.mattress-layer .accordion .count-num {
+  background: #fff;
+  color: #0055a4;
+  padding: 3px;
+  width: 25px;
+  height: 25px;
+  text-align: center;
+  border-radius: 50%;
+  margin-right: 10px;
+  font-size: 0.9375rem;
+  line-height: 21px;
+}
+
+.mattress-layer .accordion .count-num.open {
+  background: #0055a4;
+  color: #fff;
+}
+
+.mattress-layer .accordion .accordion-content {
+  display: none;
+  padding: 0 15px 15px;
+  background: #fff;
+  -webkit-transition: max-height 0.3s ease-in-out;
+  transition: max-height 0.3s ease-in-out;
+}
+
+.mattress-layer .accordion .accordion-content p {
+  font-family: 'red_hat_displayregular';
+  color: #646464;
+  font-size: 0.875rem;
+  line-height: 20px;
+  margin: 0 0 10px;
+}
+
+.mattress-layer .accordion .accordion-content p b {
+  font-family: 'Red Hat Display Medium';
+  color: #333333;
+  display: block;
+  font-size: 1rem;
+  line-height: 26px;
+  font-weight: normal;
+}
+
+.mattress-layer .accordion .accordion-content ul li {
+  font-family: 'red_hat_displayregular';
+  margin-bottom: 10px;
+  font-size: 0.875rem;
+  line-height: 18px;
+  list-style: disc;
+  margin-left: 15px;
+}
+
+.mattress-layer .accordion .icon {
+  position: absolute;
+  top: 22px;
+  right: 10px;
+  font-size: 21px;
+  font-family: 'Red Hat Display Medium';
+  -webkit-transition: -webkit-transform 0.3s ease;
+  transition: -webkit-transform 0.3s ease;
+  transition: transform 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    -webkit-transform 0.3s ease;
+}
+
+.mattress-layer .accordion .icon.active {
+  -webkit-transform: rotate(180deg);
+  transform: rotate(180deg);
+}
+
+.compare-mattress {
+  background: #f0f5ff;
+  text-align: center;
+}
+
+.compare-mattress .heading-block {
+  padding-bottom: 30px;
+}
+
+.compare-mattress .heading-block:after {
+  display: none;
+}
+
+.compare-mattress .mattress-card {
+  background: #fff;
+  display: inline-table;
+  margin: 0 10px 10px;
+  width: 30%;
+  text-align: left;
+  min-height: 915px;
+  position: relative;
+}
+
+.compare-mattress .card-detail {
+  padding: 15px 10px;
+  border-radius: 3px;
+}
+
+.compare-mattress .card-detail p {
+  color: #333333;
+  font-family: 'red_hat_displayregular';
+  font-size: 0.875rem;
+  line-height: 18px;
+}
+
+.compare-mattress .card-detail .review-block {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.compare-mattress .card-detail .review-block .review-text {
+  font-size: 1rem;
+  line-height: 20px;
+  letter-spacing: 0.02em;
+  color: #333333;
+  font-family: 'red_hat_displayregular';
+  margin-left: 5px;
+}
+
+.compare-mattress .card-detail .mattress-name {
+  font-size: 1.75rem;
+  line-height: 32px;
+  color: #1e385d;
+  font-family: 'Abhay-Libre Extra Bold';
+  letter-spacing: 0.02em;
+  margin-bottom: 10px;
+  -webkit-transition: 0.2s all ease-in-out;
+  transition: 0.2s all ease-in-out;
+}
+
+.compare-mattress .card-detail .detailwithbar {
+  margin: 10px auto;
+}
+
+.compare-mattress .card-detail .detailwithbar li {
+  font-size: 0.9375rem;
+  line-height: 30px;
+  color: #333333;
+  font-family: 'Red Hat Display Medium';
+}
+
+.compare-mattress .card-detail .detailwithbar li img {
+  margin-left: 10px;
+}
+
+.compare-mattress .card-detail .green-checklist {
+  display: inline-block;
+}
+
+.compare-mattress .card-detail .green-checklist li {
+  padding-left: 20px;
+  font-size: 0.9375rem;
+  line-height: 30px;
+  color: #333333;
+  font-family: 'red_hat_displayregular';
+  position: relative;
+}
+
+.compare-mattress .card-detail .green-checklist li:before {
+  content: '';
+  position: absolute;
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/penguin/green-check.svg') no-repeat;
+  width: 15px;
+  height: 15px;
+  left: 0;
+  top: 7px;
+}
+
+.compare-mattress .card-detail .bottomdiv {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.compare-mattress .card-detail .bottomdiv .price {
+  color: #1e385d;
+  font-family: 'red_hat_displayregular';
+  font-size: 0.9375rem;
+  line-height: 20px;
+}
+
+.compare-mattress .card-detail .bottomdiv .price b {
+  font-size: 1.5rem;
+  line-height: 34px;
+  color: #1e385d;
+  display: block;
+  font-family: 'Red Hat Display Medium';
+  font-weight: normal;
+}
+
+.compare-mattress .explore-link {
+  font-size: 1.125rem;
+  line-height: 20px;
+  color: #333333;
+  font-family: 'Red Hat Display Medium';
+  margin: 50px auto 0;
+  display: inline-block;
+  -webkit-transition: 0.3s all ease-in-out;
+  transition: 0.3s all ease-in-out;
+}
+
+.compare-mattress .explore-link:hover {
+  color: #0055a4;
+}
+
+.compare-mattress .cardWrpr .slick-track {
+  margin: 0 auto;
+}
+
+.compare-mattress .bottomdiv {
+  position: absolute;
+  right: 15px;
+  left: 10px;
+  bottom: 20px;
+}
+
+.BTNmattress {
+  display: inline-block;
+  padding: 10px 15px;
+  background: #0055a4;
+  color: #fff;
+  font-family: 'red_hat_displayregular';
+  text-transform: uppercase;
+  font-size: 1rem;
+  line-height: 20px;
+  border-radius: 100px;
+}
+
+.BTNmattress:hover {
+  background: #1e385d;
+  -webkit-transition: 0.3s all ease-in-out;
+  transition: 0.3s all ease-in-out;
+}
+
+.mattress-manufacture {
+  padding-bottom: 0;
+}
+
+.mattress-manufacture .heading-block {
+  margin-bottom: 30px;
+}
+
+.mattress-manufacture .heading-block::after {
+  display: none;
+}
+
+.happy-sleepers {
+  background: #0055a4;
+  color: #fff;
+  position: relative;
+}
+
+.happy-sleepers:before {
+  content: '';
+  background: #fff;
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 30%;
+}
+
+.happy-sleepers .happysleeper-list {
+  position: relative;
+  z-index: 1;
+  margin-top: 60px;
+}
+
+.happy-sleepers .happysleeper-list .sleepercard {
+  background: #f5f5f5;
+  display: inline-block;
+  vertical-align: top;
+  width: 32%;
+  text-align: center;
+  position: relative;
+  margin: 0 7px 0px;
+  padding: 30px 15px;
+  border-radius: 10px;
+  color: #333333;
+}
+
+.happy-sleepers .happysleeper-list .sleepercard img {
+  width: 60px;
+  height: 60px;
+  display: block;
+  margin: 0 auto;
+}
+
+.happy-sleepers .happysleeper-list .sleepercard .bold-text {
+  font-size: 3.125rem;
+  line-height: 60px;
+  font-family: 'Red Hat Display Medium';
+  color: #333333;
+  margin: 15px 0 0;
+}
+
+.happy-sleepers .happysleeper-list .sleepercard .subtext {
+  color: #333333;
+  font-family: 'Red Hat Display Medium';
+  font-size: 1.0625rem;
+  line-height: 20px;
+}
+
+.happy-sleepers .happysleeper-list .sleepercard .detailtext {
+  color: #646464;
+  font-size: 0.875rem;
+  line-height: 22px;
+  font-family: 'red_hat_displayregular';
+  margin: 6px 0 0;
+  display: block;
+}
+
+.testimonials {
+  padding: 60px 0;
+}
+
+.testimonials .slick-track {
+  margin: 0 auto;
+}
+
+.testimonials .slick-next:before,
+.testimonials .slick-prev:before {
+  color: #fff;
+}
+
+.testimonials .slick-next {
+  right: -21px;
+}
+
+.testimonials .slick-prev {
+  left: -24px;
+}
+
+.testimonials .heading-block {
+  padding-bottom: 30px;
+}
+
+.testimonials .heading-block:after {
+  display: none;
+}
+
+.testimonials .heading-block .title,
+.testimonials .heading-block .subtitle {
+  color: #fff;
+}
+
+.testimonials .singleblock {
+  background: #fff;
+  margin: 0 5px;
+  padding: 5px;
+  border-radius: 5px;
+  color: #333333;
+  font-family: 'red_hat_displayregular';
+  font-size: 0.875rem;
+  line-height: 20px;
+  display: inline-block;
+  min-height: 434px;
+}
+
+.testimonials .singleblock .rating-star {
+  padding: 10px;
+}
+
+.testimonials .singleblock .review-text {
+  padding: 0 15px 15px;
+  min-height: 75px;
+}
+
+.testimonials .singleblock .sleeper-name {
+  font-size: 0.9375rem;
+  font-family: 'Red Hat Display Medium';
+  padding: 0 10px 20px;
+}
+
+.testimonials .singleblock .sleeper-name small {
+  font-family: 'red_hat_displayregular';
+  display: block;
+  font-size: 0.875rem;
+}
+
+.testimonials .singleblock figure:before {
+  padding-top: 75%;
+}
+
+.best-sellers {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.best-sellers .heading-block {
+  padding-bottom: 40px;
+}
+
+.best-sellers .heading-block::after {
+  display: none;
+}
+
+.best-sellers .slider-topseller .slick-next {
+  right: 10px;
+}
+
+.best-sellers .slider-topseller .slick-prev {
+  left: 10px;
+  z-index: 1;
+}
+
+.best-sellers .slider-topseller .slick-arrow {
+  background: #fff;
+  width: 30px;
+  height: 30px;
+  top: 42%;
+}
+
+.best-sellers a {
+  display: block;
+  padding: 0 5px;
+}
+
+.best-sellers .detail-product {
+  padding: 0 5px;
+}
+
+.best-sellers .detail-product .name {
+  font-size: 15px;
+  line-height: 20px;
+  color: #333333;
+  font-family: 'red_hat_displayregular';
+  letter-spacing: 0.01em;
+  margin: 5px 0 10px;
+}
+
+.best-sellers .detail-product .price {
+  color: #333333;
+  font-family: 'Red Hat Display Medium';
+  letter-spacing: 0.01em;
+}
+
+.best-sellers .detail-product .price strong {
+  font-size: 16px;
+  margin-right: 5px;
+}
+
+.best-sellers .detail-product .price strike {
+  color: #646464;
+  font-family: 'red_hat_displayregular';
+}
+
+.best-sellers .detail-product .price .green-tag {
+  color: #4caf4f;
+  margin-left: 5px;
+}
+
+.best-sellers .detail-product .rating-box {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  justify-content: start;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  color: #333333;
+  font-family: 'Red Hat Display Medium';
+  letter-spacing: 0.01em;
+  -webkit-column-gap: 10px;
+  -moz-column-gap: 10px;
+  column-gap: 10px;
+  margin: 10px 0;
+}
+
+.accessories-block .heading-block {
+  padding-bottom: 40px;
+}
+
+.accessories-block .heading-block:after {
+  display: none;
+}
+
+.accessories-block .grid-4\/4 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  text-align: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+}
+
+.accessories-block .grid-4\/4 .single-grid {
+  width: 23.8%;
+  display: block;
+  margin: 0px 10px 20px;
+}
+
+.accessories-block .grid-4\/4 .single-grid:hover .category-name {
+  color: #0055a4;
+}
+
+.accessories-block .grid-4\/4 .single-grid figure img {
+  border-radius: 3px;
+}
+
+.accessories-block .grid-4\/4 .category-name {
+  font-size: 1.0625rem;
+  line-height: 20px;
+  color: #333333;
+  font-family: 'Red Hat Display Medium';
+  margin: 10px 0 20px;
+  -webkit-transition: 0.3s all ease-in-out;
+  transition: 0.3s all ease-in-out;
+}
+
+.brands-block {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 1fr 15px 1fr 15px 1fr 15px 1fr;
+  grid-template-columns: repeat(4, 1fr);
+  grid-row-gap: 15px;
+  grid-column-gap: 15px;
+  text-align: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.brands-block li {
+  max-width: 220px;
+  margin: 0 auto;
+}
+
+.query-block {
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/penguin/background-quiz.png') no-repeat;
+  background-size: cover;
+}
+
+.query-block .flex {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
+  padding: 30px 0;
+}
+
+.query-block .flex figure {
+  margin: 0 10px;
+  position: relative;
+}
+
+.query-block .flex a {
+  display: block;
+}
+
+.query-block .flex a .BTNmattress {
+  margin-top: 10px;
+  -webkit-transition: 0.3s all ease-in-out;
+  transition: 0.3s all ease-in-out;
+}
+
+.query-block .flex a:hover .BTNmattress {
+  background: #1e385d;
+}
+
+.query-block .flex a:hover img {
+  -webkit-filter: brightness(1.08);
+  filter: brightness(1.08);
+  -webkit-transition: 0.3s all ease-in-out;
+  transition: 0.3s all ease-in-out;
+}
+
+.query-block .flex .title {
+  font-size: 1.9375rem;
+  line-height: 42px;
+  font-family: 'Abhay-Libre Bold';
+  color: #333333;
+  letter-spacing: 0.01em;
+}
+
+.query-block .flex .title span {
+  color: #0055a4;
+}
+
+.query-block .flex .subtitle {
+  color: #333333;
+  font-family: 'red_hat_displayregular';
+  font-size: 0.9375rem;
+  line-height: 18px;
+}
+
+.query-block .flex figcaption {
+  position: absolute;
+  bottom: 30px;
+  left: 10px;
+  right: 10px;
+  padding: 0 15px;
+}
+
+.query-block .query-number {
+  text-align: center;
+  margin: 20px auto 0;
+}
+
+.query-block .query-number b {
+  font-size: 1.5625rem;
+  line-height: 30px;
+  font-family: 'Red Hat Display Medium';
+  color: #0055a4;
+  cursor: pointer;
+  font-weight: normal;
+}
+
+.query-block .query-number span {
+  font-size: 1.5rem;
+  line-height: 28px;
+  color: #333333;
+  font-family: 'red_hat_displayregular';
+  margin-left: 10px;
+}
+
+.query-block .query-number span:hover a {
+  color: #0055a4;
+}
+
+.query-block .query-number a {
+  color: #333333;
+  -webkit-transition: 0.3s all ease-in-out;
+  transition: 0.3s all ease-in-out;
+}
+
+.matters-size {
+  border-bottom: 5px solid #f5f5f5;
+}
+
+.matters-size .heading-block {
+  padding-bottom: 30px;
+}
+
+.matters-size .heading-block:after {
+  display: none;
+}
+
+.matters-size .slider-size {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.matters-size .slider-size a {
+  text-align: center;
+  margin: 0 auto;
+  color: #333333;
+  font-family: 'Red Hat Display Medium';
+  font-size: 0.9375rem;
+  line-height: 20px;
+}
+
+.matters-size .slider-size img {
+  height: 155px;
+  margin: 0 0 10px;
+}
+
+.matters-size .btn-block {
+  text-align: center;
+  margin: 55px auto 0;
+}
+
+.matters-size .btn-block .BTNmattress {
+  padding: 12px 30px;
+}
+
+.store-section {
+  background: #f0f5ff;
+}
+
+.store-section .store-wrpr {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+}
+
+.store-section .store-wrpr img {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.store-section .store-wrpr .right-panel {
+  background: #fff;
+  padding: 40px;
+  margin-left: -240px;
+  border-radius: 10px;
+  -webkit-box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.store-section .store-wrpr .right-panel .heading-block {
+  padding-bottom: 30px;
+}
+
+.store-section .store-wrpr .right-panel .heading-block::after {
+  display: none;
+}
+
+.store-section .store-wrpr .right-panel .heading-block .title,
+.store-section .store-wrpr .right-panel .heading-block .subtitle {
+  text-align: left;
+}
+
+.store-section .store-wrpr .right-panel .heading-block .title span {
+  color: #0055a4;
+  font-size: 3rem;
+}
+
+.store-section .store-wrpr .right-panel .heading-block .subtitle b {
+  color: #f3601e;
+  font-weight: normal;
+}
+
+.store-section .store-wrpr .right-panel .viewallbtn {
+  display: none;
+}
+
+.store-section .store-wrpr .store-list {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 1fr 30px 1fr 30px 1fr 30px 1fr 30px 1fr;
+  grid-template-columns: repeat(5, 1fr);
+  grid-row-gap: 20px;
+  grid-column-gap: 30px;
+}
+
+.store-section .store-wrpr .store-list .storelocate {
+  font-size: 1rem;
+  line-height: 18px;
+  font-family: 'red_hat_displayregular';
+  color: #333333;
+  text-align: center;
+  display: inline-block;
+}
+
+.store-section .store-wrpr .store-list .storelocate img {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.mattress-quiz-wrpr,
+.Pillow-quiz-wrpr {
+  background: #fff;
+  position: fixed;
+  right: -110%;
+  top: 0;
+  width: 550px;
+  height: 100vh;
+  overflow: auto;
+  z-index: 111111;
+}
+
+.mattress-quiz-wrpr .head,
+.Pillow-quiz-wrpr .head {
+  background: #f5f5f5;
+  padding: 20px 30px;
+  color: #333333;
+  font-family: 'Red Hat Display Medium';
+  font-size: 1.125rem;
+  line-height: 20px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.mattress-quiz-wrpr .head .close-popup,
+.Pillow-quiz-wrpr .head .close-popup {
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.mattress-quiz-wrpr .mattressForm,
+.Pillow-quiz-wrpr .mattressForm {
+  padding: 20px 30px;
+}
+
+.mattress-quiz-wrpr .mattressForm .field,
+.Pillow-quiz-wrpr .mattressForm .field {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  row-gap: 10px;
+}
+
+.mattress-quiz-wrpr .mattressForm .field label,
+.Pillow-quiz-wrpr .mattressForm .field label {
+  width: 48%;
+  font-size: 0.875rem;
+  line-height: 18px;
+  font-family: 'red_hat_displayregular';
+  color: #333333;
+  position: relative;
+  padding-left: 20px;
+  cursor: pointer;
+}
+
+.mattress-quiz-wrpr .mattressForm .field label input,
+.Pillow-quiz-wrpr .mattressForm .field label input {
+  position: absolute;
+  top: 2px;
+  left: 0;
+  cursor: pointer;
+}
+
+.mattress-quiz-wrpr .question,
+.Pillow-quiz-wrpr .question {
+  margin-bottom: 40px;
+}
+
+.mattress-quiz-wrpr .question .query-qus,
+.Pillow-quiz-wrpr .question .query-qus {
+  margin-bottom: 15px;
+  font-size: 1.0625rem;
+  line-height: 21px;
+  font-family: 'Red Hat Display Medium';
+  color: #333333;
+}
+
+.mattress-quiz-wrpr .error,
+.Pillow-quiz-wrpr .error {
+  color: #e32526;
+  font-size: 0.75rem;
+  display: none;
+}
+
+.mattress-quiz-wrpr .submit-btn,
+.Pillow-quiz-wrpr .submit-btn {
+  background-color: #0055a4;
+  color: #fff;
+  border: none;
+  padding: 15px 10px;
+  width: 100%;
+  cursor: pointer;
+  border-radius: 2px;
+  font-size: 1.125rem;
+  line-height: 20px;
+  font-family: 'Red Hat Display Medium';
+  text-transform: uppercase;
+}
+
+.mattress-quiz-wrpr .form-text,
+.Pillow-quiz-wrpr .form-text {
+  padding: 15px 30px 10px;
+  font-size: 0.9375rem;
+  line-height: 22px;
+  color: #333333;
+  font-family: 'red_hat_displayregular';
+}
+
+.media-container {
+  background: #fff;
+}
+
+.media-container .heading-block {
+  margin-bottom: 30px;
+}
+
+.media-container img {
+  display: block;
+  margin: 0 auto;
+  -webkit-filter: grayscale(100%);
+  filter: grayscale(100%);
+}
+
+.viewallbtn {
+  background: #fff;
+  color: #0055a4;
+  border: 2px solid #0055a4;
+  font-family: 'Red Hat Display Medium';
+  font-size: 16px;
+  line-height: 20px;
+  display: block;
+  margin: 20px auto 0;
+  width: 50%;
+  padding: 10px;
+  text-align: center;
+  border-radius: 3px;
+}
+
+@media (max-width: 1700px) and (min-width: 1300px) {
+  .mattress-topsection {
+    height: 560px;
+  }
+
+  .accessories-block .grid-4\/4 .single-grid {
+    margin: 0px 6px 20px;
+  }
+
+  .compare-mattress .mattress-card {
+    min-height: 855px;
+  }
+
+  .testimonials .singleblock {
+    min-height: 436px;
+  }
+
+  .query-block .query-number {
+    margin: 35px auto 0;
+  }
+}
+
+@media screen and (max-width: 1366px) {
+  .mattress-topsection {
+    height: 500px;
+  }
+
+  .mattress-info-list li {
+    margin: 0 20px;
+  }
+
+  .compare-mattress .card-detail .detailwithbar li img {
+    margin-left: 5px;
+  }
+
+  .accessories-block .grid-4\/4 .single-grid {
+    width: 22.5%;
+  }
+}
+
+@media screen and (max-width: 1280px) {
+  .space-70 {
+    padding: 50px 0;
+  }
+
+  .mattress-topsection {
+    height: 450px;
+  }
+
+  .mattress-info-list li {
+    margin: 0 15px;
+    font-size: 16px;
+  }
+
+  .heading-block .title {
+    font-size: 2.25rem;
+    line-height: 40px;
+  }
+
+  .happy-sleepers .happysleeper-list .sleepercard .bold-text {
+    font-size: 2.8125rem;
+    line-height: 50px;
+  }
+
+  .compare-mattress .mattress-card {
+    margin: 0 6px 10px;
+    width: 32%;
+  }
+
+  .mattress-quiz-wrpr,
+  .Pillow-quiz-wrpr {
+    max-width: 550px;
+  }
+}
+
+@media screen and (max-width: 1212px) {
+  .heading-block .title {
+    font-size: 2rem;
+    line-height: 38px;
+  }
+
+  .store-section .store-wrpr img {
+    max-width: 710px;
+  }
+
+  .store-section .store-wrpr .right-panel {
+    padding: 30px;
+  }
+
+  .mattress-layer .left-panel figure img {
+    max-width: 585px;
+  }
+
+  .compare-mattress .card-detail .green-checklist li {
+    font-size: 0.875rem;
+  }
+
+  .compare-mattress .card-detail .detailwithbar li img {
+    max-width: 270px;
+    vertical-align: middle;
+  }
+
+  .testimonials .singleblock .review-text {
+    padding: 0 5px 15px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .container {
+    padding: 0 10px;
+  }
+
+  .space-70 {
+    padding: 40px 0;
+  }
+
+  .mb-view {
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  .heading-block .title {
+    font-size: 27px;
+    line-height: 31px;
+    letter-spacing: 0.02em;
+    margin-bottom: 3px;
+    font-family: 'Abhay-Libre Extra Bold';
+  }
+
+  .heading-block .subtitle {
+    font-size: 13px;
+    line-height: 20px;
+  }
+
+  .heading-block::after {
+    width: 130px;
+    margin-top: 10px;
+  }
+
+  .BTNmattress {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+
+  .top-section {
+    padding: 0;
+    background: #fff;
+  }
+
+  .top-section .flex {
+    display: block;
+    text-align: center;
+  }
+
+  .top-section figure img {
+    max-width: 140px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .top-section .more-content {
+    max-width: 100%;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .horizontal-scrolling-items {
+    display: block !important;
+  }
+
+  .mattress-category-section {
+    padding: 0 10px;
+    margin: 0;
+  }
+
+  .mattress-category-section .icons-list {
+    display: block;
+    overflow: auto;
+    white-space: nowrap;
+    padding: 15px 0;
+    margin-right: -10px;
+  }
+
+  .mattress-category-section .icons-list a {
+    width: 24%;
+    margin: 0 5px 0px 0;
+  }
+
+  .mattress-category-section .icons-list a .category-name {
+    font-size: 13px;
+    line-height: 18px;
+    font-family: 'red_hat_displayregular';
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  }
+
+  .mattress-topsection {
+    background: none;
+    height: 100%;
+  }
+
+  .mattress-info {
+    padding: 10px 0px 8px 10px;
+  }
+
+  .mattress-info-list {
+    display: block;
+    white-space: nowrap;
+    overflow: auto;
+  }
+
+  .mattress-info-list li {
+    margin: 0 15px 0 0px;
+    font-size: 13px;
+    text-align: left;
+    line-height: 17px;
+  }
+
+  .mattress-info-list li img {
+    margin-right: 10px;
+    width: 38px;
+    height: 38px;
+  }
+
+  .about-layers {
+    background: #fff;
+  }
+
+  .mattress-layer {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: reverse;
+    -ms-flex-direction: column-reverse;
+    flex-direction: column-reverse;
+    background: #fff;
+    padding-top: 0;
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 20px;
+  }
+
+  .mattress-layer .tabination-slides .image-tab .Button {
+    width: 26px;
+    height: 26px;
+    font-size: 0.875rem;
+    position: relative;
+    right: 0;
+  }
+
+  .mattress-layer .tabination-slides .image-tab.layer1.active button,
+  .mattress-layer .tabination-slides .image-tab.layer2.active button,
+  .mattress-layer .tabination-slides .image-tab.layer3.active button,
+  .mattress-layer .tabination-slides .image-tab.layer4.active button,
+  .mattress-layer .tabination-slides .image-tab.layer5.active button {
+    background: #0055a4;
+    color: #fff;
+  }
+
+  .mattress-layer .tabination-slides .image-tab.layer1 {
+    top: 30px !important;
+  }
+
+  .mattress-layer .tabination-slides .image-tab.layer2 {
+    top: 29% !important;
+    left: 45%;
+  }
+
+  .mattress-layer .tabination-slides .image-tab.layer3 {
+    top: 40% !important;
+    left: 54%;
+  }
+
+  .mattress-layer .tabination-slides .image-tab.layer4 {
+    left: 62%;
+    bottom: 36%;
+  }
+
+  .mattress-layer .tabination-slides .image-tab.layer5 {
+    top: 75%;
+    right: 40%;
+  }
+
+  .mattress-layer .right-panel {
+    width: 100%;
+    margin: 30px 0px 0;
+  }
+
+  .mattress-layer .right-panel.accordion {
+    display: none;
+  }
+
+  .mattress-layer .right-panel.mobileslider {
+    display: block;
+  }
+
+  .mattress-layer .right-panel.mobileslider .accordion {
+    display: block;
+    overflow: auto;
+    white-space: nowrap;
+  }
+
+  .mattress-layer .right-panel.mobileslider .accordion .accordion-item {
+    display: inline-block;
+    vertical-align: top;
+    margin: 0 10px 20px 0;
+    min-height: 290px;
+    height: 290px;
+    border-radius: 5px;
+    -webkit-box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  .mattress-layer .right-panel.mobileslider .accordion .accordion-content {
+    display: block;
+    white-space: normal;
+  }
+
+  .mattress-layer .right-panel.mobileslider .accordion .slick-dots {
+    text-align: center;
+  }
+
+  .mattress-layer .right-panel.mobileslider .accordion .icon {
+    display: none;
+  }
+
+  .mattress-layer .right-panel.mobileslider .slick-dots li {
+    margin-right: 10px;
+  }
+
+  .mattress-layer .right-panel.mobileslider .slick-dots li button {
+    margin-right: 45px;
+  }
+
+  .mattress-layer .right-panel.mobileslider .slick-dots li button::before {
+    width: 54px;
+    height: 5px;
+    border-radius: 15px;
+  }
+
+  .mattress-layer .right-panel.mobileslider .slick-dots li.slick-active button:before {
+    background: #0055a4;
+  }
+
+  .mattress-layer .accordion .accordion-header {
+    padding: 15px 10px;
+    white-space: normal;
+    color: #0055a4;
+    font-size: 16px;
+  }
+
+  .mattress-layer .accordion .accordion-content {
+    padding-top: 0;
+  }
+
+  .mattress-layer .accordion .accordion-content p {
+    color: #333333;
+  }
+
+  .mattress-layer .accordion .accordion-content p b {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .mattress-layer .accordion .accordion-item {
+    border-bottom: 1px solid #ddd;
+    position: relative;
+    border: 1px solid #e7e7e7;
+  }
+
+  .mattress-layer .accordion .accordion-item:nth-last-child(1) {
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  .mid-banner {
+    padding: 20px 10px;
+    background: #fff;
+  }
+
+  .compare-mattress {
+    padding: 30px 10px;
+  }
+
+  .compare-mattress .mattress-card {
+    margin: 0 15px 15px 0;
+    width: 100%;
+    text-align: left;
+    white-space: normal;
+    -webkit-box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    min-height: 730px;
+  }
+
+  .compare-mattress .firmTag {
+    position: absolute;
+    top: 9px;
+    left: 9px;
+    padding: 5px 10px;
+    color: #1e385d;
+    background: #ffaa00;
+    border-radius: 2px;
+    font-size: 13px;
+    font-family: 'Red Hat Display Medium';
+  }
+
+  .compare-mattress .card-detail {
+    padding: 10px 10px 20px;
+  }
+
+  .compare-mattress .card-detail .review-block img {
+    max-width: 85px;
+  }
+
+  .compare-mattress .card-detail .review-block .review-text {
+    font-size: 0.875rem;
+  }
+
+  .compare-mattress .card-detail .bottomdiv .price {
+    font-size: 14px;
+  }
+
+  .compare-mattress .card-detail .bottomdiv .price b {
+    font-size: 20px;
+    line-height: 24px;
+  }
+
+  .compare-mattress .card-detail .detailwithbar li {
+    font-size: 14px;
+    line-height: 25px;
+  }
+
+  .compare-mattress .card-detail .detailwithbar li img {
+    max-width: 200px;
+  }
+
+  .compare-mattress .card-detail .mattress-name {
+    font-size: 1.3125rem;
+    line-height: 32px;
+    font-family: 'Red Hat Display Medium';
+    margin-bottom: 0;
+  }
+
+  .compare-mattress .card-detail .green-checklist li {
+    font-size: 0.875rem;
+    line-height: 26px;
+  }
+
+  .compare-mattress .explore-link {
+    font-size: 1rem;
+    line-height: 18px;
+    margin-top: 20px;
+  }
+
+  .happy-sleepers {
+    background: #f5f5f5;
+    padding-bottom: 0;
+  }
+
+  .happy-sleepers:before {
+    display: none;
+  }
+
+  .happy-sleepers .happysleeper-list {
+    position: relative;
+    margin-top: 30px;
+    z-index: unset;
+    padding: 0 10px;
+  }
+
+  .happy-sleepers .happysleeper-list .sleepercard {
+    width: 100%;
+    text-align: left;
+    margin: 0 0px 15px;
+    padding: 20px;
+    background: #fff;
+    -webkit-box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  .happy-sleepers .happysleeper-list .sleepercard img {
+    display: block;
+    font-size: 3.875rem;
+  }
+
+  .happy-sleepers .happysleeper-list .sleepercard .bold-text {
+    margin: 10px 5px 0 0;
+    display: inline-block;
+  }
+
+  .happy-sleepers .happysleeper-list .sleepercard .subtext {
+    display: inline-block;
+    width: 50%;
+  }
+
+  .testimonials {
+    background: #0055a4;
+    padding: 40px 10px;
+    margin-top: 20px;
+  }
+
+  .testimonials .singleblock .rating-star {
+    padding: 10px 0 0;
+  }
+
+  .testimonials .singleblock .rating-star img {
+    max-width: 90px;
+  }
+
+  .testimonial-sliders {
+    white-space: nowrap;
+    overflow: auto;
+    padding: 0;
+    margin-right: -10px;
+  }
+
+  .testimonial-sliders .singleblock {
+    white-space: normal;
+    vertical-align: top;
+    width: 80%;
+    padding: 5px 4px;
+    margin: 0 10px 0 0;
+    min-height: 418px;
+  }
+
+  .accessories-block {
+    padding: 40px 10px;
+    background: #fff;
+  }
+
+  .accessories-block .heading-block {
+    padding-bottom: 25px;
+  }
+
+  .accessories-block .grid-4\/4 {
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: start;
+  }
+
+  .accessories-block .grid-4\/4 .single-grid {
+    width: 47%;
+    margin: 0 5px 15px;
+  }
+
+  .accessories-block .grid-4\/4 .category-name {
+    font-size: 0.875rem;
+    line-height: 18px;
+    margin: 5px 0;
+  }
+
+  .query-block .flex {
+    padding: 0;
+    white-space: normal;
+    display: block;
+  }
+
+  .query-block .flex .title {
+    font-size: 1.625rem;
+    line-height: 32px;
+  }
+
+  .query-block .flex .subtitle {
+    font-size: 13px;
+    display: none;
+  }
+
+  .query-block .flex figcaption {
+    bottom: 20px;
+    left: 0px;
+  }
+
+  .query-block .flex a {
+    margin-bottom: 15px;
+  }
+
+  .query-block .flex figure {
+    margin: 0;
+  }
+
+  .query-block .query-number b {
+    font-size: 1.125rem;
+    display: block;
+    font-family: 'red_hat_displayregular';
+  }
+
+  .query-block .query-number span {
+    font-size: 20px;
+    font-family: 'Red Hat Display Medium';
+    margin-left: 0;
+  }
+
+  .matters-size {
+    background: #edf3f6;
+    border: 0;
+  }
+
+  .matters-size .slider-size {
+    grid-row-gap: 25px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .matters-size .slider-size img {
+    height: 106px;
+  }
+
+  .matters-size .slider-size a {
+    font-size: 0.875rem;
+    font-family: 'red_hat_displayregular';
+  }
+
+  .brands-block {
+    background: #fff;
+    padding: 40px 10px;
+    -ms-grid-columns: 1fr 0px 1fr;
+    grid-template-columns: repeat(2, 1fr);
+    grid-row-gap: 0px;
+    grid-column-gap: 0px;
+  }
+
+  .brands-block li {
+    margin: unset;
+    max-width: 100%;
+  }
+
+  .brands-block li:nth-of-type(1) {
+    border-bottom: 1px solid #e5e5e5;
+    border-right: 1px solid #e5e5e5;
+  }
+
+  .brands-block li:nth-of-type(2) {
+    border-bottom: 1px solid #e5e5e5;
+    margin: 0 0 10px;
+  }
+
+  .brands-block li:nth-child(3) {
+    border-right: 1px solid #e5e5e5;
+    margin-top: -15px;
+  }
+
+  .brands-block li:nth-child(3) img {
+    margin-top: 15px;
+  }
+
+  .brands-block li:nth-of-type(4) img {
+    margin-top: 15px;
+  }
+
+  .brands-block li img {
+    max-width: 150px;
+  }
+
+  .store-section {
+    padding-top: 0;
+  }
+
+  .store-section .store-wrpr {
+    display: block;
+  }
+
+  .store-section .store-wrpr img {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .store-section .store-wrpr .right-panel {
+    position: relative;
+    display: block;
+    width: 94%;
+    margin: -100px auto 10px;
+    padding: 20px;
+  }
+
+  .store-section .store-wrpr .right-panel .heading-block {
+    padding-bottom: 20px;
+  }
+
+  .store-section .store-wrpr .right-panel .heading-block .title {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .store-section .store-wrpr .right-panel .heading-block .title span {
+    font-size: 30px;
+  }
+
+  .store-section .store-wrpr .right-panel .heading-block .subtitle {
+    text-align: center;
+  }
+
+  .store-section .store-wrpr .right-panel .viewallbtn {
+    display: block;
+  }
+
+  .store-section .store-wrpr .store-list {
+    -ms-grid-columns: 1fr 10px 1fr 10px 1fr;
+    grid-template-columns: repeat(3, 1fr);
+    grid-row-gap: 10px;
+    grid-column-gap: 10px;
+  }
+
+  .store-section .store-wrpr .store-list .storelocate {
+    font-size: 0.875rem;
+    line-height: 18px;
+  }
+
+  .store-section .store-wrpr .store-list .storelocate.viewall {
+    display: none;
+  }
+
+  .store-section .store-wrpr .store-list .storelocate img {
+    max-width: 72px;
+  }
+
+  .mattress-quiz-wrpr,
+  .Pillow-quiz-wrpr {
+    width: 100%;
+  }
+
+  .mattress-quiz-wrpr .head,
+  .Pillow-quiz-wrpr .head {
+    padding: 15px 20px;
+    font-size: 1rem;
+  }
+
+  .mattress-quiz-wrpr .form-text,
+  .Pillow-quiz-wrpr .form-text {
+    padding: 10px 15px;
+    font-size: 0.875rem;
+    line-height: 20px;
+  }
+
+  .mattress-quiz-wrpr .mattressForm,
+  .Pillow-quiz-wrpr .mattressForm {
+    padding: 20px;
+  }
+
+  .mattress-quiz-wrpr .mattressForm .field,
+  .Pillow-quiz-wrpr .mattressForm .field {
+    display: block;
+  }
+
+  .mattress-quiz-wrpr .mattressForm .field label,
+  .Pillow-quiz-wrpr .mattressForm .field label {
+    width: 100%;
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  .mattress-quiz-wrpr .question,
+  .Pillow-quiz-wrpr .question {
+    margin-bottom: 25px;
+  }
+
+  .mattress-quiz-wrpr .question .query-qus,
+  .Pillow-quiz-wrpr .question .query-qus {
+    font-size: 0.9375rem;
+  }
+
+  .mattress-manufacture {
+    padding: 30px 10px 10px;
+    background: #fff;
+  }
+
+  .best-sellers {
+    background: #fff;
+    padding: 40px 10px;
+  }
+
+  .best-sellers .heading-block {
+    padding-bottom: 20px;
+  }
+
+  .best-sellers .slider-topseller {
+    overflow: auto;
+    white-space: nowrap;
+    display: block;
+  }
+
+  .best-sellers .slider-topseller a {
+    display: inline-block;
+    vertical-align: top;
+    padding: 0;
+    width: 65%;
+    white-space: normal;
+    margin-right: 10px;
+  }
+
+  .best-sellers .detail-product .name {
+    font-size: 14px;
+  }
+
+  .best-sellers .detail-product .price strong {
+    font-weight: normal;
+    font-size: 15px;
+  }
+
+  .best-sellers .detail-product .rating-count {
+    color: #646464;
+    font-family: 'red_hat_displayregular';
+  }
+
+  .best-sellers .detail-product .rating-box img {
+    max-width: 70px;
+  }
+}
+
+@media only screen and (max-width: 320px) {
+  .mattress-category-section .icons-list a {
+    width: 25%;
+  }
+
+  .compare-mattress .offertext {
+    padding: 7px;
+    font-size: 14px;
+    line-height: 10px;
+  }
+
+  .compare-mattress .card-detail .detailwithbar li img {
+    max-width: 170px;
+  }
+
+  .compare-mattress .explore-link {
+    margin: 15px auto 0;
+    font-size: 15px;
+  }
+
+  .query-block .flex .title {
+    color: #222;
+    font-size: 21px;
+    line-height: 24px;
+  }
+
+  .accessories-block .grid-4\/4 .single-grid {
+    width: 46%;
+  }
+
+  .accessories-block .grid-4\/4 .category-name {
+    font-size: 14px;
+  }
+}
+
+@media only screen and (min-width: 2000px) {
+  .compare-mattress .mattress-card {
+    min-height: 960px;
+  }
+}

@@ -1,0 +1,968 @@
+.hide {
+  display: none;
+}
+body {
+  color: #242424;
+}
+p {
+  color: #4a4a4a;
+}
+.persofa-banner {
+  display: block;
+  text-align: center;
+  margin-top: 7px;
+}
+.persofa-banner img {
+  vertical-align: middle;
+}
+.perfectsofa figure {
+  position: relative;
+}
+.perfectsofa figure img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  margin: auto;
+}
+.perfectsofa figure:before {
+  content: '';
+  display: block;
+  padding-top: 100%;
+}
+.container-sofa {
+  max-width: 1146px;
+  display: block;
+  margin: 0 auto;
+}
+.tablinks {
+  background: #f2f2f2;
+  text-align: center;
+  box-shadow: 0px 5px 6px #00000029;
+}
+.tablinks li {
+  display: inline-block;
+  font-size: 16px;
+  margin: 0 10px;
+}
+.tablinks li a {
+  color: #4b4b4b;
+  display: block;
+  padding: 15px 10px 12px;
+}
+.tablinks li a.active,
+.tablinks li a:hover {
+  border-bottom: 3px solid #e57200;
+}
+.headingType {
+  font-family: 'Gelasio', serif;
+  font-size: 2rem;
+  display: block;
+  text-align: center;
+  padding: 0 0 40px 0;
+  line-height: normal;
+}
+.persofatype {
+  padding: 70px 0 60px;
+  border-bottom: 1px solid #dedede;
+}
+.persofatype ul {
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+}
+.persofatype ul li {
+  width: 32%;
+}
+.persofatype span {
+  display: block;
+  font-family: 'Gelasio', serif;
+  font-size: 1.3125rem;
+  padding: 15px 0 5px;
+}
+.persofatype figure:before {
+  padding-top: 58%;
+}
+.sofa-savespace {
+  padding: 60px 0 0;
+}
+.sectionFlex {
+  display: flex;
+  justify-content: space-between;
+}
+.sectionFlex figure {
+  width: 53%;
+}
+.sectionFlex figure:before {
+  padding-top: 60%;
+}
+.sectionFlex .right {
+  width: 44%;
+  line-height: 20px;
+}
+.sectionFlex .title {
+  font-family: 'Gelasio', serif;
+  font-size: 21px;
+}
+.sectionFlex strong {
+  font-family: 'Gelasio', serif;
+  font-size: 16px;
+  margin-top: 15px;
+  display: block;
+}
+.sectionFlex ul.list {
+  margin: 10px 0;
+}
+.sectionFlex ul.list li {
+  margin: 8px 0;
+  position: relative;
+  padding-left: 15px;
+}
+.sectionFlex ul.list li:before {
+  width: 6px;
+  height: 6px;
+  content: '';
+  display: inline-block;
+  position: absolute;
+  background: #434343;
+  -moz-border-radius: 100%;
+  -webkit-border-radius: 100%;
+  -khtml-border-radius: 100%;
+  border-radius: 100%;
+  left: 0;
+  top: 5px;
+}
+.sectionFlex ul.list li b {
+  font-weight: normal;
+  font-family: 'robotomedium';
+}
+.flex-sofas {
+  display: flex;
+  justify-content: space-between;
+  padding: 60px 0;
+  text-align: center;
+  border-bottom: 1px solid #dedede;
+}
+.flex-sofas li {
+  width: 32%;
+}
+.flex-sofas span {
+  display: block;
+  font-family: 'Gelasio', serif;
+  font-size: 1.3125rem;
+  padding: 15px 0 5px;
+}
+.flex-sofas figure:before {
+  padding-top: 58%;
+}
+.content-section.contentSteps {
+  padding: 60px 60px 0;
+}
+.content-section.contentSteps ul {
+  display: flex;
+  flex-wrap: wrap;
+  text-align: center;
+  justify-content: space-around;
+  padding: 30px 0;
+  margin-top: 30px;
+}
+.content-section.contentSteps ul li {
+  width: 31%;
+  background: #f5f5f5;
+  padding: 10px;
+  box-shadow: 0px 1px 5px #1010104f;
+}
+.content-section.contentSteps label {
+  display: block;
+  width: 50px;
+  height: 50px;
+  background: #3e3c3b;
+  color: #fff;
+  -moz-border-radius: 100%;
+  -webkit-border-radius: 100%;
+  -khtml-border-radius: 100%;
+  border-radius: 100%;
+  margin: 0 auto 17px;
+  font-size: 22px;
+  font-family: 'robotomedium';
+  line-height: 50px;
+  margin-top: -31px;
+}
+.content-section {
+  text-align: center;
+  max-width: 1140px;
+  margin: 0 auto;
+  color: #2d2d2d;
+  padding-top: 60px;
+}
+.content-section .headingType {
+  padding-bottom: 15px;
+}
+.content-section p {
+  margin-bottom: 5px;
+}
+.content-section span {
+  font-family: 'robotomedium';
+  font-size: 17px;
+  display: block;
+  margin-bottom: 5px;
+}
+.content-section b {
+  font-weight: normal;
+  font-family: 'robotomedium';
+}
+.headingType p {
+  font-family: 'robotoregular';
+  font-size: 14px;
+  font-weight: normal;
+  margin-top: 5px;
+}
+.fabrics-type {
+  padding: 60px 0;
+  border-top: 1px solid #dedede;
+  margin-top: 60px;
+}
+.fablinks {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.fablinks li {
+  display: inline-block;
+  font-size: 17px;
+  margin: 0 15px;
+}
+.fablinks li a {
+  color: #4b4b4b;
+  padding: 5px 0px;
+  display: block;
+  font-family: 'robotomedium';
+}
+.fablinks li.active {
+  border-bottom: 2px solid #e57200;
+}
+.fabcontent ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.fabcontent li {
+  display: inline-block;
+  width: 83px;
+  margin: 0 5px;
+  text-align: center;
+}
+.fabcontent li span {
+  display: block;
+  padding: 8px 0 0;
+  line-height: normal;
+}
+.fabcontent p {
+  text-align: center;
+  max-width: 70%;
+  margin: 0 auto 20px;
+}
+.fabcontent p b {
+  font-weight: normal;
+  font-family: 'robotomedium';
+}
+.fabcontent .tab {
+  display: none;
+}
+.fabcontent .tab.active {
+  display: block;
+}
+.sofavideo {
+  margin: 60px auto 0px auto !important;
+  text-align: center;
+}
+.sofavideo .headingType {
+  padding-bottom: 0px;
+}
+.sofavideo .videoClass {
+  margin-top: 30px;
+}
+.sofas-filled {
+  max-width: 1175px;
+  margin: 0 auto;
+  border-bottom: 1px solid #dedede;
+  border-top: 1px solid #dedede;
+  padding: 60px 0;
+}
+.sofas-filled ul {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+.sofas-filled ul li {
+  width: 24%;
+}
+.sofas-filled ul span {
+  display: block;
+  font-family: 'Gelasio', serif;
+  font-size: 1.3125rem;
+  padding: 15px 0 5px;
+}
+.sofas-filled figure:before {
+  padding-top: 55%;
+}
+.shop-Now {
+  max-width: 1175px;
+  margin: 60px auto 0;
+  border-top: 1px solid #dedede;
+  border-bottom: 1px solid #dedede;
+  padding: 60px 0;
+}
+.shop-Now ul {
+  display: flex;
+  justify-content: space-between;
+}
+.shop-Now ul li {
+  width: 24.1%;
+  text-align: center;
+}
+.shop-Now ul span {
+  font-size: 18px;
+  font-family: 'Gelasio', serif;
+  display: block;
+  margin-top: 8px;
+}
+.shop-Now ul a {
+  color: #2d2d2d;
+}
+.shop-Now ul figure:before {
+  padding-top: 68%;
+}
+.NewArrivals {
+  padding: 40px 0;
+  border-bottom: 1px solid #dedede;
+}
+.shopSlider {
+  display: none;
+}
+.shopSlider a {
+  color: #4a4a4a;
+}
+.shopSlider figure {
+  margin-bottom: 8px;
+}
+.shopSlider figure:before {
+  padding-top: 69%;
+}
+.shopSlider li {
+  margin: 0 10px;
+  font-size: 15px;
+}
+.shopSlider li figure {
+  overflow: hidden;
+}
+.shopSlider li figure img {
+  -webkit-transform: scale(1);
+  transform: scale(1);
+  -webkit-transition: 0.5s ease-in;
+  -moz-transition: 0.5s ease-in;
+  -o-transition: 0.5s ease-in;
+  transition: 0.5s ease-in;
+}
+.shopSlider li:hover figure > img {
+  transform: scale(1.02);
+}
+.shopSlider li span {
+  display: block;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.shopSlider p {
+  font-size: 16px;
+}
+.shopSlider p strike {
+  font-size: 14px;
+  color: #8b8b8b;
+  margin-left: 4px;
+}
+@media only screen and (max-width: 1099px) {
+  .persofatype {
+    padding: 60px 20px;
+  }
+  .sofa-savespace {
+    padding: 60px 20px 0;
+  }
+  .sofas-filled {
+    padding: 60px 20px;
+  }
+  .shop-Now {
+    padding: 60px 20px;
+  }
+  .content-section {
+    padding: 60px 20px 0;
+  }
+  .content-section.contentSteps {
+    padding: 60px 20px 0;
+  }
+}
+@media only screen and (max-width: 992px) {
+  .tablinks li a {
+    padding: 15px 0px 12px;
+    font-size: 14px;
+  }
+  .sectionFlex {
+    display: inherit;
+  }
+  .sectionFlex figure {
+    width: 53%;
+    float: left;
+    margin-right: 20px;
+  }
+  .sectionFlex .right {
+    width: inherit;
+  }
+  .slick-dots {
+    margin: auto;
+    text-align: center;
+  }
+  .slick-dots li {
+    margin: 0 4px !important;
+  }
+  .slick-dots li button:before {
+    border-radius: 100%;
+    background: #d2d2d2;
+  }
+  .slick-dots li.slick-active button:before {
+    background: #e57200;
+  }
+}
+@media only screen and (max-width: 720px) {
+  .persofa-banner {
+    margin-top: 0px;
+  }
+  .tablinks {
+    white-space: nowrap;
+    overflow: auto;
+    -ms-overflow-style: none;
+  }
+  .tablinks::-webkit-scrollbar {
+    display: none;
+  }
+  .sofavideo {
+    margin: 20px 10px 10px 10px !important;
+  }
+  .sofavideo .videoClass {
+    margin-top: 20px;
+  }
+  .persofatype {
+    padding: 20px 10px;
+  }
+  .headingType {
+    font-size: 20px;
+    padding-bottom: 15px;
+  }
+  .persofatype ul {
+    white-space: nowrap;
+    overflow: auto;
+    -ms-overflow-style: none;
+    display: block;
+    margin-right: -10px;
+  }
+  .persofatype ul li {
+    white-space: normal;
+    width: 80%;
+    display: inline-block;
+    margin-right: 12px;
+    vertical-align: top;
+  }
+  .persofatype ul::-webkit-scrollbar {
+    display: none;
+  }
+  .persofatype span {
+    font-size: 16px;
+  }
+  .sectionFlex figure {
+    width: 100%;
+    float: none;
+  }
+  .sectionFlex span {
+    font-size: 17px;
+    margin: 15px 0 6px;
+  }
+  .sofa-savespace {
+    padding: 20px 10px 0;
+    background: #fff;
+  }
+  .flex-sofas {
+    white-space: nowrap;
+    overflow: auto;
+    -ms-overflow-style: none;
+    display: block;
+    padding: 20px 0;
+    margin-right: -10px;
+  }
+  .flex-sofas li {
+    white-space: normal;
+    width: 80%;
+    display: inline-block;
+    margin-right: 12px;
+    vertical-align: top;
+  }
+  .flex-sofas::-webkit-scrollbar {
+    display: none;
+  }
+  .flex-sofas span {
+    font-size: 16px;
+  }
+  .content-section {
+    padding-top: 30px;
+  }
+  .fabrics-type {
+    padding: 30px 10px;
+    border-top: 1px solid #dedede;
+    margin-top: 0px;
+    background: #fff;
+  }
+  .fablinks {
+    margin-bottom: 15px;
+  }
+  .fabcontent li {
+    margin: 0 5px 10px;
+    width: 30%;
+  }
+  .fabcontent p {
+    max-width: inherit;
+  }
+  .sofas-filled {
+    padding: 30px 10px;
+  }
+  .sofas-filled ul {
+    flex-wrap: wrap;
+  }
+  .sofas-filled ul li {
+    width: 100%;
+    margin-bottom: 25px;
+  }
+  .sofas-filled ul li:last-child {
+    margin-bottom: 0px;
+  }
+  .sofas-filled ul span {
+    font-size: 17px;
+  }
+  .content-section {
+    max-width: initial;
+    background: #fff;
+    padding: 30px 10px;
+  }
+  .content-section p:last-child {
+    margin-bottom: 0px;
+  }
+  .content-section.contentSteps {
+    padding: 30px 10px;
+  }
+  .content-section.contentSteps ul {
+    padding: 0;
+  }
+  .content-section.contentSteps ul li {
+    width: 100%;
+    margin-bottom: 40px;
+  }
+  .content-section.contentSteps ul li:last-child {
+    margin-bottom: 20px;
+  }
+  .content-section .headingType {
+    padding-bottom: 6px;
+  }
+  .shop-Now {
+    padding: 20px 10px;
+    margin: 0px;
+    max-width: inherit;
+    border-bottom: 0px;
+  }
+  .shop-Now ul {
+    white-space: nowrap;
+    overflow: auto;
+    -ms-overflow-style: none;
+    display: block;
+    margin-right: -10px;
+  }
+  .shop-Now ul li {
+    white-space: normal;
+    width: 80%;
+    display: inline-block;
+    margin-right: 12px;
+    vertical-align: top;
+    background: #fff;
+  }
+  .shop-Now ul::-webkit-scrollbar {
+    display: none;
+  }
+  .shop-Now ul span {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  .footer-main {
+    background: #fff;
+  }
+  .NewArrivals {
+    padding: 25px 0;
+    border-top: 1px solid #e5e5e5;
+  }
+  .shopSlider {
+    white-space: nowrap;
+    overflow: auto;
+    -ms-overflow-style: none;
+    display: block;
+    margin: 0 12px 0;
+  }
+  .shopSlider li {
+    white-space: normal;
+    width: 70%;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0 10px 0 0px;
+    background: #fff;
+    font-size: 14px;
+  }
+  .shopSlider li span,
+  .shopSlider li p {
+    padding: 1px 8px;
+  }
+  .shopSlider li p {
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+  .shopSlider::-webkit-scrollbar {
+    display: none;
+  }
+}
+.mattress_offer {
+  padding-top: 50px;
+}
+.btns {
+  margin: 0px auto;
+  width: 186px;
+  padding: 10px 15px;
+  background: #e57200;
+  color: #fff !important;
+  border-radius: 4px;
+  font-size: 15px;
+  display: block;
+  text-align: center;
+}
+.mattressPrefact .persofatype {
+  border-bottom: 0px;
+}
+.mattressPrefact .persofatype ul li {
+  width: 24%;
+}
+.mattressPrefact .persofatype ul li a {
+  color: #242424;
+}
+.mattressPrefact .persofatype ul li span {
+  font-size: 19px;
+}
+.mattressPrefact .persofatype ul li p {
+  line-height: 20px;
+}
+.VideoSection {
+  line-height: 18px;
+  padding: 50px 0;
+  font-size: 15px;
+  border-top: 1px solid #e2e2e2;
+  border-bottom: 1px solid #e2e2e2;
+  text-align: center;
+}
+.VideoSection article {
+  float: left;
+  width: 100%;
+  line-height: 24px;
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+.videoClass {
+  width: 60%;
+  margin: 0px auto;
+}
+.more-mattress-toggle {
+  height: 134px;
+  overflow: hidden;
+  margin: 5px auto 0;
+  position: relative;
+  line-height: normal;
+}
+.more-mattress-toggle.active {
+  height: auto;
+  padding: 0px 10px;
+  white-space: normal;
+}
+.more-mattress-toggle.active .more {
+  position: inherit;
+}
+.more-mattress-toggle.active .more:before {
+  content: 'Less';
+}
+.more-mattress-toggle .headingType {
+  padding: 0 0 20px 0;
+}
+.care-mattress {
+  margin-top: 60px;
+  padding: 40px;
+  background: #f5f5f5;
+}
+.care-mattress .content-section {
+  padding: 0px;
+  text-align: left;
+}
+.care-mattress .content-section span {
+  margin-bottom: 0px;
+}
+.care-mattress .content-section p {
+  margin-bottom: 12px;
+}
+.care-mattress .headingType {
+  text-align: left;
+}
+.more {
+  display: inline-block;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  background: #fff;
+  font-weight: 400;
+  cursor: pointer;
+  color: #e57200;
+  font-family: 'robotoregular';
+  padding-left: 2px;
+}
+.more:before {
+  content: 'Read More';
+  display: inline-block;
+}
+.matters-gallery {
+  display: flex;
+  justify-content: space-between;
+}
+.matters-gallery figure {
+  width: 32%;
+  position: relative;
+}
+.matters-gallery figure:before {
+  padding-top: 115%;
+  content: '';
+  display: block;
+}
+.matters-gallery figure img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  margin: auto;
+}
+.matters-gallery figcaption {
+  position: absolute;
+  bottom: 25px;
+  color: #000;
+  left: 0;
+  right: 0;
+  margin: auto;
+  padding: 0 10px;
+  text-align: center;
+  font-size: 0.875rem;
+  line-height: 20px;
+}
+.matters-gallery span {
+  font-size: 1.25rem;
+  display: block;
+  font-family: robotomedium;
+  padding-bottom: 9px;
+}
+.Materials {
+  margin-top: 50px;
+  border-bottom: 1px solid #dedede;
+  padding-bottom: 30px;
+  padding-top: 50px;
+  border-top: 1px solid #dedede;
+}
+.Materials ul {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.Materials ul li {
+  width: 32%;
+  text-align: center;
+  margin: 30px 0px 40px 0px;
+  background: #f5f5f5;
+  padding: 10px;
+  min-height: 190px;
+}
+.Materials ul li:hover {
+  box-shadow: 0px 5px 6px #00000029;
+}
+.Materials ul li img {
+  display: block;
+  margin: -50px auto 20px auto;
+}
+.Materials span {
+  font-size: 17px;
+  font-family: 'robotomedium';
+}
+@media only screen and (max-width: 720px) {
+  .matters-gallery {
+    display: block;
+    justify-content: inherit;
+    overflow: auto;
+    white-space: nowrap;
+    margin-left: 12px;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .matters-gallery::-webkit-scrollbar {
+    display: none;
+  }
+  .matters-gallery figure {
+    width: 83%;
+    position: relative;
+    display: inline-block;
+    white-space: normal;
+    margin-right: 12px;
+  }
+  .mattress_offer {
+    padding: 20px 0;
+  }
+  .mattressPrefact .persofatype ul li {
+    width: 80%;
+    background: #fff;
+    min-height: 353px;
+  }
+  .mattressPrefact .persofatype ul li p {
+    padding: 0px 10px 10px 10px;
+  }
+  .Materials {
+    background: #fff;
+    margin-top: 30px;
+    padding-top: 30px;
+  }
+  .Materials ul {
+    white-space: nowrap;
+    overflow: auto;
+    -ms-overflow-style: none;
+    display: block;
+    padding-top: 50px;
+  }
+  .Materials ul li {
+    width: 80%;
+    white-space: normal;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0px 10px;
+    line-height: 20px;
+    min-height: 307px;
+  }
+  .mattressPrefact .sofa-savespace {
+    padding: 20px 10px;
+  }
+  .care-mattress {
+    background: #fff;
+    margin-top: 20px;
+    padding: 15px;
+    line-height: 21px;
+  }
+  .videoClass {
+    float: none;
+    width: 100%;
+    margin: 0 0 10px;
+  }
+  .videoClass iframe {
+    width: 100%;
+    height: 250px;
+  }
+  .VideoSection {
+    font-size: 14px;
+    padding: 20px 10px;
+    margin-top: 0;
+    border-top: inherit;
+    border-bottom: 1px solid #e2e2e2;
+    text-align: justify;
+    background: #ffffff;
+  }
+  .VideoSection article {
+    line-height: 20px;
+    margin-bottom: 20px;
+  }
+  .mattressPrefact .shopSlider li {
+    width: 80%;
+    background: #fff;
+  }
+  .mattressPrefact .shopSlider li span,
+  .mattressPrefact .shopSlider li p {
+    padding: 1px 8px;
+  }
+  .mattressPrefact .shopSlider li p {
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+}
+.mattressPrefact .persofatype.BedsType {
+  padding: 50px 0 0;
+  border-top: none;
+  margin-top: 60px;
+}
+.mattressPrefact .persofatype.BedsType ul li {
+  width: 32%;
+}
+.mattressPrefact .persofatype ul li p {
+  padding: 0px 10px 15px;
+}
+.bg-frame {
+  background: #f5f5f5;
+  padding-bottom: 60px;
+}
+.more-mattress-toggle .more {
+  display: none;
+}
+.mattressPrefact .persofatype.BedsOptions {
+  padding: 50px 0 0;
+  border-top: none;
+  margin-top: 0px;
+}
+.Materials ul li a {
+  color: #434343;
+}
+.Materials.BedStyle {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+.Materials.BedStyle + .care-mattress {
+  margin-top: 20px;
+}
+@media only screen and (max-width: 720px) {
+  .mattressPrefact .persofatype.BedsType ul li {
+    width: 80%;
+  }
+  article.more-mattress-toggle .more {
+    display: block;
+  }
+  .mattressPrefact .persofatype.BedsType ul {
+    margin-right: 0px;
+    padding-left: 0px;
+  }
+  .bg-frame {
+    background: none;
+    padding-bottom: 0;
+    padding: 20px 10px;
+  }
+  .mattressPrefact .persofatype.BedsType {
+    padding: 30px 0 0;
+    border-top: 1px solid #dedede;
+    margin-top: 30px;
+  }
+  .mattressPrefact .persofatype.BedsOptions {
+    padding: 20px 10px;
+    border-top: 1px solid #dedede;
+    margin-top: 30px;
+  }
+  .mattressPrefact .persofatype.BedsOptions ul {
+    margin-right: 0px;
+    padding-left: 0px;
+  }
+}
+/*# sourceMappingURL=perfect-sofa.css.map */

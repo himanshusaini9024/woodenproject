@@ -1,0 +1,142 @@
+.price-range-container {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+
+  .input-fields {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+
+    input,
+    .numberInput {
+      width: 100px;
+      padding: 0.5rem;
+      border: 1px solid #ddd;
+      border-radius: 0.25rem;
+      font-size: 1rem;
+      outline: none;
+      font-size: 14px;
+      width: 30%;
+      font-family: 'pangrammedium';
+      color: #333;
+      padding: 5px 10px;
+      background: #fff;
+      border: 1px solid #e7e7e7;
+      border-radius: 3px;
+      height: 38px;
+      text-align: center;
+
+      &::-webkit-inner-spin-button,
+      &::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+      }
+    }
+
+    .separator {
+      font-size: 1.2rem;
+      color: #666;
+    }
+  }
+
+  .labels {
+    display: flex;
+    justify-content: space-between;
+    color: #666;
+    margin-bottom: 1rem;
+    padding: 0 0.5rem;
+  }
+
+  .slider-container {
+    position: relative;
+    width: 100%;
+    height: 40px;
+
+    .slider-track {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      height: 4px;
+      background: #333;
+      z-index: 1;
+    }
+
+    &::before {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 4px;
+      background: #ddd;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .thumb {
+      position: absolute;
+      top: 50%;
+      width: 100%;
+      height: 0;
+      appearance: none;
+      background: transparent;
+      pointer-events: none;
+
+      &::-webkit-slider-thumb {
+        appearance: none;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background: #333;
+        cursor: pointer;
+        pointer-events: auto;
+        border: 2px solid white;
+      }
+
+      &.thumb-left {
+        z-index: 3;
+      }
+
+      &.thumb-right {
+        z-index: 4;
+      }
+    }
+  }
+
+  .buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1.5rem;
+
+    .apply-btn {
+      padding: 0.5rem 2rem;
+      background: #d67d3e;
+      color: white;
+      border: none;
+      border-radius: 0.25rem;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background-color 0.2s;
+
+      &:hover {
+        background: darken(#d67d3e, 5%);
+      }
+    }
+
+    .reset-btn {
+      background: none;
+      border: none;
+      color: #666;
+      cursor: pointer;
+      font-size: 1rem;
+
+      &:hover {
+        color: #333;
+      }
+    }
+  }
+}

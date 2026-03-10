@@ -1,0 +1,221 @@
+// cust-banner
+.store-section {
+    background-color: #fff;
+
+    .store-inner {
+        padding: 130px 20px 100px 80px;
+        background-image: url("/images/store/store-bannernew.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        border-radius: 10px;
+        background-position: top;
+
+        h3 {
+            font-size: 60px;
+            line-height: 62px;
+            font-family: "Abhay-Libre Bold";
+            color: #fff;
+            margin: 0 0 6px;
+        }
+
+        .text-small {
+            font-size: .9375rem;
+            line-height: 20px;
+            color: #fff;
+            font-weight: normal;
+            font-family: "pangramregular";
+            margin: 0px;
+            letter-spacing: .02em;
+        }
+
+        .border-line {
+            height: 0;
+            width: 130px;
+            color: #cdcdcd;
+            margin: 10px 0 15px;
+            border-bottom: 1px solid;
+        }
+
+        h4 {
+            font-size: 17px;
+            line-height: 20px;
+            color: #fff;
+            font-weight: normal;
+            font-family: "pangramregular";
+            margin: 30px 0 0;
+            letter-spacing: .02em;
+        }
+
+        h2 {
+            color: #ffe297;
+            font-size: 90px;
+            line-height: 80px;
+            font-family: "Abhay-Libre Bold";
+            display: block;
+            letter-spacing: .02em;
+            margin: 0px;
+        }
+
+        .text {
+            font-size: .9375rem;
+            line-height: 20px;
+            color: #fff;
+            font-weight: normal;
+            font-family: "pangramregular";
+            margin: 0px 0px 20px;
+            color: #fff;
+            letter-spacing: .02em;
+        }
+
+        .svcs-store-btn {
+            display: flex;
+        }
+    }
+}
+
+.breadcrumbs {
+    background: #fff;
+    padding: 10px 0;
+
+    li {
+        font-size: 12px;
+        display: inline-block;
+        text-transform: capitalize;
+
+        &:last-child {
+            .bread-link {
+                &:after {
+                    content: none;
+                }
+            }
+        }
+
+        &:first-child {
+            .bread-link {
+                padding-left: 0px;
+            }
+
+        }
+
+        .bread-link {
+            font-size: 12px;
+            line-height: 16px;
+            color: #515151;
+            font-weight: 400;
+            display: inline-block;
+            transition: all .3s ease;
+            position: relative;
+            padding: 0px 10px;
+
+            &:after {
+                content: '';
+                background-image: url(/images/store/Vector.svg);
+                background-repeat: no-repeat;
+                width: 6px;
+                height: 9px;
+                position: absolute;
+                color: #515151;
+                top: 5px;
+                right: -4px;
+            }
+
+            &.active {
+                color: #acacac;
+            }
+
+            &:hover {
+                color: #E27A34;
+            }
+        }
+    }
+
+
+}
+
+@media(max-width:991px) {
+    .store-section {
+        .store-inner {
+            padding: 64px 20px 45px 48px;
+
+            h3 {
+                font-size: 53px;
+                line-height: 57px;
+            }
+
+            h2 {
+                font-size: 80px;
+                line-height: 80px;
+            }
+
+        }
+    }
+}
+
+@media(max-width:767px) {
+    .breadcrumbs {
+        padding: 10px 0;
+
+        li {
+            .bread-link {
+                font-size: 0.75rem;
+                line-height: 14px;
+            }
+        }
+    }
+
+    .store-section {
+        .store-inner {
+            padding: 112px 10px 20px 10px;
+            background-position: top;
+            text-align: center;
+            border-radius: 0px;
+            background-image: url("/images/store/store-m.jpg");
+            background-position: revert;
+
+
+            h3 {
+                font-size: 2.125rem;
+                line-height: 38px;
+                letter-spacing: .03em;
+                margin: 0px;
+            }
+
+            .text-small {
+                font-size: .9375rem;
+                line-height: 20px;
+                letter-spacing: .01em;
+            }
+
+            .border-line {
+                margin: 15px auto 10px;
+                width: 100px;
+                color: #515151;
+            }
+
+            h4 {
+                font-size: 15px;
+                margin: 3px 0 0;
+                line-height: 20px;
+                letter-spacing: .01em;
+            }
+
+            h2 {
+                font-size: 62px;
+                line-height: 64px;
+                letter-spacing: .01em;
+            }
+
+            .text {
+                font-size: .9375rem;
+                line-height: 20px;
+                letter-spacing: .01em;
+                margin: 0px;
+            }
+
+            .svcs-store-btn {
+                display: flex;
+                display: none;
+            }
+        }
+    }
+}

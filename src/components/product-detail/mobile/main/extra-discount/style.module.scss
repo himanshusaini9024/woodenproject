@@ -1,0 +1,101 @@
+.mattress-offerBox {
+    padding: 20px 15px;
+    background: #fff;
+    margin: 10px auto;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .1);
+
+    .offertext {
+        font-size: 14px;
+        line-height: 18px;
+        font-family: robotoregular;
+        margin-bottom: 3px;
+        color: #333;
+
+        .offerimg {
+            vertical-align: middle;
+            margin-right: 4px;
+            display: inline-block;
+            width: 20px;
+        }
+
+        span {
+            font-size: 14px;
+            font-family: robotomedium;
+            color: #E27A34;
+        }
+
+        b {
+            color: #4caf4f;
+            font-family: robotomedium;
+            font-weight: 500;
+        }
+    }
+
+    .aboutmattress {
+        display: flex;
+        align-items: flex-start;
+        text-align: left;
+
+        .leftside {
+            display: inline-block;
+            margin-right: 12px;
+
+            img {
+                max-width: 118px;
+                border-radius: 3px;
+                height: auto;
+            }
+        }
+
+        .name {
+            padding: 0;
+            white-space: normal;
+            overflow: unset;
+            width: 100%;
+            display: block;
+            margin-bottom: 6px;
+            font-size: 13px;
+            line-height: 18px;
+            color: #333;
+            text-overflow: ellipsis;
+            letter-spacing: .01em;
+            font-family: robotoregular;
+            font-weight: 400;
+        }
+
+        .offerprice {
+            font-size: 16px;
+            line-height: 21px;
+            color: #333;
+            font-family: robotomedium;
+            letter-spacing: .01em;
+
+            .offprice {
+                margin: 0 6px;
+                font-size: 14px;
+                color: #646464;
+                font-family: robotoregular;
+            }
+
+            .off {
+                color: #4caf4f;
+                font-size: 14px;
+            }
+        }
+
+        .explorebtn {
+            color: #E27A34;
+            padding: 5px 10px;
+            border: 1px solid #E27A34;
+            border-radius: 50px;
+            display: inline-block;
+            font-family: robotomedium;
+            margin-top: 8px;
+            font-size: 13px;
+            line-height: 17px;
+            font-weight: 400;
+            margin-right: 8px;
+        }
+
+    }
+}

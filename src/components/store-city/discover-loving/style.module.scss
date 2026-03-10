@@ -1,0 +1,141 @@
+// cust-banner
+.dis-loving-section {
+  padding: 50px 0 70px;
+  background-image: linear-gradient(0deg, #f4fbfb, #fff);
+
+  .svcs-store-btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+  }
+
+  .heading {
+    text-align: center;
+    margin-bottom: 28px;
+
+    .headingTitle {
+      font-size: 32px;
+      line-height: 36px;
+      font-weight: 800;
+      font-family: 'Abhay-Libre Extra Bold';
+      letter-spacing: 0.05px;
+      color: #333;
+      margin: 0 0px 2px;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 18px;
+      color: #333333;
+      font-family: 'pangramregular';
+    }
+  }
+
+  .dis-loving-card {
+    display: block;
+
+    .dis-loving-img {
+      overflow: hidden;
+
+      img {
+        width: 100%;
+        height: auto;
+        transition: all 0.3s ease;
+        border-radius: 2px;
+        display: block;
+      }
+    }
+
+    .dis-loving-text {
+      padding: 13px 0px 0px;
+
+      p {
+        font-size: 16px;
+        line-height: 20px;
+        color: #333333;
+        font-weight: 400;
+        margin: 0 0 2px;
+        font-family: 'pangramregular';
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      h4 {
+        font-family: 'pangrammedium';
+        font-size: 16px;
+        line-height: 20px;
+        font-weight: 500;
+        color: #333333;
+        margin: 0px 0px 0px;
+      }
+
+      .dis-loving-price {
+        font-family: 'pangrammedium';
+        font-size: 16px;
+        line-height: 20px;
+        font-weight: 500;
+        color: #333333;
+        margin: 0px 0px 0px;
+      }
+
+      .offprice {
+        font-family: 'pangramregular';
+        color: #515151;
+        font-weight: 400;
+        font-size: 13px;
+        margin: 0 5px;
+      }
+
+      .discountoff {
+        font-family: 'pangrammedium';
+        color: #4caf4f;
+        display: inline-block;
+        font-size: 14px;
+        letter-spacing: 0.2px;
+        font-weight: 500;
+      }
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .dis-loving-section {
+    padding: 20px 0 18px;
+
+    .heading {
+      margin-bottom: 10px;
+
+      .headingTitle {
+        font-size: 24px;
+        line-height: 28px;
+      }
+
+      p {
+        font-size: 13px;
+        line-height: 18px;
+      }
+    }
+
+    .dis-loving-card {
+      .dis-loving-text {
+        padding: 5px 0px 0px;
+
+        p,
+        .dis-loving-price {
+          font-size: 14px;
+          line-height: 20px;
+        }
+
+
+        .offprice {
+          font-size: 11px;
+        }
+
+        .discountoff {
+          font-size: 12px;
+        }
+      }
+    }
+  }
+}

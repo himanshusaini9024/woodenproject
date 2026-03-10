@@ -1,0 +1,9 @@
+{
+  "bookendVersion": "v1.0",
+  "shareProviders": [
+    "facebook",
+    "twitter",
+    "email",
+    "whatsapp"
+  ]
+}

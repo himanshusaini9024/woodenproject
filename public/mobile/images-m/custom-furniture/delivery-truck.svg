@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 55 40.264">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ff7058;
+      }
+
+      .cls-2 {
+        fill: #84dbff;
+      }
+
+      .cls-3 {
+        fill: #cdd6e0;
+      }
+
+      .cls-4 {
+        fill: #f2f2f2;
+      }
+
+      .cls-5 {
+        fill: #ffd15c;
+      }
+
+      .cls-6 {
+        fill: #334a5e;
+      }
+
+      .cls-7 {
+        fill: #40596b;
+      }
+
+      .cls-8 {
+        fill: #acb3ba;
+      }
+    </style>
+  </defs>
+  <g id="delivery-truck_1_" data-name="delivery-truck (1)" transform="translate(0 -68.597)">
+    <path id="Path_168" data-name="Path 168" class="cls-1" d="M342.066,164.8H330.709v20.583h18.607v-9.264l-2.17-7.5a5.289,5.289,0,0,0-5.08-3.819" transform="translate(-295.187 -85.87)"/>
+    <path id="Path_169" data-name="Path 169" class="cls-2" d="M368.078,197.5l-1.934-6.685a2.721,2.721,0,0,0-2.6-1.954h-8.772V197.5Z" transform="translate(-316.666 -107.349)"/>
+    <path id="Path_170" data-name="Path 170" class="cls-3" d="M368.043,197.471H354.731v-8.639Z" transform="translate(-316.628 -107.32)"/>
+    <path id="Path_171" data-name="Path 171" class="cls-4" d="M368.078,197.5l-1.934-6.685a2.721,2.721,0,0,0-2.6-1.954h-8.772Z" transform="translate(-316.666 -107.349)"/>
+    <path id="Path_172" data-name="Path 172" class="cls-5" d="M3.437,68.6H32.085a3.438,3.438,0,0,1,3.437,3.437V99.512H0V72.034A3.437,3.437,0,0,1,3.437,68.6"/>
+    <path id="Path_173" data-name="Path 173" class="cls-4" d="M124.946,68.651v9.082L123.617,76.4,122.224,77.8,120.832,76.4,119.44,77.8,118.045,76.4l-1.41,1.393L115.244,76.4,113.9,77.749v-9.1Z" transform="translate(-101.665 -0.048)"/>
+    <path id="Path_174" data-name="Path 174" class="cls-6" d="M55.038,322.891v3.884h-55v-3.884h5.74a7.875,7.875,0,0,1,13.749,0H38a7.865,7.865,0,0,1,13.736,0Z" transform="translate(-0.038 -223.38)"/>
+    <path id="Path_175" data-name="Path 175" class="cls-7" d="M377.205,346.726a5.488,5.488,0,1,1-5.489-5.489,5.489,5.489,0,0,1,5.489,5.489" transform="translate(-326.891 -243.355)"/>
+    <path id="Path_176" data-name="Path 176" class="cls-8" d="M401.2,374.022a2.206,2.206,0,1,1-2.2-2.2,2.2,2.2,0,0,1,2.2,2.2" transform="translate(-354.169 -270.651)"/>
+    <path id="Path_177" data-name="Path 177" class="cls-7" d="M77.314,346.726a5.489,5.489,0,1,1-5.489-5.489,5.49,5.49,0,0,1,5.489,5.489" transform="translate(-59.211 -243.355)"/>
+    <path id="Path_178" data-name="Path 178" class="cls-8" d="M101.317,374.022a2.2,2.2,0,1,1-2.2-2.2,2.2,2.2,0,0,1,2.2,2.2" transform="translate(-86.498 -270.651)"/>
+  </g>
+</svg>

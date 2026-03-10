@@ -1,0 +1,99 @@
+.top-picks-section {
+    padding: 30px 10px;
+    border-bottom: 1px solid #e7e7e7;
+
+    .heading {
+        margin-bottom: 23px;
+        text-align: center;
+
+        h2 {
+            font-size: 26px;
+            line-height: 30px;
+            font-weight: 800;
+            font-family: "Abhay-Libre Extra Bold";
+            letter-spacing: 0.05px;
+            color: #333;
+            margin: 0 0px 2px;
+        }
+
+        p {
+            font-size: 13px;
+            line-height: 18px;
+            color: #515151;
+            font-weight: 400;
+            font-family: "pangramregular";
+            margin: 0px;
+        }
+    }
+
+    .top-picks-content {
+        margin-right: -10px;
+        overflow: auto;
+        white-space: nowrap;
+
+        &::-webkit-scrollbar {
+            width: 0px;
+            height: 0px;
+            display: none;
+        }
+
+        &::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        &::-webkit-scrollbar-thumb {
+            background: transparent;
+        }
+    }
+
+    .top-picks-box {
+        text-align: center;
+    }
+
+    .top-pickshe-card {
+        display: inline-table;
+        margin-bottom: 8px;
+        text-align: center;
+        padding-right: 10px;
+        white-space: normal;
+        width: 32%;
+
+        .top-picks-img {
+            margin: 0px auto 5px;
+
+            img {
+                width: 100%;
+                height: auto;
+                display: block;
+            }
+
+        }
+
+
+        .category-name {
+            font-size: 13px;
+            line-height: 20px;
+            color: #333333;
+            font-family: "pangramregular";
+            text-transform: capitalize;
+            transition: 0.3s all ease-in-out;
+        }
+
+
+        &:hover {
+            .category-name {
+                color: #e27a34;
+            }
+
+        }
+    }
+
+    .top-picks-view {
+        display: block;
+        margin: 10px auto 0;
+        text-align: center;
+
+    }
+
+
+}

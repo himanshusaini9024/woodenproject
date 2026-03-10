@@ -1,0 +1,96 @@
+.rangeContainer {
+  background: white;
+  width: 100%;
+  max-width: 400px;
+}
+.rangeContainer .numberInput {
+  font-size: 14px;
+  width: 30%;
+  font-family: 'pangrammedium';
+  color: #333;
+  padding: 5px 10px;
+  background: #fff;
+  border: 1px solid #e7e7e7;
+  border-radius: 3px;
+  height: 40px;
+}
+.rangeContainer .minmaxrange,
+.btnsGroup {
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 10px;
+}
+.applybtn {
+  background: #ee7a34;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 3px;
+}
+.resetbtn {
+  padding: 5px 10px;
+  color: #ff0000;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.sliderContainer {
+  position: relative;
+  width: 100%;
+  height: 40px;
+  overflow: hidden;
+}
+
+.sliderTrack {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 4px;
+  background: #333;
+  z-index: 1;
+}
+
+.sliderContainer::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 4px;
+  background: #ddd;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.thumb {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  height: 0;
+  appearance: none;
+  background: transparent;
+  pointer-events: none;
+}
+
+.thumb::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #333;
+  cursor: pointer;
+  pointer-events: auto;
+  border: 2px solid white;
+}
+
+.thumbLeft {
+  z-index: 3;
+}
+
+.thumbRight {
+  z-index: 4;
+}
+
+.numberInput::-webkit-inner-spin-button,
+.numberInput::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}

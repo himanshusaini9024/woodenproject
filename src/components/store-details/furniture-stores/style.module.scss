@@ -1,0 +1,478 @@
+// cust-banner
+.furnitur-store-section {
+    background-color: #fff;
+    padding: 50px 0px 0px;
+
+    .heading {
+        text-align: center;
+        max-width: 784px;
+        margin: 0px auto 24px;
+
+        h2 {
+            font-size: 30px;
+            line-height: 35px;
+            font-family: "Abhay-Libre Bold";
+            letter-spacing: .02em;
+            color: #333;
+            font-weight: normal;
+            margin: 0px;
+        }
+
+        p {
+            font-size: .875rem;
+            line-height: 20px;
+            color: #646464;
+            text-align: center;
+            letter-spacing: .02em;
+            font-family: "pangramregular";
+            position: relative;
+            margin: 0px;
+        }
+
+    }
+
+    .furnitur-store-search {
+        margin-bottom: -25px;
+        position: relative;
+        z-index: 1;
+
+        p {
+            font-size: 12px;
+            line-height: 16px;
+            color: #e32526;
+            font-weight: 400;
+            margin-bottom: 0px;
+            display: none;
+        }
+
+        .input-group {
+            padding: 7px 10px;
+            box-shadow: 0 3px 6px rgba(158, 158, 158, .4784313725);
+            border: 1px solid #e5e5e5;
+            background-color: #fff;
+            border-radius: 2px;
+            width: 34%;
+            margin: auto;
+            display: flex;
+            align-items: center;
+
+            .input-group-text {
+                display: inline-block;
+                padding: 2px;
+
+                img {
+                    width: 20px;
+                    min-width: 20px;
+                }
+
+            }
+
+            .input-group-img {
+                border: 0;
+                width: auto;
+                background: #E27A34;
+                color: #fff;
+                font-family: "pangramregular";
+                padding: 7px;
+                border-radius: 3px;
+                text-transform: uppercase;
+                letter-spacing: .04em;
+                font-size: 14px;
+                line-height: normal;
+                white-space: nowrap;
+                transition: all .3s ease;
+
+                img {
+                    display: none;
+                    width: 27px !important;
+                }
+
+                &:hover {
+                    background-color: #e04d0a;
+
+                }
+            }
+
+            .form-control {
+                font-size: 15px;
+                transition: all 0.2s ease-out;
+                background-color: #fff;
+                line-height: 22px;
+                color: #333;
+                font-weight: normal;
+                letter-spacing: 0.5px;
+                font-family: "pangrammedium";
+                padding: 9px 6px;
+                width: 100%;
+            }
+        }
+    }
+
+    .furnitur-store-middle-section {
+        background: #f5f5f5;
+        padding: 75px 0 65px;
+        position: relative;
+    }
+
+    .furnitur-store-content {
+        background-color: #fff;
+        padding: 20px 25px 30px;
+        position: relative;
+    }
+
+    .furnitur-store-left {
+        height: 670px;
+        overflow-x: hidden;
+        overflow-y: auto;
+
+        &::-webkit-scrollbar {
+            width: 5px;
+            border-radius: 8px;
+        }
+
+        &::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        &::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 8px;
+        }
+
+        &::-webkit-scrollbar-thumb:hover {
+            background: #F5F5F5;
+        }
+
+        .city-list {
+            li {
+                .furnitur-store-card {
+                    padding: 20px 15px 20px 15px;
+                    border: 1px solid #e5e5e5;
+                    border-top: 0;
+
+                    .furnitur-store-bottom {
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        margin-top: 12px;
+                    }
+
+                    .furnitur-store-bottom-mobile {
+                        display: none;
+                    }
+
+                    .furnitur-store-card-inner {
+                        display: flex;
+
+                        .furnitur-store-img {
+                            display: inline-flex;
+                            align-items: flex-start;
+                            margin-right: 10px;
+
+                            img {
+                                min-width: 181px;
+                                width: 181px;
+                                height: auto;
+                            }
+
+                        }
+
+                        .furnitur-store-text {
+                            .furn-str-link {
+                                display: block;
+                                font-size: .9375rem;
+                                line-height: 20px;
+                                font-family: "pangrammedium";
+                                color: #333;
+                                margin: 0 0 4px;
+                                transition: all .3s ease;
+                            }
+
+                            p {
+                                font-size: .8125rem;
+                                line-height: 18px;
+                                color: #515151;
+                                white-space: normal;
+                                display: block;
+                                font-family: "pangramregular";
+                                margin: 0px 0px 5px;
+                            }
+                        }
+
+                    }
+
+                    .furn-str-dirct {
+                        font-size: .9375rem;
+                        line-height: 20px;
+                        font-family: "pangrammedium";
+                        white-space: nowrap;
+                        letter-spacing: .01em;
+                        color: #E27A34;
+                        display: inline-flex;
+                        transition: all .3s ease;
+
+                        img {
+                            margin-right: 3px;
+                            width: 21px;
+                            height: 21px;
+                        }
+
+                        &:hover {
+                            text-decoration: underline;
+                        }
+                    }
+
+                    .view-detail-btn {
+                        border: 1px solid #646464 !important;
+                        color: #333;
+                        font-size: .8125rem;
+                        font-family: "pangramregular";
+                        padding: 6px 12px;
+                        display: inline-block;
+                        text-align: center;
+                        width: auto;
+                        border-radius: 2px;
+                        background-color: #fff;
+                        transition: all .3s ease;
+                    }
+
+
+                    &:hover {
+                        .furnitur-store-text {
+                            .furn-str-link {
+                                color: #E27A34;
+                            }
+                        }
+
+                        .view-detail-btn {
+                            background: #515151;
+                            color: #fff;
+                        }
+                    }
+                }
+
+            }
+        }
+    }
+
+    .expe-stores-map {
+        padding-top: 7px;
+
+        iframe {
+            width: 100%;
+            height: 662px;
+            border: 0px !important;
+        }
+
+    }
+}
+
+// responsive
+@media screen and (max-width:991px) and (min-width:768px) {
+    .furnitur-store-section {
+        .furnitur-store-search {
+            .input-group {
+                width: 48%;
+            }
+        }
+
+        .furnitur-store-left {
+            .city-list {
+                li {
+                    .furnitur-store-card {
+                        .furnitur-store-card-inner {
+                            flex-direction: column;
+
+                            .furnitur-store-img {
+                                margin-bottom: 10px;
+
+                                img {
+                                    min-width: 100%;
+                                    width: 100%;
+                                }
+
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media(max-width:767px) {
+    .furnitur-store-section {
+        padding: 82px 0px 0px;
+        position: relative;
+        background-color: #f5f5f5;
+
+        .heading {
+            max-width: 100%;
+            margin: 0px;
+            padding: 15px 10px;
+            background-color: #fff;
+
+            h2 {
+                font-size: 1.25rem;
+                line-height: 28px;
+                font-family: "pangramregular";
+                letter-spacing: .0em;
+            }
+
+            p {
+                font-size: 13px;
+                line-height: 20px;
+            }
+
+        }
+
+        .furnitur-store-search {
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            right: 0px;
+            padding: 15px 10px;
+
+            .input-group {
+                box-shadow: 0 3px 6px rgba(0, 0, 0, .2);
+                border-radius: 4px;
+                width: 100%;
+                border: 0px;
+                padding: 6px 10px;
+
+                .input-group-img {
+                    background-color: transparent;
+                    font-size: 0px;
+
+                    img {
+                        display: block;
+                    }
+                }
+
+                .form-control {
+                    font-size: 14px;
+                    line-height: 17px;
+                    padding: 7px 6px;
+                }
+            }
+        }
+
+        .furnitur-store-middle-section {
+            padding: 15px 5px 20px;
+        }
+
+        .furnitur-store-content {
+            background-color: transparent;
+            padding: 0px;
+        }
+
+        .furnitur-store-left {
+            height: auto;
+
+            .city-list {
+                li {
+                    .furnitur-store-card {
+                        background-color: #fff;
+                        padding: 10px 5px;
+                        box-shadow: 0 2px 4px rgba(0, 0, 0, .1);
+                        border-radius: 4px;
+                        margin-bottom: 20px;
+
+                        .furnitur-store-bottom {
+                            display: none;
+                        }
+
+                        .furnitur-store-bottom-mobile {
+                            display: flex;
+                            justify-content: center;
+                            margin-top: 15px;
+                        }
+
+
+                        .furnitur-store-card-inner {
+                            .furnitur-store-img {
+                                img {
+                                    height: auto;
+                                    border-radius: 2px;
+                                }
+
+                            }
+
+                            .furnitur-store-text {
+                                max-width: 232px;
+
+                                .furn-str-link {
+                                    font-size: 14px;
+                                    line-height: 17px;
+                                    margin: 0 0 5px;
+                                }
+
+                                p {
+                                    font-size: 12px;
+                                    line-height: 16px;
+                                    color: #646464;
+                                }
+                            }
+                        }
+
+                        .furn-str-dirct {
+                            font-size: .875rem;
+                            line-height: 20px;
+                            font-family: "pangramregular";
+                            letter-spacing: .0em;
+                            padding: 8px 20px;
+
+                            img {
+                                width: 18px;
+                                height: 18px;
+                            }
+                        }
+
+                        .view-detail-btn {
+                            border: 1px solid #E27A34 !important;
+                            color: #E27A34;
+                            font-size: .875rem;
+                            padding: 5px 15px;
+                            margin: 5px 0;
+                        }
+
+
+                        &:hover {
+                            .view-detail-btn {
+                                background: #fff;
+                                color: #E27A34;
+                            }
+                        }
+                    }
+
+                }
+            }
+        }
+
+        .expe-stores-map {
+            display: none;
+        }
+    }
+
+}
+
+@media(max-width:575px) {
+    .furnitur-store-section {
+        .furnitur-store-left {
+            .city-list {
+                li {
+                    .furnitur-store-card {
+                        .furnitur-store-card-inner {
+                            .furnitur-store-img {
+                                img {
+                                    min-width: 144px;
+                                    width: 144px;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

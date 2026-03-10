@@ -1,0 +1,153 @@
+.hide {
+  display: none;
+}
+body {
+  font-family: 'pangramregular';
+  color: #333;
+}
+.space70 {
+  margin: 70px 0 0;
+}
+.banner-section {
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/gift-page/banner-main.jpg')
+    no-repeat !important;
+  display: inline-block;
+  width: 100%;
+  position: relative;
+  background-size: cover !important;
+  background-position: bottom;
+}
+.banner-section .banner-content {
+  background: #fefaf5;
+  width: 24%;
+  text-align: center;
+  padding: 45px 58px;
+  margin: 16px;
+  float: right;
+}
+.main-text {
+  font-size: 2.8125rem;
+  line-height: 48px;
+  font-weight: normal;
+  font-family: 'Vidaloka', serif;
+  color: #000;
+  margin: 25px 0 45px;
+}
+.text-middle {
+  font-size: 1.0625rem;
+  line-height: 22px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.text-middle:after {
+  content: '';
+  border-bottom: 1px solid #acacac;
+  margin: 0 auto;
+  width: 86px;
+  display: inline-block;
+}
+.explore-btn {
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #131313;
+  border: 1.5px solid #333;
+  padding: 4px 15px;
+  font-family: 'pangrammedium';
+  transition: 0.5s all ease;
+}
+.explore-btn:hover {
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.18);
+  color: #fff;
+  background: #333;
+  transition: 0.5s all ease;
+}
+.section-head {
+  font-size: 1.4375rem;
+  line-height: 26px;
+  text-align: center;
+  text-transform: capitalize;
+  margin: 0 0 20px;
+}
+.gift-recipient-list {
+  display: flex;
+  justify-content: space-between;
+}
+.gift-recipient-list .single-box {
+  position: relative;
+  margin: 0 10px;
+}
+.gift-recipient-list .single-box .text-common {
+  color: #fff;
+  font-size: 1.25rem;
+  line-height: 24px;
+  letter-spacing: 0.2px;
+  position: absolute;
+  bottom: 15px;
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+.gift-list .gift-recipient-list .single-box .text-common {
+  font-size: 1.1875rem;
+  line-height: 24px;
+  letter-spacing: 0.5px;
+  font-family: 'pangramlight';
+  bottom: 20px;
+}
+.gift-list .gift-recipient-list .single-box .text-common b {
+  font-family: 'pangrammedium';
+  display: block;
+  font-weight: normal;
+  font-size: 1.375rem;
+}
+.clients-testimonial p {
+  text-align: center;
+}
+.shopSlider li a span {
+  display: block;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.footer-content {
+  margin-bottom: 60px;
+}
+.footer-content .common-details {
+  height: 180px;
+  overflow: auto;
+  border: 1px solid #e5e5e5;
+  padding: 15px 20px;
+}
+.footer-content a {
+  color: #e57200;
+}
+.footer-content ul li,
+.footer-content ol li {
+  font-family: 'pangrammedium';
+}
+.footer-content b,
+.footer-content strong {
+  font-weight: normal;
+  font-family: 'pangrammedium';
+  color: #333;
+}
+.footer-content h2,
+.footer-content h3 {
+  font-size: 1.375rem;
+  line-height: 26px;
+  margin: 15px 0 6px 0;
+  text-align: left;
+  font-weight: normal;
+  font-family: 'pangrammedium';
+}
+.footer-content h3 {
+  font-size: 1.25rem;
+  line-height: 24px;
+}
+.footer-content p {
+  color: #646464;
+  font-family: 'pangramregular';
+}
+/*# sourceMappingURL=gift.css.map */

@@ -1,0 +1,477 @@
+.mainWrapper{
+    background-color: #E7E7E7;
+}
+// Luxury-Elegance-section start
+.sectionLuxuryElegance{
+    padding-bottom: 64px;
+    background-color: #E7E7E7;
+}
+.LuxuryEleganceDetails{
+    background-color: #fff;    
+    margin-top: -118px;
+    // top: -118px;
+    margin-left: 8px;
+    margin-right: 8px;
+    position: relative;
+    border-radius: 10px;
+    padding: 52px 15px 40px 15px;    
+    box-shadow: 0px 2px 4px 0px #0000001A;
+    .LuxuryEleganceWid{
+        max-width: 829px;
+        margin: 0 auto;               
+        .LuxuryEleganceTitle{
+            text-align: center;
+            position: relative;
+            padding-bottom: 42px;
+            margin-bottom: 50px;
+            &:before{
+                position: absolute;
+                bottom: 0;
+                width: 325px;
+                height: 1px;
+                background-color: #E7E7E7;
+                content: '';
+                transform: translateX(-50%);
+                left: 50%;
+            }
+            h2{
+                font-size: 36px;
+                line-height: 36px;
+                font-weight: 800;
+                letter-spacing: 0.5px;                
+                color: #333333;
+                margin-bottom: 10px;
+                font-family: "Abhaya Libre", serif;
+                margin-top: 0;
+                
+
+            }           
+            .LuxuryEleganceTitleMobile{
+                display: none;
+            }
+            p{
+                font-size: 15px;
+                line-height: 22px;
+                padding: 0 15px;
+                font-weight: 400;
+                color: #646464;    
+                letter-spacing: 0.5px;            
+                
+            }
+            .LuxuryEleganceDisc{
+                display: none;
+            }
+        }
+        .LuxuryEleganceBottom{
+            display: flex;            
+            .LuxuryEleganceBottomBox{      
+                // margin-right: 50px;
+                max-width: 211px;
+                padding: 0 12px;
+                &:last-child{
+                    margin-right: 0;
+                }      
+                .LuxuryEleganceBottomImg{
+                    width: 77px;
+                    height: 77px;                
+                    display: flex;
+                    width: 100%;
+                    align-items: center;
+                    justify-content: center;
+                    margin-bottom: 2px;
+                }
+                .LuxuryEleganceBottomCount{
+                    text-align: center;
+                    h2{
+                        font-size: 32px;
+                        line-height: 36px;
+                        white-space: nowrap;
+                        letter-spacing: 0.5px;
+                        color: #333333;
+                        margin-bottom: 2px;
+                        font-weight: 500;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        margin-bottom: 10px;
+                        margin-top: 0;
+                        span{
+                            font-size: 32px;
+                            font-weight: 500;
+                        }
+                    }
+                    p{
+                        font-size: 14px;
+                        font-weight: 400;
+                        color: #646464;
+                        line-height: 20px;
+                        padding: 0 20px;
+                        letter-spacing: 0.5px;
+                    }
+                }
+            }
+        }
+       
+    }
+    .career-count-btn{
+        display: none;
+    }
+    
+    
+}
+
+// Luxury-Elegance-section end
+
+
+@media only screen and (max-width: 1366px){
+// section-Luxury-Elegance start
+
+.LuxuryEleganceDetails{
+    padding: 35px 15px 35px 15px ;
+    margin-top: -98px;
+    .LuxuryEleganceWid{
+        .LuxuryEleganceTitle{
+            padding-bottom: 35px;
+            margin-bottom: 40px;
+            h2{
+                font-size: 34px;
+                line-height: 34px;
+            }
+            h3{
+                font-size: 26px;
+                line-height: 30px;
+                
+            }
+        }
+        .LuxuryEleganceBottom{
+            .LuxuryEleganceBottomBox{
+                .LuxuryEleganceBottomImg{ 
+                    height: 70px;                   
+                    img{
+                        height: 45px;
+                    }
+                }
+                .LuxuryEleganceBottomCount{
+                    h2{
+                        font-size: 30px;
+                        line-height: 32px;
+                    }
+                    p{
+                        line-height: 19px;
+                    }
+                }
+            }
+        }
+    }  
+
+}
+// section-Luxury-Elegance end 
+
+
+}
+@media only screen and (max-width: 1199px){
+// section-Luxury-Elegance start
+.sectionLuxuryElegance{
+    padding-bottom: 45px;
+}
+.LuxuryEleganceDetails{
+    padding: 25px 15px 25px 15px;
+    margin-top: -97px;
+    .LuxuryEleganceWid{
+    .LuxuryEleganceTitle{
+        padding-bottom: 30px;
+        margin-bottom: 35px;
+        h2{
+            font-size: 28px;
+            line-height: 30px;
+            margin-bottom: 6px;
+        }
+        h3{
+            font-size: 24px;
+            line-height: 28px;
+            padding: 3px 25px;
+            margin-bottom: 15px;
+        }
+        p{
+            font-size: 14px;
+            line-height: 20px;
+        }
+    }
+    .LuxuryEleganceBottom{
+        .LuxuryEleganceBottomBox{
+            // margin-right: 35px;
+            .LuxuryEleganceBottomImg{
+                height: 60px;
+                img{
+                    height: 40px;
+                }
+            }
+            .LuxuryEleganceBottomCount{
+                h2{
+                font-size: 26px;
+                line-height: 30px;
+                span{
+                    font-size: 30px;
+                }
+                }
+                p{
+                line-height: 17px;
+                }
+            }
+            
+        }
+    } 
+    }  
+}
+
+// section-Luxury-Elegance end
+
+
+}
+
+@media only screen and (max-width: 991px){
+// section-Luxury-Elegance start
+.sectionLuxuryElegance{
+    padding-bottom: 30px;
+}
+.LuxuryEleganceDetails{
+    padding: 25px 15px;
+    margin-top: -91px;
+    .LuxuryEleganceWid{
+        .LuxuryEleganceTitle{
+            padding-bottom: 25px;
+            margin-bottom: 25px;
+            h2{
+                font-size: 26px;
+                line-height: 28px;
+            }
+            h3{
+                font-size: 20px;
+                line-height: 24px;
+                padding: 2px 20px;
+                margin-bottom: 12px;
+            }
+        }
+        .LuxuryEleganceBottom{
+            .LuxuryEleganceBottomBox{
+                // margin-right: 25px;
+                .LuxuryEleganceBottomImg{
+                    img{
+                        height: 35px;
+                    }
+                }
+                .LuxuryEleganceBottomCount{
+                    h2{
+                        font-size: 22px;
+                        line-height: 26px;
+                        // margin-bottom: 5px;
+
+                    }
+                    p{
+                        font-size: 13px;
+                        line-height: 15px;
+                        
+                    }
+                }
+            }
+        } 
+    } 
+}
+// section-Luxury-Elegance end
+
+
+}
+
+@media only screen and (max-width: 767px){
+
+// section-Luxury-Elegance start
+.sectionLuxuryElegance{
+    padding-bottom: 50px;
+}
+.LuxuryEleganceDetails{
+    padding: 20px 20px 35px 20px;
+    margin-left: 0;
+    margin-right: 0;
+    border-radius: 3px;
+    margin-top: -66px;
+    box-shadow: 0px 2px 4px 0px #0000001A;
+    .LuxuryEleganceWid{
+        .LuxuryEleganceTitle{
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            &:before{
+                width: 252px;
+            }
+            h2{
+                font-size: 26px;
+                font-weight: 800;
+                line-height: 28px;  
+                color: #333333;                  
+            }
+            .LuxuryEleganceTitleMobile{
+                display: block;
+                
+            }
+            .LuxuryEleganceTitleDesk{
+                display: none;
+            }
+            h3{
+                font-size: 16px;
+                line-height: 20px;
+                font-weight: 500;
+                padding: 4px;
+                margin-bottom: 20px;
+            }
+            p{
+                font-size: 13px;
+                font-weight: 400;
+                line-height: 20px;
+                letter-spacing: 0.5px;
+                padding: 0;
+            }
+          
+            .LuxuryEleganceDisc{
+                font-size: 13px;
+                padding: 0;
+                display: block;
+                line-height: 20px;
+                font-weight: 400;
+                letter-spacing: 0.5px;
+                color: #646464;
+                .ReadmoreMobile{
+                    display: inline-block;
+                    color: #E27A34;
+                    text-decoration: none;
+                }
+               
+            }
+            
+
+        }
+    } 
+    .LuxuryEleganceWid{
+        .LuxuryEleganceBottom{
+            flex-wrap: wrap;
+            .LuxuryEleganceBottomBox{
+                width: 50%; 
+                padding: 0 5px;
+                max-width: 100%;
+                margin-right: 0;                        
+                margin-bottom: 18px;                        
+                &:nth-child(1),&:nth-child(3){
+                    border-right: 1px solid #E7E7E7;
+                }                           
+                .LuxuryEleganceBottomImg{
+                    height: auto;
+                    width: auto;         
+                    margin-bottom: 5px;     
+                    img{
+                        height: 35px;
+                    }          
+                }
+                .LuxuryEleganceBottomCount{
+                    h2{
+                        font-size: 20px;
+                        line-height: 26px;
+                        font-weight: 500;
+                        margin-bottom: 5px;
+                        span{
+                            font-size: 20px;
+                        }
+                    }
+                    p{
+                        font-size: 13px;
+                        line-height: 20px;
+                        letter-spacing: 0.5px;
+                        color: #646464;
+                        font-weight: 400;
+                        padding: 0;                        
+                        
+                    }
+                } 
+
+
+            }
+          
+        }
+        
+    }  
+    .careerCountBtn{
+        display: block;
+        margin-top: 23px;
+        ul{
+            display: flex;
+            justify-content: center;
+            li{
+                margin-right: 15px;
+                list-style: none;
+                &:last-child{
+                    margin-right: 0;
+                }
+                .btn{
+                    padding: 9px 35px;
+                    display: inline-block;
+                    font-size: 15px;
+                    font-weight: 500;
+                    line-height: 17.58px;
+                    color: #fff;
+                    text-decoration: none;
+                    border-radius: 100px;
+                    transition: 0.5s ease-in-out;
+                    text-transform: uppercase;
+                 &.countAboutBtn{
+                    background-color: #ACACAC;
+                    &:hover{
+                        background-color: #E27A34;
+                    }
+                 }   
+                 &.countjoinBtn{
+                    background-color: #E27A34;
+                    
+                    &:hover{
+                        background-color: #ACACAC;
+                    }
+                 }
+                }
+            }
+        }
+    }
+
+
+}
+// section-Luxury-Elegance end
+
+}
+@media only screen and (max-width: 359px){
+    // section-Luxury-Elegance start
+    .LuxuryEleganceDetails{
+        margin-top: -81px;
+        .LuxuryEleganceWid{
+            .LuxuryEleganceBottom{
+                .LuxuryEleganceBottomBox{
+                    .LuxuryEleganceBottomCount{
+                        h2{
+                            font-size: 18px;
+                            letter-spacing: 0.2px;
+                        }
+                    }
+                }
+            }
+        }    
+        .careerCountBtn{
+            // margin-top: 15px;
+            ul{
+                li{
+                    margin-right: 10px;
+                    .btn{
+                        padding: 9px 25px;
+                    }
+                }
+            }
+        }
+    }
+
+    // section-Luxury-Elegance end
+
+
+}

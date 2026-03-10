@@ -1,0 +1,44 @@
+{
+  "bookendVersion": "v1.0",
+  "shareProviders": [
+    "facebook",
+    "twitter",
+    "linkedin",
+    "whatsapp"
+  ],
+  "components": [
+    {
+      "type": "heading",
+      "text": "Discover More Stories"
+    },
+    {
+      "type": "cta-link",
+      "links": [
+        {
+          "text": "Visit WoodenStreet",
+          "url": "https://www.woodenstreet.com"
+        }
+      ]
+    },
+    {
+      "type": "landscape",
+      "title": "Explore Latest Collections",
+      "url": "https://www.woodenstreet.com/sofa-set",
+      "image": "https://www.woodenstreet.com/images/sofa.jpg",
+      "category": "Furniture"
+    },
+    {
+      "type": "portrait",
+      "title": "Shop Best Sellers",
+      "url": "https://www.woodenstreet.com/bestsellers",
+      "image": "https://www.woodenstreet.com/images/bestseller.jpg",
+      "category": "Trending"
+    },
+    {
+      "type": "small",
+      "title": "Check Offers",
+      "url": "https://www.woodenstreet.com/offers",
+      "image": "https://www.woodenstreet.com/images/offers.jpg"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+.mattressBanner {
+    position: relative;
+    width: 100%;
+}
+
+.picture img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.containerFluid {
+    padding: 0;
+    margin: 0;
+}
+
+
+@media (max-width: 768px) {
+
+    .mattressBanner {
+        background: url('/images/matters/main-banner-m.jpg') no-repeat #fff;
+        background-position: bottom;
+        background-size: contain;
+        min-height: 310px;
+        border-top: 0;
+
+        .picture {
+            display: none !important;
+        }
+    }
+    
+}

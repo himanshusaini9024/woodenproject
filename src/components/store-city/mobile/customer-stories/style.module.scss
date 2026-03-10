@@ -1,0 +1,206 @@
+.customer-story-section {
+    background-color: #f5f5f5;
+    padding: 30px 10px 22px;
+    overflow: hidden;
+
+    .customer-heading {
+        margin-bottom: 15px;
+        text-align: center;
+
+        h2 {
+               font-size: 26px;
+                line-height: 30px;
+                font-weight: 800;
+                font-family: "Abhay-Libre Extra Bold";
+                letter-spacing: 0.05px;
+                color: #333;
+                margin: 0 0px 2px;
+        }
+
+        p {
+            font-size: 13px;
+            line-height: 18px;
+            color: #333333;
+            font-weight: 400;
+            font-family: "pangramregular";
+            margin: 0px;
+        }
+
+    }
+
+    .more-category {
+        text-align: center;
+    }
+
+    .view-all-btn {
+        background-color: transparent;
+        padding: 8px 20px;
+        color: #646464;
+        border: 1px solid #646464;
+        width: 45%;
+        font-family: "pangramregular";
+        letter-spacing: 0.01em;
+        font-size: 14px;
+        line-height: 1.15;
+        text-transform: capitalize;
+    }
+
+    .cutomer-content {
+        margin-bottom: 10px;
+        margin-right: -10px;
+    }
+
+    .viewallbtn {
+        text-align: center;
+    }
+
+    .customer-card {
+        display: block;
+        padding: 5px 13px 12px;
+        background-color: #fff;
+        margin-bottom: 10px;
+        text-align: center;
+        border-radius: 4px;
+
+        .btn-view-product {
+            border: 0;
+            background-color: #fff;
+            color: #333333;
+            position: absolute;
+            left: 0;
+            right: 0;
+            max-width: 180px;
+            margin: 0 auto;
+            bottom: 12px;
+            font-size: 14px;
+            line-height: 17px;
+            padding: 8px 15px;
+            font-weight: 300;
+            text-align: center;
+            font-family: "pangramregular";
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+            transition: 0.3s all ease;
+            display: none;
+
+        }
+
+        .customer-img {
+            position: relative;
+            overflow: hidden;
+            padding: 0px 20px;
+            figure{
+                overflow: hidden;
+                position: relative;
+                margin: 0px;
+                display: block;
+                border-radius: 4px;
+                &:before{
+                padding-top: 55%;
+                content: "";
+                display: block;
+                }
+            }
+         
+            img {
+                   transform: scale(1);
+                    transition: 0.3s all ease-in-out;
+                    position: absolute;
+                    top: 0;
+                    right: 0;
+                    bottom: 0;
+                    left: 0;
+                    width: 100%;
+                    margin: auto;
+                    max-width: 100%;
+                    height: auto;
+            }
+        }
+
+        .customer-text {
+            padding: 12px 0 10px;
+
+            p {
+                font-size: 13px;
+                line-height: 17px;
+                font-weight: 400;
+                color: #333333;
+                font-family: "pangramregular";
+                margin: 0px 0px 8px;
+                height: 123px;
+                overflow: auto;
+                padding: 0 6px 0 0;
+                &::-webkit-scrollbar {
+                    width: 3px;
+                    display: none;
+                }
+
+                &::-webkit-scrollbar-track {
+                    background: #ffffff;
+                }
+
+                &::-webkit-scrollbar-thumb {
+                    background: #cdcdcd;
+                }
+            }
+           
+            h5 {
+                margin: 0 0px 14px;
+                font-size: 14px;
+                line-height: 16px;
+                color: #333333;
+                font-weight: 500;
+                font-family: 'pangrammedium';
+                letter-spacing: 0.5px;
+                text-transform: capitalize;
+                position: relative;
+                padding-bottom: 12px;
+
+                span {
+                    font-size: 13px;
+                    line-height: 15px;
+                    color: #E27A34;
+                    display: block;
+                    font-weight: 400;
+                    margin-top: 5px;
+                    font-family: "pangramregular";
+                }
+                &:after{
+                    content: '';
+                    position: absolute;
+                    bottom: 0px;
+                    right: 0px;
+                    left: 0px;
+                    margin: auto;
+                    background-color: #E7E7E7;
+                    width: 53px;
+                    height: 1px;
+                }
+            }
+
+
+
+            .rating {
+                ul {
+                    display: inline-block;
+                    margin-bottom: 5px;
+
+                    li {
+                        display: inline-block;
+
+                        img {
+                            width: 19px;
+                            height: 19px;
+                        }
+                    }
+                }
+            }
+        }
+
+        &:hover {
+            .btn-view-product {
+                display: block;
+            }
+
+        }
+    }
+}

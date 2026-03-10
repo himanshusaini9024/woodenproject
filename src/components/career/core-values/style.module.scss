@@ -1,0 +1,152 @@
+
+.mainWrapper{
+    background-color: #E7E7E7;
+}
+
+// section core value start
+.sectionCoreValue{
+    background-color: #fff;
+    padding: 50px 0;
+    .sectionCoreValueTitle{
+        text-align: center;
+        padding-bottom: 20px;
+        h2{
+            font-size: 36px;
+            font-weight: 800;
+            line-height: 40px;
+            letter-spacing: 0.5px;
+            color: #333333;
+            font-family: "Abhaya Libre", serif;
+            margin: 0;
+        }
+    }
+    .sectionCoreValueSlider{
+        display: flex;
+        flex-wrap: nowrap;
+        // overflow: hidden;
+        margin: 0 10px;
+        .card{
+            margin-right: 10px;
+            &:last-child{
+                margin-right: 0;
+            }
+            img{
+                flex-shrink: 0;
+                display: block;
+                object-fit: cover;
+                width: 375px;
+                max-width: 375px;
+            }
+        }
+    }
+}
+// section core value start
+
+
+@media only screen and (max-width: 1366px){
+// section core value start
+.sectionCoreValue{
+    padding: 45px 0;
+    .sectionCoreValueTitle{
+        h2{
+            font-size: 34px;
+            line-height: 38px;
+        }
+    } 
+    .sectionCoreValueSlider{
+        .card{
+            img{
+                height: 335px;
+            }
+            
+        }
+    } 
+}
+// section core value end
+
+
+}
+@media only screen and (max-width: 1199px){
+// section-core-value start
+.sectionCoreValue{
+    padding: 40px 0;
+    .sectionCoreValueTitle{
+        h2{
+            font-size: 30px;
+            line-height: 34px;
+        }
+    }
+    .sectionCoreValueSlider{
+        .card{
+            img{
+                height: 280px;
+            }
+        }
+    }
+}
+// section-core-value end
+
+
+}
+@media only screen and (max-width: 991px){
+// section-core-value start
+.sectionCoreValue{
+    padding: 30px 0;
+    .sectionCoreValueTitle{
+        h2{
+            font-size: 28px;
+            line-height: 32px;
+        }
+    } 
+    .sectionCoreValueSlider{
+        .card{
+            img{
+                height: 250px;
+            }
+        }
+    }  
+}
+
+// section-core-value end
+
+
+}
+@media only screen and (max-width: 767px){
+
+// section-core-value start
+.sectionCoreValue{
+    .sectionCoreValueTitle{
+        h2{
+            font-size: 26px;
+            line-height: 28px;
+        }
+    }
+    .sectionCoreValueSlider{
+        margin: 0;
+        .card{
+            img{
+                height: 375px;
+                border-radius: 2px;
+            }
+        }
+    }
+}
+// section-core-value end
+
+
+
+}
+
+// common css start
+.coveValueActive .sectionCoreValueSlider::-webkit-scrollbar {
+    width: 20%;
+    height: 8px;
+  }
+  .coveValueActive .sectionCoreValueSlider{
+    overflow: auto;
+  }
+  
+.coveValueActive .sectionCoreValueSlider::-webkit-scrollbar-thumb {
+    background: #888;
+  }
+// common css end

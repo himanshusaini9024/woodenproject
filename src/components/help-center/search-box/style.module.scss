@@ -1,0 +1,100 @@
+
+
+.SrcBox input {
+    width: 100%;
+    height: 50px;
+    background: #fff;
+    padding: 0 14px;
+    line-height: 42px;
+    font-family: robotoregular;
+    border-radius: 3px;
+    box-shadow: 0 1px 4px #00000033;
+}
+
+
+// 
+
+/* style.module.css */
+
+/* Styles for SrcBox */
+.SrcBox {
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    max-width: 680px;
+    position: relative;
+  }
+
+  .titleHead {
+    font-size: 26px;
+    text-align: center;
+    color: #444;
+  }
+  
+  .SrcBox input[type="text"] {
+    width: 100%;
+    height: 50px;
+    background: #fff;
+    padding: 0 14px;
+    line-height: 42px;
+    font-family: robotoregular;
+    border-radius: 3px;
+    box-shadow: 0 1px 4px #00000033;
+  }
+  
+  .SrcBox .srBtn {
+    background-color: transparent;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    position: absolute;
+    right: 8px;
+    top: 5px;
+    z-index: 99;
+
+    svg {
+        height: 20px;
+        width: 20px;
+    }
+  }
+  
+  /* Styles for searchres */
+  .searchres {
+    margin-top: 10px;
+  }
+  
+  .searchres ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  /* Styles for find */
+  .find {
+    padding: 10px 0 30px;
+    text-align: center;
+    font-size: 14px;
+    color: #515151;
+}
+  
+.find .ticket-btn {
+    background: #e57200;
+    color: #fff;
+    margin: 0 8px;
+    padding: 6px 12px;
+    border-radius: 3px;
+    font-size: 15px;
+    line-height: 24px;
+    display: inline-block;
+}
+  
+  .find .ticket-btn:hover {
+    background: #e27a34;
+    transition: .3s all ease-in-out;
+  }
+  
+  @media (max-width:768px) {
+  .find .ticket-btn {
+    margin-top: 20px;
+  }
+}

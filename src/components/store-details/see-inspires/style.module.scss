@@ -1,0 +1,152 @@
+// our-city
+.see-insp-section {
+    background-color: #fff;
+    padding: 50px 0;
+
+    .svcs-store-btn {
+        display: flex;
+        justify-content: center;
+        margin-top: 5px;
+
+    }
+
+    .heading {
+        text-align: center;
+        margin-bottom: 30px;
+
+        h2 {
+            font-size: 1.875rem;
+            line-height: 35px;
+            font-family: "Abhay-Libre Bold";
+            letter-spacing: .02em;
+            color: #333;
+            font-weight: normal;
+            margin: 0px;
+        }
+
+        p {
+            font-size: .9375rem;
+            line-height: 20px;
+            color: #646464;
+            font-weight: normal;
+            text-align: center;
+            letter-spacing: .01em;
+            font-family: "pangramregular";
+            margin: 0px;
+        }
+    }
+
+    .see-insp-content {
+        .cust-video {
+            display: inline-block;
+            width: 100%;
+
+            .cust-video-img {
+                overflow: hidden;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                position: relative;
+            }
+
+            .cust-video-img {
+                width: 100%;
+                height: auto;
+                border-radius: 4px;
+                transition: all .3s ease;
+            }
+
+            p {
+                font-family: "pangrammedium";
+                color: #333;
+                font-size: 17px;
+                line-height: 22px;
+                letter-spacing: .02em;
+                margin: 6px 0 0;
+                width: 100%;
+            }
+
+            .cust-video-play {
+                background-color: #fffffff2;
+                border: 2px solid #f00;
+                border-radius: 50%;
+                width: 55px;
+                height: 55px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                position: absolute;
+                z-index: 1;
+
+                img {
+                    width: 18px;
+                }
+            }
+
+            &:hover {
+                .cust-video {
+                    .cust-video-img {
+                        filter: grayscale(1);
+                        transform: scale(1.04);
+                        transition: .3s all ease-in-out;
+                    }
+
+                }
+            }
+
+        }
+    }
+}
+
+@media(max-width:767px) {
+    .see-insp-section {
+        padding: 30px 0 10px;
+        border-bottom: 1px solid #e5e5e5;
+
+        .heading {
+            margin-bottom: 20px;
+
+            h2 {
+                font-size: 1.125rem;
+                line-height: 22px;
+                font-family: "pangrammedium";
+                letter-spacing: .0em;
+                margin: 0px 0px 5px;
+            }
+
+            p {
+                font-size: .8125rem;
+                line-height: 16px;
+                color: #333;
+            }
+        }
+
+        .see-insp-content {
+            padding-left: 10px;
+
+            .cust-video {
+
+                .cust-video-img {
+                    border-radius: 1px;
+                }
+
+                p {
+                    font-size: 14px;
+                    line-height: 20px;
+                    letter-spacing: .01em;
+                    margin: 10px 0 0;
+                }
+
+                .cust-video-play {
+                    width: 40px;
+                    height: 40px;
+
+                    img {
+                        width: 11px;
+                    }
+                }
+            }
+        }
+    }
+
+}

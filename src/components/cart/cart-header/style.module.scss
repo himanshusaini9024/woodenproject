@@ -1,0 +1,64 @@
+.cart-header {
+    z-index: 10;
+    padding: 20px 0px;
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    top: 0px;
+    .logo {
+        margin: 0;
+        display: inline-block;
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+    }
+    .right {
+        margin-top: 15px;
+        text-align: right;
+        float: right;
+        p {
+               font-size: 18px;
+            line-height: 24px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            font-family: "pangrammedium";
+            text-transform: capitalize;
+            color: #E27A34;
+        }
+        span {
+          font-size: 14px;
+            line-height: 20px;
+            font-weight: 400;
+            color: #333333;
+            letter-spacing: 0.5px;
+            font-family: "pangramregular";
+            margin-bottom: 5px;
+        }
+        
+    }
+}
+@media (max-width:1024px){
+.cart-header{
+        padding: 12px 0px;
+        .logo{
+            img{
+                    max-width: 170px;
+            }
+        }
+        .right{
+                margin-top: 0px;
+            p{
+                    font-size: 14px;
+    line-height: 24px;
+            }
+            span{
+                    font-size: 13px;
+            }
+
+        }
+
+}
+}
+
+

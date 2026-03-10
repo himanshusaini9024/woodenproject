@@ -1,0 +1,160 @@
+.arrivalsection {
+    padding: 20px 10px 0px;
+    background-color: #fff;
+    overflow: hidden;
+    .arrivalheading {
+        margin-bottom: 15px;
+        text-align: center;
+        .head-title {
+            font-size: 20px;
+            line-height: 20px;
+            color: #333333;
+            letter-spacing: 0.5px;
+            font-weight: 500;
+            font-family: "pangrammedium";
+            margin: 0px 0px 2px;
+            text-transform: capitalize;
+        }
+        p {
+            font-size: 13px;
+            line-height: 20px;
+            font-family: "pangramregular";
+            color: #646464;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+            margin: 0px;
+        }
+    }
+    .arrivalcontent{
+            overflow: auto;
+            white-space: nowrap;
+            margin-right: -10px;
+
+        &::-webkit-scrollbar {
+            width: 0px;
+            height: 0px;
+            display: none;
+        }
+
+        &::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        &::-webkit-scrollbar-thumb {
+            background: transparent;
+        }
+    }
+    .arrivalcard {
+         display: inline-block;
+         overflow: hidden;
+         margin-bottom: 10px;
+         margin-right: 10px;
+         width: 65%;
+        .arrivalimg {
+            position: relative;
+            overflow: hidden;
+            figure {
+                position: relative;
+                overflow: hidden;
+                background: #f5f5f5;
+                border-radius: 2px 2px 0px 0px;
+                &:before {
+                    padding-top: 86%;
+                    content: "";
+                    display: block;
+                }
+                img {
+                    position: absolute;
+                    top: 0;
+                    bottom: 0;
+                    right: 0;
+                    left: 0;
+                    margin: auto;
+                    width: 100%;
+                    height: 100%;
+                    transform: scale(1);
+                    transition: 0.3s all ease-in-out;
+                    display: block;
+                }
+            }
+        }
+        .arrivaltext {
+            padding: 5px 0px;
+            .name {
+                font-size: 14px;
+                line-height: 20px;
+                color: #333333;
+                letter-spacing: 0.5px;
+                font-weight: 400;
+                margin: 0 0 1px;
+                font-family: "pangramregular";
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            .price {
+                font-weight: 400;
+                font-family: "pangrammedium";
+                font-size: 14px;
+                line-height: 20px;
+                color: #333333;
+                letter-spacing: 0.5px;
+                margin: 0px 0px 0px;
+            }
+            .offprice {
+                font-family: "pangramregular";
+                color: #646464;
+                font-size: 13px;
+                margin: 0 4px;
+            }
+            .discountoff {
+                color: #4CAF4F;
+                display: inline-block;
+                font-size: 13px;
+                font-family: "pangramregular";
+            }
+        }
+        &:hover {
+            .arrivalimg {
+                figure {
+                    img {
+                        transform: scale(1.04);
+                    }
+                }
+            }
+            .arrivaltext {
+                .name {
+                    color: #e57200;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 767px) {
+
+    .arrivalcontent {
+        display: grid;
+        grid-template-rows: repeat(2, auto);
+        grid-auto-flow: column;
+        grid-auto-columns: minmax(230px, 1fr);
+        gap: 5px 10px;
+        overflow: auto !important;
+        margin-bottom: 10px;
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+
+        .arrivalcard {
+            width: 100% !important;
+            // figure {
+            //     margin-bottom: 15px;
+            // }
+            
+            // p {
+            //     text-align: center !important;
+            // }
+        }
+    }
+}

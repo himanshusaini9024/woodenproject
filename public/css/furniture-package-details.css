@@ -1,0 +1,308 @@
+.hide {
+  display: none;
+}
+@-moz-keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+    transform: translateY(0);
+  }
+  40% {
+    -webkit-transform: translateY(-30px);
+    -moz-transform: translateY(-30px);
+    -ms-transform: translateY(-30px);
+    -o-transform: translateY(-30px);
+    transform: translateY(-30px);
+  }
+  60% {
+    -webkit-transform: translateY(-15px);
+    -moz-transform: translateY(-15px);
+    -ms-transform: translateY(-15px);
+    -o-transform: translateY(-15px);
+    transform: translateY(-15px);
+  }
+}
+@-webkit-keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+    transform: translateY(0);
+  }
+  40% {
+    -webkit-transform: translateY(-30px);
+    -moz-transform: translateY(-30px);
+    -ms-transform: translateY(-30px);
+    -o-transform: translateY(-30px);
+    transform: translateY(-30px);
+  }
+  60% {
+    -webkit-transform: translateY(-15px);
+    -moz-transform: translateY(-15px);
+    -ms-transform: translateY(-15px);
+    -o-transform: translateY(-15px);
+    transform: translateY(-15px);
+  }
+}
+@keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+    transform: translateY(0);
+  }
+  40% {
+    -webkit-transform: translateY(-30px);
+    -moz-transform: translateY(-30px);
+    -ms-transform: translateY(-30px);
+    -o-transform: translateY(-30px);
+    transform: translateY(-30px);
+  }
+  60% {
+    -webkit-transform: translateY(-15px);
+    -moz-transform: translateY(-15px);
+    -ms-transform: translateY(-15px);
+    -o-transform: translateY(-15px);
+    transform: translateY(-15px);
+  }
+}
+.furniture-package {
+  padding-bottom: 30px;
+}
+.furniture-package .content {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.furniture-package .content h1 {
+  font-size: 1.5rem;
+  font-family: 'robotomedium';
+  font-weight: normal;
+}
+.furniture-package .content p {
+  font-size: 0.875rem;
+  font-family: 'robotolight';
+}
+.furniture-package .banner {
+  position: relative;
+}
+.furniture-package .banner img {
+  vertical-align: bottom;
+}
+.furniture-package .banner figcaption {
+  position: absolute;
+  bottom: -190px;
+  border: 2px solid #fff;
+  right: 30px;
+  background: #e57200;
+  line-height: 60px;
+  width: 284px;
+  height: 284px;
+  text-align: center;
+  color: #fff;
+  font-size: 1rem;
+  -moz-border-radius: 100%;
+  -webkit-border-radius: 100%;
+  -khtml-border-radius: 100%;
+  border-radius: 100%;
+}
+.furniture-package .banner strong {
+  font-size: 1.5625rem;
+  display: block;
+  line-height: 0px;
+  font-weight: normal;
+}
+.furniture-package .tabs {
+  background: #fff;
+  z-index: 8;
+  position: relative;
+  padding: 30px 0;
+}
+.furniture-package .tab-links {
+  border-bottom: 1px solid #e5e5e5;
+  text-align: center;
+}
+.furniture-package .tab-links li {
+  display: inline-block;
+  vertical-align: middle;
+  margin-bottom: -1px;
+}
+.furniture-package .tab-links li.active a {
+  border: 1px solid #e5e5e5;
+  border-bottom-color: #fff;
+  color: #e57200;
+  -moz-border-radius: 4px 4px 0 0;
+  -webkit-border-radius: 4px 4px 0 0;
+  -khtml-border-radius: 4px 4px 0 0;
+  border-radius: 4px 4px 0 0;
+}
+.furniture-package .tab-links a {
+  font-size: 1.25rem;
+  color: #000;
+  display: block;
+  font-family: 'robotolight';
+  padding: 12px 20px;
+  border: 1px solid transparent;
+}
+.furniture-package .tab {
+  padding-top: 45px;
+}
+.furniture-package .title {
+  font-size: 1.5625rem;
+  font-family: 'robotomedium';
+  padding-bottom: 22px;
+}
+.furniture-package .product-list {
+  width: 66%;
+  display: inline-block;
+  vertical-align: top;
+}
+.furniture-package .product-list li {
+  text-align: center;
+  width: 31%;
+  margin-right: 12px;
+  font-size: 0.875rem;
+  font-family: 'robotolight';
+  margin-bottom: 25px;
+  display: inline-block;
+  vertical-align: top;
+}
+.furniture-package .product-list li:nth-child(3n) {
+  margin-right: 0;
+}
+.furniture-package .product-list li a {
+  color: #333;
+}
+.furniture-package .product-detail {
+  width: 30%;
+  margin-left: 4%;
+  background: #f8f8f8;
+  border: 1px solid #e1e1e1;
+  -moz-border-radius: 4px;
+  -webkit-border-radius: 4px;
+  -khtml-border-radius: 4px;
+  border-radius: 4px;
+  padding: 20px 25px;
+  display: inline-block;
+  vertical-align: top;
+}
+.furniture-package .product-detail .heading {
+  font-size: 1.0625rem;
+  font-family: 'robotomedium';
+  padding-bottom: 12px;
+  display: block;
+}
+.furniture-package .product-detail p {
+  font-size: 0.875rem;
+  padding-bottom: 5px;
+  font-family: 'robotolight';
+}
+.furniture-package .product-detail .total-price {
+  font-size: 2.375rem;
+  font-family: 'robotobold';
+  display: block;
+  color: #333333;
+  text-align: center;
+  padding-top: 10px;
+}
+.furniture-package .product-detail small {
+  display: block;
+  font-size: 1.125rem;
+  font-family: 'robotolight';
+  text-align: center;
+  padding-top: 15px;
+}
+.furniture-package .product-detail .btn {
+  font-size: 1.25rem;
+  font-family: 'robotolight';
+  color: #fff;
+  background: #e57200;
+  margin-top: 30px;
+  -moz-border-radius: 4px;
+  -webkit-border-radius: 4px;
+  -khtml-border-radius: 4px;
+  border-radius: 4px;
+  padding: 12px;
+  display: block;
+  text-align: center;
+}
+.furniture-package .inquery {
+  border-top: 1px solid #e5e5e5;
+  text-align: center;
+}
+.furniture-package .inquery .container {
+  padding: 70px 0 50px;
+  max-width: 900px;
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/furniture-package-details/inquery.png')
+    no-repeat right center;
+}
+.furniture-package .inquery a {
+  font-size: 1.125rem;
+  color: #000;
+  border: 2px solid #e57200;
+  margin-top: 15px;
+  -moz-border-radius: 4px;
+  -webkit-border-radius: 4px;
+  -khtml-border-radius: 4px;
+  border-radius: 4px;
+  padding: 12px 0;
+  display: inline-block;
+  width: 250px;
+  text-align: center;
+}
+.furniture-package .inquery .title {
+  padding-bottom: 15px;
+}
+@media only screen and (max-width: 1099px) {
+  .furniture-package .tab-links a {
+    padding: 10px;
+  }
+  .furniture-package .product-list li {
+    margin-right: 15px;
+    width: 31%;
+  }
+  .furniture-package .product-detail .total-price {
+    font-size: 2.1875rem;
+  }
+}
+@media only screen and (max-width: 992px) {
+  .furniture-package .inquery .container {
+    padding: 40px 0;
+  }
+  .furniture-package .inquery a {
+    padding: 10px 0;
+  }
+  .furniture-package .tab {
+    padding-top: 20px;
+  }
+  .furniture-package .tabs {
+    padding-bottom: 0;
+  }
+  .furniture-package .tab-links a {
+    font-size: 0.9375rem;
+  }
+  .furniture-package .banner figcaption {
+    bottom: -145px;
+    width: 135px;
+    height: 135px;
+  }
+  .furniture-package .product-detail .total-price {
+    font-size: 1.875rem;
+  }
+}
+/*# sourceMappingURL=furniture-package-details.css.map */

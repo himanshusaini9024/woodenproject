@@ -1,0 +1,207 @@
+.mattressComfort {
+  padding: 50px 0;
+  background-color: #f5f5f5;
+  text-align: center;
+  position: relative;
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .titleSection {
+    margin-bottom: 30px;
+
+    .title {
+      font-size: 26px;
+      line-height: 30px;
+      color: #333;
+      font-family: 'pangrammedium';
+      margin-bottom: 5px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      line-height: 20px;
+      letter-spacing: 0.02em;
+      font-family: 'pangramregular';
+      color: #666;
+    }
+  }
+
+  .figure {
+    overflow: hidden;
+    position: relative;
+    border-radius: 4px;
+    margin-bottom: 10px;
+
+    &:before {
+      padding-top: 36%;
+      content: '';
+      // padding-top: 100%;
+      display: block;
+    }
+
+    // .backgroundImage {
+    //   width: 100%;
+    //   max-height: 300px;
+    //   object-fit: cover;
+    //   border-radius: 10px;
+    // }
+
+    img {
+      position: absolute;
+      -webkit-transition: 0.3s all ease;
+      transition: 0.3s all ease;
+      right: 0;
+      left: 0;
+      bottom: 0;
+      top: 0;
+      margin: auto !important;
+      width: auto;
+      -webkit-transform: scale(1);
+      transform: scale(1);
+      mix-blend-mode: darken;
+    }
+  }
+
+  .mattresslist {
+    position: absolute;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    text-align: center;
+    padding-bottom: 40px;
+    max-width: 780px;
+    width: 100%;
+    margin: 0 auto;
+
+    a {
+      text-align: center;
+      display: inline-block;
+      width: 33.33%;
+
+      img {
+        border: 3px solid #fff;
+        border-radius: 100%;
+        -webkit-box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        -webkit-transition: 0.4s all ease-in-out;
+        transition: 0.4s all ease-in-out;
+        max-width: 230px;
+        margin: 0 auto 10px;
+        display: block;
+      }
+
+      .name {
+        font-size: 1.0625rem;
+        font-family: 'pangramregular';
+        color: #333333;
+      }
+
+      .tag {
+        color: #646464;
+        font-family: 'pangramregular';
+        font-size: 14px;
+      }
+
+      &:hover {
+        img {
+          border-color: #E27A34;
+        }
+
+        p {
+          color: #E27A34;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .mattressComfort {
+    padding: 30px 10px;
+
+    .titleSection {
+      .title {
+        font-size: 24px;
+        line-height: 26px;
+        color: #333333;
+      }
+
+      .subtitle {
+        font-size: 13px;
+        line-height: 18px;
+        color: #333333;
+      }
+    }
+
+    .figure {
+      &::before {
+        padding-top: 40%;
+      }
+    }
+
+    .mattresslist {
+      padding-bottom: 15px !important;
+      max-width: 660px;
+    }
+  }
+
+  .mattressComfort .mattresslist a img {
+    max-width: 165px;
+  }
+}
+
+@media (max-width: 768px) {
+  .mattressComfort {
+    background: url('/images/matters/mobile-bg.png') no-repeat #fff;
+    background-position: bottom;
+    background-size: contain;
+    min-height: 480px;
+    border-top: 1px solid #e5e5e5;
+  }
+
+  .mattressComfort figure {
+    display: none;
+  }
+
+  .mattressComfort .mattresslist a {
+    width: 32%;
+    display: inline-table;
+  }
+
+  .mattressComfort .mattresslist a img {
+    max-width: 115px;
+  }
+}
+
+@media (max-width:767px) {
+  .mattressComfort {
+    min-height: 435px;
+
+    .titleSection {
+      .title {
+        font-size: 18px;
+        line-height: 20px;
+      }
+
+      .subtitle {
+        color: #646464;
+      }
+    }
+
+    .mattresslist {
+      .name {
+        font-size: 14px !important;
+      }
+    }
+  }
+}
+
+
+@media (max-width: 375px) {
+  .mattressComfort .mattresslist a img {
+    max-width: 85px;
+  }
+}

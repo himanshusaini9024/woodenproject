@@ -1,0 +1,124 @@
+.container {
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+.sectionTitle {
+  text-align: center;
+  width: 100%;
+  margin-bottom: 30px;
+  h2 {
+    font-size: 1.5rem;
+    padding-bottom: 5px;
+    color: #000;
+    padding: 0 18px;
+    font-weight: 400;
+    font-family: "robotoregular";
+    margin: 0;
+    strong {
+      font-family: "robotomedium";
+      font-weight: 400;
+      margin: 0;
+    }
+  }
+  p {
+    color: #646464;
+    font-size: 14px;
+    line-height: 25px;
+    font-family: "robotoregular";
+    margin: 0;
+  }
+}
+.chooseUsSection{
+  margin: 70px 0;
+  .chooseUsRow{
+    .chooseUsCol{
+      .chooseUsColIn{
+        text-align: center;
+        border-radius: 3px;
+        -webkit-box-shadow: 2px 3px 16px rgba(0, 0, 0, .07);
+        box-shadow: 2px 3px 16px rgba(0, 0, 0, .07);
+        font-size: .9375rem;
+        padding: 30px 10px;
+
+      }
+      .chooseUsImg{
+        max-width: 94px;
+        width: 100%;
+        margin: 0 auto;
+      
+        img{
+          width: 94px;
+          height: 94px;
+          display: block;
+          
+    border-radius: 3px;
+        }
+      }
+      .chooseUsCont{
+        h3{
+          padding: 30px 0 15px;
+          margin: 0;
+          font-size: 2.5rem;
+          font-family: "robotomedium";
+          font-weight: 400;
+        }
+        p{
+          font-size: .9375rem;
+          line-height: 1;
+          font-weight: normal;
+          font-family: "robotomedium";
+          text-transform: uppercase;
+          margin: 0;
+        }
+      }
+    }
+  }
+}
+
+
+@media (max-width: 1099px) {
+  .container {
+    max-width: 980px;
+  }
+}
+@media (max-width: 992px) {
+  .container {
+    max-width: 750px;
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+  padding: 0;
+  }
+  .sectionTitle {
+    
+    h2 {
+      font-size: 20px;
+      
+      }
+    }
+    .chooseUsSection{
+      margin: 20px;
+      .chooseUsRow{
+        .chooseUsCol{
+          margin-bottom: 10px;
+          .chooseUsCont{
+            h3{
+              font-size: 1.5625rem;
+              padding: 10px 0 5px;
+              font-weight: 400;
+              font-family: "robotoregular";
+            }
+            p{
+              font-size: .75rem;
+              font-family: "robotoregular";
+            }
+          }
+        }
+      }
+    }
+    
+}

@@ -1,0 +1,238 @@
+.section-packages{
+    .section-title{
+        text-align: center;
+        padding: 20px 60px;                
+        border-bottom: 1px solid #e5e5e5;
+        h2{
+            margin-top: 0;
+            font-size: 24px;
+            line-height: normal;
+            font-weight: 400;
+            font-family: robotomedium;
+        }
+        p{
+            font-size: 13px;
+            font-family: robotolight;
+            line-height: 22px;
+        }
+    }
+    .packages-details{
+        ul{
+            display: flex;
+            flex-wrap: wrap;
+            li{
+                width: 48%;         
+                margin-top: 35px;                       
+                .packages-column{
+                    display: flex;
+                    justify-content: space-around;
+                    align-items: center;
+                    .packages-img{
+                        width: 55%;
+                        img{
+                            max-height: 322px;
+                            height: auto;
+                            width: 100%;
+                        }
+                    }
+                }
+                .packages-text{
+                    width: 36%;
+                    text-align: center;
+                    h2{
+                        font-size: 30px;
+                        font-weight: 500;
+                        line-height: normal;
+                        font-family: robotomedium;
+                        color: #333;
+                        margin-bottom: 10px;
+                        margin-top: 0;
+                        display: block;
+                    }
+                    p{
+                        font-size: 16px;
+                        line-height: normal;
+                        font-family: robotolight;
+
+                    }
+                    small{
+                        font-size: 13px;
+                        line-height: normal;
+                        font-family: robotolight;
+                    }
+                    h3{
+                        font-family: robotobold;
+                        color: #333;
+                        font-size: 25px;
+                        line-height: normal;
+                        margin-top: 0;
+                        margin-bottom: 5px;
+                    }
+                    .view-details{
+                        font-size: 13px;
+                        line-height: normal;
+                        color: #202020;
+                        font-family: robotolight;
+                        border: 1px solid #a1a1a1;
+                        margin-top: 25px;
+                        text-align: center;
+                        display: block;
+                        padding: 5px 10px;
+                        transition: 0.5s ease-in-out;
+                        &:hover{
+                            background-color: #E27A34;
+                            color: #fff;
+                            border: 1px solid #E27A34;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+// responsive css start
+@media only screen and (max-width: 1280px) {
+.section-packages{
+    padding: 0 40px;
+    .section-title{
+        padding: 20px 0;
+       
+    }
+}
+
+
+}
+
+@media only screen and (max-width: 992px) {
+.section-packages{
+    .packages-details{
+        ul{
+            display: flex;
+            flex-wrap: wrap;
+            li{
+                width: 48%;         
+                margin-top: 35px;                       
+                .packages-column{
+                    display: flex;
+                    justify-content: space-around;
+                    align-items: center;
+                    .packages-img{
+                        width: 55%;
+                    }
+                }
+                .packages-text{
+                    h2{
+                        font-size: 25px;                                                                                                
+                        margin-bottom: 5px;                                                
+                    }
+                    p{
+                       font-size: 14px;
+                    }
+                    small{
+                        font-size: 13px;
+                    }
+                    h3{                                                
+                        font-size: 20px;                                                
+                        margin-bottom: 5px;
+                    }
+                    .view-details{
+                        margin-top: 0;
+                    }
+                }
+            }
+        }
+    }
+    
+}
+    
+    
+}
+
+@media only screen and (max-width: 767px) {
+    .section-packages{
+        padding-left: 0;
+        padding-right: 0;
+        // background-color: #f5f5f5;
+        .section-title{
+            padding-top: 15px;
+            padding-bottom: 20px;
+            h2{
+                font-size: 20px;
+                font-weight: 400;
+                margin-bottom: 5px;
+                font-family: robotomedium,Arial,Helvetica,sans-serif;
+            }
+            p{
+                font-size: 13px;
+                line-height: 20px;
+                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, Arial, "Helvetica Neue", sans-serif;
+            }
+        }
+        .packages-details{
+            ul{
+                display: flex;
+                // flex-wrap: nowrap;
+                width: 100%;
+                justify-content: space-between;
+                li{
+                    margin-top: 20px;
+                    width: 48%;
+                    .packages-column{
+                        display: block;
+                        .packages-img{
+                            width: 100%;
+                            display: block;
+                        }
+                        .packages-text{
+                            width: 100%;
+                            h2{
+                                font-size: 22px;
+                                font-family: robotoregular, Arial, Helvetica, sans-serif;
+                                font-weight: 400;
+                                color: #333;
+                                display: block;
+                                margin: 3px 0;                                                                          
+                            }
+                            p{
+                               font-size: 14px;
+                               font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, Arial, "Helvetica Neue", sans-serif;
+                               line-height: 16px;
+                            }
+                            small{
+                                font-size: 13px;
+                                padding: 5px 0;
+                                line-height: 14px;
+                                display: block;
+                                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, Arial, "Helvetica Neue", sans-serif;
+                            }
+                            h3{                                                
+                                font-size: 20px;
+                                font-family: robotobold, Arial, Helvetica, sans-serif;
+                                color: #333;
+                                display: block;
+                                line-height: 23px;
+                            }
+                            .view-details{
+                                font-size: 14px;
+                                line-height: 16.1px;
+                                border: 1px solid #f3601d;
+                                margin-top: 10px;
+                                color: #f3601d;
+                                text-align: center;
+                                display: block;
+                                padding: 10px;
+                                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, Arial, "Helvetica Neue", sans-serif;
+                            }
+
+                        }
+                    }
+                }   
+            }
+        }
+    }
+
+
+
+}
+// responsive css end

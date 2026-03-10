@@ -1,0 +1,129 @@
+.newcollectionmobsection{
+  padding: 30px 10px 30px;
+  margin-top: 8px;
+  overflow: hidden;
+  border-top: 1px solid #e5e5e5;
+
+  .newcollectionmobheading{
+    text-align: center;
+    margin-bottom: 20px;
+    h2{
+        font-size: 23px;
+        line-height: 26px;
+        color: #333333;
+        font-weight: 800;
+        font-family: "Abhay-Libre Extra Bold";
+        text-transform: capitalize;
+        margin: 0px;
+    }
+    p{
+        font-size: 12px;
+        line-height: 16px;
+        font-family: "pangramregular";
+        color: #646464;
+        font-weight: 400;
+        letter-spacing: 0.03em;
+        margin: 0px;
+    }
+
+}
+    .shoproomcontent{
+        overflow: auto;
+       white-space: nowrap;
+       margin-right: -10px;
+       &::-webkit-scrollbar {
+        width: 0px;
+        height: 0px;
+       display: none;
+      }
+      
+      &::-webkit-scrollbar-track {
+        background: transparent; 
+      }
+      &::-webkit-scrollbar-thumb {
+        background: transparent; 
+      }
+    }
+ 
+    .newcollectionmobcard{
+        display: inline-grid;
+        text-align: center;
+        width: 62%;
+        margin-right: 10px;
+        margin-bottom: 15px;
+        .shoproomimg{
+            img{
+                width: 100%;
+                height: auto;
+                border-radius: 3px;
+                display: block;
+            }
+
+        }
+        .shoproomtext{
+            padding: 5px 0px 0px;
+            text-align: left;
+            .categoryname{
+                   font-size: 12px;
+              line-height: 16px;
+               color: #646464;
+                    display: block;
+                font-family: "pangramregular";
+                text-transform: capitalize;
+                letter-spacing: 0.03em;
+                  margin: 0 0 3px;
+                transition: 0.3s all ease-in-out;
+                white-space: normal;
+            }
+            h4{
+               font-size: 0.875rem;
+                line-height: 1.15;
+                color: #333333;
+                margin: 0px 0px 1px;
+                white-space: normal;
+                letter-spacing: 0.03em;
+                font-family: "pangrammedium";
+            }
+        }
+        &:hover{
+            .shoproomtext{
+                .categoryname{
+                    color: #E27A34;
+                }
+            }
+
+        }
+    }
+}
+.newcollectionmobbanner {
+  margin: 10px 0px 15px;
+  padding: 0px 10px;
+    .storeimg {
+        a{
+            display: inline-block;
+            width: 100%;
+        }
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+    }
+}
+@media(max-width:320px){
+.newcollectionmobsection{
+    .newcollectionmobheading{
+        margin-bottom: 12px;
+        h2{
+                    font-size: 22px;
+        line-height: 25px;
+        }
+    }
+    .shoproomcontent{
+        margin-right: 0px;
+    }
+}
+.newcollectionmobbanner{
+        margin: 10px 0px 10px;
+}
+}

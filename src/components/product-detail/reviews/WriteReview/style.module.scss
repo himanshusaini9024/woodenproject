@@ -1,0 +1,180 @@
+.writeReviewmodal {
+  z-index: 9999;
+  text-align: center;
+
+  .title {
+    font-size: 1.25rem;
+    text-transform: uppercase;
+    padding-bottom: 10px;
+  }
+
+  .form span {
+    align-items: center;
+    display: flex;
+  }
+
+  .form span.cancle svg {
+    color: rgb(224 224 224);
+  }
+
+  .field {
+    margin-bottom: 12px;
+    width: 100%;
+    position: relative;
+
+    .field__label {
+      color: #4b4a4a;
+      font-size: 13px;
+      line-height: 1;
+      opacity: 0;
+      overflow: hidden;
+      pointer-events: none;
+      position: absolute;
+      padding: 0 5px;
+      text-overflow: ellipsis;
+      top: -5px;
+      left: 10px;
+      display: inline-block;
+      text-align: left;
+      transform: translateY(3px);
+      transition: all 0.2s ease-out;
+      user-select: none;
+      white-space: nowrap;
+      background: #fff;
+      z-index: 1;
+    }
+
+    textarea {
+      padding-top: 10px;
+      margin-top: 12px;
+      height: 80px !important;
+      vertical-align: middle;
+    }
+
+    .field__input {
+      background-color: #fff;
+      border: 1px solid #e5e5e5;
+      border-radius: 2px;
+      color: #4b4a4a;
+      font-size: 0.8125rem;
+      transition: all 0.2s ease-out;
+      width: 100%;
+      height: 40px;
+      padding: 10px;
+      overflow: auto;
+      font-family: 'robotoregular';
+    }
+  }
+
+  .error-block {
+    font-size: 0.75rem;
+    color: #e32526;
+    line-height: normal;
+    padding-top: 5px;
+    margin-bottom: 5px;
+    text-align: left;
+  }
+
+  .btn {
+    border: 0;
+    font-size: 1rem;
+    margin-top: 15px;
+    width: 100%;
+    border-radius: 3px;
+    padding: 6px 0;
+    color: #fff;
+    cursor: pointer;
+    background: #434343 !important;
+  }
+
+  .swpmodal-close {
+    position: absolute;
+    right: -30px;
+    top: 0;
+  }
+
+  .thankyou {
+    width: auto;
+    text-align: center;
+    margin: 0 auto;
+    position: relative;
+
+    span {
+      display: block !important;
+      font-size: 1.5625rem;
+      font-family: 'robotomedium';
+      padding: 15px 0 0 !important;
+      text-transform: capitalize;
+    }
+  }
+
+  .fileBx {
+    height: 45px;
+    background: #e8e8e8;
+    position: relative;
+    position: relative;
+    line-height: 46px;
+    padding: 0 15px;
+    width: 100%;
+    text-align: left;
+  }
+
+  .fileBx input {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    opacity: 0;
+    width: 100%;
+  }
+
+  .fileBx span {
+    color: #6f6f6f;
+  }
+
+  .fileBx span svg {
+    margin-right: 8px;
+    vertical-align: sub;
+  }
+
+  .table {
+    width: 100%;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: 'robotoregular';
+    font-size: 14px;
+    line-height: normal;
+  }
+
+  .table li {
+    padding: 10px 0;
+    border-bottom: 1px solid #d9d9d9;
+    color: #8b8b8b;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .table .close {
+    font-size: 20px;
+    font-style: normal;
+    line-height: 15px;
+    cursor: pointer;
+  }
+
+  .askquestions {
+    width: 520px;
+    text-align: left;
+  }
+
+  .askquestions .btn {
+    padding: 10px 60px;
+    margin: 15px auto 0;
+    width: auto;
+  }
+}

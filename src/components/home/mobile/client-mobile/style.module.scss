@@ -1,0 +1,73 @@
+// client
+.clientmobsection {
+  padding: 20px 10px 20px 10px;
+  border-bottom: 1px solid #e5e5e5;
+  overflow: hidden;
+
+  ul {
+    display: flex;
+    overflow: hidden;
+
+    li {
+      display: inline-block;
+    }
+  }
+
+  .clientinner {
+    overflow: auto;
+    white-space: nowrap;
+    display: block;
+    margin-right: -10px;
+
+    &::-webkit-scrollbar {
+      width: 0px;
+      height: 0px;
+      display: none;
+    }
+
+    &::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background: transparent;
+    }
+  }
+
+  .client-slider {
+    display: inline-block;
+    margin-right: 15px;
+  }
+
+  .clientcardimg {
+    display: flex;
+    align-items: center;
+
+    img {
+      width: auto;
+      filter: grayscale(1);
+      height: 35px;
+      transition: all .3s ease;
+      object-fit: contain;
+    }
+
+    &:hover {
+      img {
+        filter: revert;
+      }
+    }
+
+  }
+
+}
+
+@media(max-width:575px) {
+  .clientmobsection {
+    .clientcardimg {
+      img {
+        height: 24px;
+
+      }
+    }
+  }
+}

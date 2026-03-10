@@ -1,0 +1,49 @@
+.download-app-section{
+    padding: 8px 0px 0px;
+    background-color: #EBEBEB;
+    overflow: hidden;
+        .download-app-img{
+                height: 100%;
+                justify-content: flex-end;
+                display: flex;
+                align-items: flex-end;
+            img{
+                height: auto;
+                    width: 100%;
+                    max-width: 160px;
+
+            }
+
+        }
+   
+    .download-app-content{
+        padding-top: 10px;
+        h2{
+            font-size: 16px;
+            line-height: 19px;
+            color: #ED494E;
+            font-weight: 500;
+            font-family: "robotobold";
+            margin: 0px 0px 1px;
+            max-width: 150px;
+        }
+         p{
+            font-size: 11px;
+            line-height: 14px;
+            color: #333333;
+            font-weight: 400;
+            font-family: "robotoregular";
+            margin: 0px 0px 10px ;
+        }
+        .app-img{
+            img{
+                height: auto;
+                width: 100%;
+                max-width: 118px;
+                border-radius: 3px;
+                margin: 5px 0px;
+            }
+        }
+        }
+    }
+

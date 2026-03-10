@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="69" height="59.004" viewBox="0 0 69 59.004">
+  <g id="Group_557" data-name="Group 557" transform="translate(-124 -142)">
+    <g id="Group_556" data-name="Group 556">
+      <g id="Group_555" data-name="Group 555">
+        <g id="Group_554" data-name="Group 554">
+          <g id="gift" transform="translate(124 145.002)">
+            <rect id="Rectangle_449" data-name="Rectangle 449" width="55" height="12" transform="translate(1 13.002)" fill="#cb465f"/>
+            <rect id="Rectangle_450" data-name="Rectangle 450" width="46" height="30" transform="translate(6 25.002)" fill="#ef4d4d"/>
+            <path id="Path_52" data-name="Path 52" d="M56,12H41.741A7,7,0,0,0,31.058,3.045L28.229,5.874,25.4,3.045A7,7,0,0,0,14.718,12H1a1,1,0,0,0,0,2H28V38H6a1,1,0,0,0,0,2H28V55a1,1,0,0,0,2,0V40H52a1,1,0,0,0,0-2H30V14H56a1,1,0,1,0,0-2ZM32.472,4.459a5,5,0,0,1,7.071,7.071L39.071,12H24.929L28.935,8h0ZM16.916,11.53a5,5,0,1,1,7.071-7.071l2.828,2.829-3.536,3.536a6.54,6.54,0,0,0-.9,1.179H17.387Z" fill="#ebba16"/>
+          </g>
+          <g id="Group_509" data-name="Group 509" transform="translate(3 -211)">
+            <g id="Ellipse_28" data-name="Ellipse 28" transform="translate(153 353)" fill="#05c716" stroke="#fff" stroke-width="2">
+              <circle cx="18.5" cy="18.5" r="18.5" stroke="none"/>
+              <circle cx="18.5" cy="18.5" r="17.5" fill="none"/>
+            </g>
+            <image id="check-mark_1_" data-name="check-mark (1)" width="13.406" height="13.406" transform="translate(164.797 364.797)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAQAAADZc7J/AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAAAmJLR0QAAKqNIzIAAAAJcEhZcwAADdcAAA3XAUIom3gAAAAHdElNRQfiBAsIOw35yfPVAAAA7UlEQVRIx+3SsS6DURjG8b9ETdTKDZBIFNdEIr0Fk8QlWERiNEh3swTViRvoIDZUTGLr36Dla7/Pcc53Rp7xfd/fkzMc+E+NOOOuPe/tuFKHz3rmOG+upfOOxZzncX3N49rP43qQxy+dy+Pzn+uG2x6572oSvxrzpnej0bs7yRw8LIyHtiP5wvfJw8RqouIHfl3g4OPU+qsiioOnpZOh7WgOLvtUUXHsRQXvljiA6z4bk2oOYCuiomsz9NdaDoL8JsgB3AhU/M6DFXEcwE1fSrwXzQHcmqpI46OKQeHxi4kcwCVP7Hvrno0a/A/mAzuXjzac07a9AAAAJXRFWHRkYXRlOmNyZWF0ZQAyMDE4LTA0LTExVDA4OjU5OjEzKzAyOjAwg5aokgAAACV0RVh0ZGF0ZTptb2RpZnkAMjAxOC0wNC0xMVQwODo1OToxMyswMjowMPLLEC4AAAAZdEVYdFNvZnR3YXJlAHd3dy5pbmtzY2FwZS5vcmeb7jwaAAAAAElFTkSuQmCC"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,718 @@
+.hide {
+  display: none;
+}
+@-moz-keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+    transform: translateY(0);
+  }
+  40% {
+    -webkit-transform: translateY(-30px);
+    -moz-transform: translateY(-30px);
+    -ms-transform: translateY(-30px);
+    -o-transform: translateY(-30px);
+    transform: translateY(-30px);
+  }
+  60% {
+    -webkit-transform: translateY(-15px);
+    -moz-transform: translateY(-15px);
+    -ms-transform: translateY(-15px);
+    -o-transform: translateY(-15px);
+    transform: translateY(-15px);
+  }
+}
+@-webkit-keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+    transform: translateY(0);
+  }
+  40% {
+    -webkit-transform: translateY(-30px);
+    -moz-transform: translateY(-30px);
+    -ms-transform: translateY(-30px);
+    -o-transform: translateY(-30px);
+    transform: translateY(-30px);
+  }
+  60% {
+    -webkit-transform: translateY(-15px);
+    -moz-transform: translateY(-15px);
+    -ms-transform: translateY(-15px);
+    -o-transform: translateY(-15px);
+    transform: translateY(-15px);
+  }
+}
+@keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+    transform: translateY(0);
+  }
+  40% {
+    -webkit-transform: translateY(-30px);
+    -moz-transform: translateY(-30px);
+    -ms-transform: translateY(-30px);
+    -o-transform: translateY(-30px);
+    transform: translateY(-30px);
+  }
+  60% {
+    -webkit-transform: translateY(-15px);
+    -moz-transform: translateY(-15px);
+    -ms-transform: translateY(-15px);
+    -o-transform: translateY(-15px);
+    transform: translateY(-15px);
+  }
+}
+.safe-icon-sprite,
+.corona_prevention ul.icons li i .safe-icon-icon1,
+.corona_prevention ul.icons li i .safe-icon-icon10,
+.corona_prevention ul.icons li i .safe-icon-icon2,
+.corona_prevention ul.icons li i .safe-icon-icon3,
+.corona_prevention ul.icons li i .safe-icon-icon4,
+.corona_prevention ul.icons li i .safe-icon-icon5,
+.corona_prevention ul.icons li i .safe-icon-icon6,
+.corona_prevention ul.icons li i .safe-icon-icon7,
+.corona_prevention ul.icons li i .safe-icon-icon8,
+.corona_prevention ul.icons li i .safe-icon-icon9,
+.corona_prevention ul.icons li i .safe-icon-setuapp,
+.corona_prevention ul.icons li i.icon1,
+.corona_prevention ul.icons li i.icon2,
+.corona_prevention ul.icons li i.icon3,
+.corona_prevention ul.icons li i.icon4,
+.corona_prevention ul.icons li i.setuapp {
+  background-image: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/generated/touchwood/safe-icon-s25a4e83178.png');
+  background-repeat: no-repeat;
+}
+.figure,
+.touchBanner figure,
+.rightTouch .videoTouch figure,
+.rightTouch .img {
+  position: relative;
+}
+.figure img,
+.touchBanner figure img,
+.rightTouch .videoTouch figure img,
+.rightTouch .img img {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  margin: auto;
+}
+.figure:before,
+.touchBanner figure:before,
+.rightTouch .videoTouch figure:before,
+.rightTouch .img:before {
+  padding-top: 100%;
+  content: '';
+  display: block;
+}
+.touchBanner {
+  position: relative;
+  margin-top: 5px;
+}
+.touchBanner figure:before {
+  padding-top: 24%;
+}
+.mobile-banner {
+  display: none;
+}
+.touchContent {
+  position: absolute;
+  top: 50px;
+  left: 40px;
+  color: #fff;
+  width: 410px;
+  font-size: 20px;
+  font-family: 'robotolight';
+}
+.banner-title {
+  font-family: 'Gelasio';
+  font-size: 46px;
+  line-height: normal;
+}
+.flexTouch {
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 40px 0 20px;
+}
+.leftTouch {
+  width: 20%;
+}
+.leftTouch ul li {
+  font-size: 15px;
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 15px;
+}
+.leftTouch ul li:before {
+  content: '';
+  width: 4px;
+  height: 4px;
+  display: inline-block;
+  background: #434343;
+  position: absolute;
+  left: 0px;
+  top: 10px;
+}
+.leftTouch ul li a {
+  color: #434343;
+}
+.rightTouch {
+  color: #4e4e4e;
+  width: 78%;
+}
+.rightTouch .TouchTitle {
+  font-family: 'Gelasio';
+  font-size: 25px;
+  line-height: normal;
+  text-align: center;
+  margin-bottom: 25px;
+}
+.rightTouch .TouchTitle span {
+  display: block;
+}
+.rightTouch .videoTouch {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.rightTouch .videoTouch figure {
+  width: 48%;
+}
+.rightTouch .videoTouch figure:before {
+  padding-top: 61%;
+}
+.rightTouch h2 {
+  font-family: 'Gelasio';
+  font-size: 25px;
+  line-height: normal;
+  margin: 50px 0 10px;
+}
+.rightTouch p {
+  margin-bottom: 20px;
+  font-size: 0.9375rem;
+}
+.rightTouch .img:before {
+  padding-top: 34%;
+}
+.rightTouch ul li {
+  font-size: 15px;
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 15px;
+}
+.rightTouch ul li:before {
+  content: '';
+  width: 4px;
+  height: 4px;
+  display: inline-block;
+  background: #434343;
+  position: absolute;
+  left: 0px;
+  top: 10px;
+}
+.rightTouch ul li a {
+  color: #434343;
+}
+.touchfreebanner {
+  background: #303030;
+  display: flex;
+  justify-content: space-between;
+  height: 506px;
+}
+.touchfreebanner .banner-title {
+  font-size: 41px;
+}
+.touchfreebanner figure {
+  display: inline-flex;
+}
+.touchfreebanner .touchContent {
+  padding: 0px 3% 0px 0px;
+  color: #ffffff;
+  left: 0px;
+  position: relative;
+  width: 46%;
+}
+.touchfreebanner .touchContent p {
+  font-size: 16px;
+  line-height: 22px;
+}
+.touchfreebanner .touchContent a {
+  color: #f5f5f5;
+  font-size: 17px;
+  padding: 6px 15px;
+  display: inline-block;
+  border: 1px solid #adadad;
+  margin: 30px 0px 0px 0px;
+}
+.touchfreecontent {
+  margin-top: 30px;
+}
+.touchfreecontent .rightTouch {
+  width: 100%;
+  text-align: center;
+}
+.touchfreecontent .rightTouch .TouchTitle {
+  padding: 0px 13%;
+  font-size: 21px;
+}
+.touchfreecontent .sec {
+  display: flex;
+  padding: 30px 0px 30px 0px;
+  border-bottom: 1px solid #f5f5f5;
+}
+.touchfreecontent .sec h2 {
+  width: 100%;
+  margin: 0px;
+}
+.touchfreecontent .sec p {
+  line-height: 21px;
+}
+.touchfreecontent .sec .txt {
+  width: 45%;
+  padding: 4% 3%;
+  text-align: left;
+}
+.touchfreecontent .sec .left_txt {
+  width: 56%;
+  padding-right: 3%;
+  text-align: left;
+}
+.touchfreecontent .sec .left_txt ul li {
+  line-height: 20px;
+  margin-bottom: 8px;
+}
+.safedelivery {
+  background: #f0f5f8;
+}
+.safedelivery figure {
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/touchwood/safe_delivery.jpg')
+    no-repeat top center;
+  padding: 54px 20px 56px 25px;
+  margin-top: 5px;
+}
+.safedelivery figure span {
+  font-family: 'robotoregular';
+  color: #363636;
+  font-size: 20px;
+  display: block;
+  margin-bottom: 9px;
+}
+.safedelivery figure .title {
+  font-family: 'Gelasio';
+  font-size: 35px;
+  color: #e57200;
+  margin: 0px;
+}
+.safedelivery figure p {
+  width: 40%;
+  color: #363636;
+  line-height: 16px;
+  font-size: 13px;
+  margin-top: 6px;
+}
+.shorttxtlst {
+  width: 70%;
+  margin: 30px auto;
+  text-align: center;
+}
+.corona_prevention {
+  margin: 45px 0px 25px 0px;
+}
+.corona_prevention .subtitle {
+  font-family: 'Gelasio';
+  font-size: 32px;
+  text-align: center;
+  margin: 0px 0px 6px 0px;
+}
+.corona_prevention p {
+  color: #4b4b4b;
+}
+.corona_prevention .shorttext {
+  text-align: center;
+  line-height: 18px;
+}
+.corona_prevention strong {
+  font-family: 'robotomedium';
+  font-weight: normal;
+}
+.corona_prevention ul.icons {
+  width: 60%;
+  margin: 30px auto 10px auto;
+}
+.corona_prevention ul.icons li {
+  display: inline-flex;
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #f6f6f6;
+  margin: 2%;
+}
+.corona_prevention ul.icons li i {
+  width: 154px;
+  margin-right: 10px;
+  height: 90px;
+  display: inline-block;
+}
+.corona_prevention ul.icons li i .safe-icon-icon1 {
+  background-position: 0 0;
+}
+.corona_prevention ul.icons li i .safe-icon-icon10 {
+  background-position: 0 -90px;
+}
+.corona_prevention ul.icons li i .safe-icon-icon2 {
+  background-position: 0 -157px;
+}
+.corona_prevention ul.icons li i .safe-icon-icon3 {
+  background-position: 0 -247px;
+}
+.corona_prevention ul.icons li i .safe-icon-icon4 {
+  background-position: 0 -337px;
+}
+.corona_prevention ul.icons li i .safe-icon-icon5 {
+  background-position: 0 -427px;
+}
+.corona_prevention ul.icons li i .safe-icon-icon6 {
+  background-position: 0 -497px;
+}
+.corona_prevention ul.icons li i .safe-icon-icon7 {
+  background-position: 0 -567px;
+}
+.corona_prevention ul.icons li i .safe-icon-icon8 {
+  background-position: 0 -637px;
+}
+.corona_prevention ul.icons li i .safe-icon-icon9 {
+  background-position: 0 -707px;
+}
+.corona_prevention ul.icons li i .safe-icon-setuapp {
+  background-position: 0 -777px;
+}
+.corona_prevention ul.icons li i.icon1 {
+  background-position: 0 0;
+}
+.corona_prevention ul.icons li i.icon2 {
+  background-position: 0 -157px;
+}
+.corona_prevention ul.icons li i.icon3 {
+  background-position: 0 -247px;
+  width: 182px;
+}
+.corona_prevention ul.icons li i.icon4 {
+  background-position: 0 -337px;
+  width: 186px;
+}
+.corona_prevention ul.icons li i.setuapp {
+  background-position: 0 -777px;
+  width: 200px;
+  height: 100px;
+}
+.corona_prevention ul.icons li p {
+  width: 100%;
+  line-height: 18px;
+  margin-top: 6px;
+}
+.corona_prevention ul.icons li strong {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.corona_prevention ul.icons li ul li {
+  padding: 0px 0px 0px 24px;
+  line-height: 19px;
+  border: none;
+  color: #4b4b4b;
+  list-style: decimal;
+  display: inline-block;
+  position: relative;
+  margin: 0px;
+}
+.corona_prevention ul.icons li ul li:before {
+  content: '';
+  width: 15px;
+  height: 13px;
+  background: url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/touchwood/check.png')
+    no-repeat top center;
+  position: absolute;
+  left: 2px;
+  top: 5px;
+}
+@media only screen and (max-width: 1099px) {
+  .breadcrumbs {
+    display: none;
+  }
+  .safedelivery figure {
+    padding: 50px 0px 56px 0px;
+  }
+  .safedelivery figure .title {
+    font-size: 30px;
+  }
+  .corona_prevention ul.icons {
+    width: 80%;
+  }
+  .corona_prevention .subtitle {
+    font-size: 28px;
+  }
+}
+@media only screen and (max-width: 992px) {
+  .safedelivery figure {
+    background: #f0f5f8
+      url('https://images.woodenstreet.de/wsnew2024/static-webmedia/images/touchwood/safe_delivery.jpg')
+      no-repeat -118px 0px;
+    padding: 34px 0px 46px 0px;
+  }
+  .safedelivery figure p {
+    width: 55%;
+  }
+  .corona_prevention .subtitle {
+    font-size: 26px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .safedelivery figure {
+    padding: 12px 10px 12px 10px;
+    background-size: cover;
+    background-position: -200px 0;
+  }
+  .safedelivery figure span {
+    font-size: 15px;
+    margin-bottom: 3px;
+  }
+  .safedelivery figure .title {
+    font-size: 18px;
+  }
+  .safedelivery figure p {
+    width: 67%;
+    font-size: 13px;
+    line-height: 17px;
+  }
+  .corona_prevention {
+    margin: 20px 0px 15px 0px;
+  }
+  .corona_prevention .subtitle {
+    font-size: 19px;
+    margin-bottom: 3px;
+  }
+  .corona_prevention .shorttext {
+    font-size: 13px;
+    padding: 0px 8px;
+    line-height: 16px;
+  }
+  .corona_prevention ul.icons {
+    background: #f6f6f6;
+    padding: 5px;
+    width: 100%;
+    margin-left: 0 !important;
+  }
+  .corona_prevention ul.icons li {
+    width: 100%;
+    margin: 2px 0px;
+    background: #ffffff;
+    display: block;
+    text-align: center;
+  }
+  .corona_prevention ul.icons li i {
+    width: 90px !important;
+    margin: 0px auto;
+  }
+  .corona_prevention ul.icons li ul {
+    margin-top: 5px;
+  }
+  .corona_prevention ul.icons li ul li {
+    padding: 0px;
+    margin-bottom: 10px;
+  }
+  .corona_prevention ul.icons li ul li:before {
+    display: none;
+  }
+  .shorttxtlst {
+    margin: 0px;
+    width: 100%;
+    text-align: center;
+  }
+}
+@media only screen and (max-width: 1099px) {
+  .touchBanner {
+    width: auto;
+  }
+  .touchContent {
+    top: 40px;
+    left: 25px;
+    font-size: 20px;
+  }
+  .banner-title {
+    font-size: 42px;
+  }
+  .flexTouch {
+    padding: 0px;
+  }
+  .touchfreebanner {
+    height: auto;
+  }
+  .touchfreebanner .touchContent {
+    width: 70%;
+    padding: 0px 3% 0px 2%;
+  }
+  .touchfreebanner .touchContent .banner-title {
+    font-size: 28px;
+    line-height: 36px;
+  }
+}
+@media only screen and (max-width: 992px) {
+  .touchBanner {
+    width: auto;
+  }
+  .touchContent {
+    top: 10px;
+    left: 25px;
+    width: 270px;
+    font-size: 18px;
+  }
+  .banner-title {
+    font-size: 30px;
+  }
+  .rightTouch .TouchTitle,
+  .rightTouch h2 {
+    font-size: 22px;
+  }
+  .touchfreebanner .touchContent .banner-title {
+    font-size: 26px;
+    line-height: 33px;
+  }
+  .touchfreebanner .touchContent p {
+    font-size: 15px;
+    color: #fff;
+    line-height: 20px;
+  }
+  .touchfreecontent .rightTouch .TouchTitle {
+    padding: 0px 2%;
+    font-size: 19px;
+  }
+  .touchfreecontent .sec .txt {
+    width: 99%;
+    padding: 0% 2%;
+    text-align: left;
+  }
+  .touchfreecontent .sec .left_txt {
+    width: 91%;
+    padding-right: 3%;
+  }
+}
+@media only screen and (max-width: 767px) {
+  body.gray-bg {
+    background: #fff;
+  }
+  .touchBanner img {
+    display: none;
+  }
+  .touchBanner .mobile-banner {
+    display: block;
+  }
+  .touchBanner figure:before {
+    padding-top: 62%;
+  }
+  .touchContent {
+    width: 245px;
+    left: 20px;
+    font-family: 'robotoregular';
+    font-size: 16px;
+  }
+  .banner-title {
+    font-size: 28px;
+  }
+  .flexTouch {
+    margin-top: 20px;
+  }
+  .leftTouch {
+    display: none;
+  }
+  .rightTouch {
+    width: auto;
+    padding: 0 10px;
+  }
+  .rightTouch .TouchTitle,
+  .rightTouch h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  .rightTouch .videoTouch {
+    flex-wrap: wrap;
+  }
+  .rightTouch .videoTouch figure {
+    margin-top: 15px;
+  }
+  .rightTouch .videoTouch a,
+  .rightTouch .videoTouch figure {
+    width: 100%;
+  }
+  .rightTouch p {
+    margin-bottom: 15px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .rightTouch h2 {
+    margin: 30px 0 10px;
+  }
+  .touchfreebanner {
+    background: #fff;
+    display: block;
+  }
+  .touchfreebanner .touchContent {
+    width: 100%;
+    text-align: center;
+    background: #303030;
+    padding-top: 10px;
+    margin-top: 0px;
+  }
+  .touchfreebanner .touchContent .banner-title {
+    font-size: 22px;
+    line-height: 28px;
+    margin-bottom: 3px;
+  }
+  .touchfreebanner .touchContent a {
+    margin-top: 10px;
+    margin-bottom: 15px;
+  }
+  .touchfreecontent .rightTouch .TouchTitle {
+    padding: 0px 1%;
+    font-size: 16px;
+  }
+  .touchfreecontent .sec {
+    display: block;
+    padding: 15px 0px 15px 0px;
+  }
+  .touchfreecontent .sec .left_txt {
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
+  }
+  .touchfreecontent .sec figure br {
+    display: none;
+  }
+  .touchfreecontent .sec .txt {
+    width: 100%;
+  }
+  .touchfreecontent .sec .txt p + p {
+    margin-bottom: 0px;
+  }
+}
+/*# sourceMappingURL=touchwood.css.map */

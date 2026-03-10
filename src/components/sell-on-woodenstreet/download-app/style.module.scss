@@ -1,0 +1,64 @@
+.section-download-app-mobile {
+  display: none;
+}
+
+
+@media only screen and (max-width: 575px) {
+
+
+  .section-download-app-mobile {
+    display: block;
+    background-color: #EBEBEB;
+    padding-right: 20px;
+    min-height: 144px;
+    margin-bottom: 20px;
+    background-image: url('/images/about/download-bg.png');
+    background-repeat: no-repeat;
+    background-position: bottom;
+
+    .section-download-app-details {
+      display: flex;
+      position: relative;
+      align-items: center;
+
+
+      .section-download-right {
+        margin-left: 50%;
+
+        h3 {
+          font-size: 16px;
+          font-weight: 500;
+          color: #ED494E;
+          line-height: 19px;
+          margin-bottom: 1px;
+          font-family: 'pangramregular';
+
+        }
+
+        p {
+          color: #333333;
+          font-size: 11px;
+          line-height: 14px;
+          font-weight: 400;
+        }
+
+        .playstore-btn {
+          margin-top: 15px;
+          display: block;
+
+          img {
+            width: 118px;
+            height: 37px;
+            display: block;
+            margin-bottom: 20px;
+          }
+        }
+      }
+
+    }
+
+
+  }
+
+
+}

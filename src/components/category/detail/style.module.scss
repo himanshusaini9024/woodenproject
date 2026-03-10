@@ -1,0 +1,189 @@
+.fabric-sofa-heading {
+  text-align: center;
+
+  h1 {
+    font-size: 1.625rem;
+    line-height: 30px;
+    color: #333333;
+    font-family: 'pangrammedium';
+    text-transform: capitalize;
+    letter-spacing: 0.01em;
+    text-align: center;
+  }
+
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "pangrammedium";
+    font-weight: 100;
+    color: #333333;
+    margin: 5px 0;
+    letter-spacing: 0.01em;
+  }
+
+  h2 {
+    font-size: 1.375rem !important;
+    /* ~22px */
+    line-height: 30px !important;
+
+  }
+
+  h3 {
+    font-size: 1.25rem;
+    line-height: 22px;
+    /* ~20px */
+  }
+
+  h4 {
+    font-size: 1.125rem;
+    line-height: 21px;
+    /* ~18px */
+  }
+
+  h5 {
+    font-size: 1rem;
+    line-height: 20px;
+    /* ~16px */
+  }
+
+  h6 {
+    font-size: 0.938rem;
+    line-height: 18px;
+    /* 15px */
+  }
+
+  span {
+    font-size: 0.875rem;
+    line-height: 20px;
+    font-family: 'pangramregular';
+    color: #515151;
+    position: relative;
+    margin: 0px auto;
+    letter-spacing: 0.02em;
+
+    strong {
+      color: #333333;
+      font-family: 'pangrammedium';
+    }
+  }
+
+  p {
+    font-size: 0.875rem;
+    line-height: 20px;
+    font-family: 'pangramregular';
+    position: relative;
+    margin: 0px auto;
+    overflow: hidden;
+    letter-spacing: 0.02em;
+    width: 100%;
+
+    strong {
+      color: #333333;
+      font-family: 'pangrammedium';
+    }
+  }
+
+  a {
+    color: #e27a34;
+  }
+
+  .read-more {
+    color: #e27a34;
+    right: 0px;
+    z-index: 1;
+    top: -24px;
+    padding: 1px 4px;
+    font-size: 0px;
+    cursor: pointer;
+    max-width: none;
+    overflow: inherit;
+    position: absolute;
+    height: auto;
+    right: -29px;
+    cursor: pointer;
+
+    &:after {
+      content: '+';
+      font-size: 30px;
+      line-height: 32px;
+      padding: 2px;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .fabric-sofa-heading {
+    padding: 15px 15px;
+    margin-bottom: 0px;
+    text-align: left;
+
+    h1 {
+      font-size: 19px;
+      line-height: 22px;
+      margin: 0;
+    }
+
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-family: "pangrammedium" !important;
+      color: #333333 !important;
+      letter-spacing: 0.01em;
+    }
+
+    h2 {
+      font-size: 1.25rem !important;
+      /* ~20px */
+      line-height: 24px !important;
+
+    }
+
+    h3 {
+      font-size: 1.125rem;
+      /* ~18px */
+      line-height: 21px;
+    }
+
+    h4,
+    h5,
+    h6 {
+      font-size: 1rem;
+      line-height: 21px;
+      /* ~16px */
+    }
+
+    span {
+      font-size: 0.875rem;
+      line-height: 20px;
+      max-width: 829px;
+      margin-bottom: 8px;
+    }
+
+    p {
+      font-size: 13px;
+      line-height: 18px;
+      color: #646464;
+      font-family: 'pangramregular';
+      letter-spacing: 0.01em;
+      margin-left: 0px;
+      text-align: left;
+      border: none;
+    }
+
+    strong {
+      font-size: 0.9375rem;
+      font-family: 'pangrammedium';
+      font-weight: normal;
+      color: #333333;
+      line-height: 20px;
+    }
+
+    .text-read-more {
+      margin-top: 10px;
+    }
+  }
+}

@@ -1,0 +1,70 @@
+.cust-reviews-section {
+  margin-top: 30px;
+
+  .flexSection {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+
+    .leftReviews {
+      width: 28%;
+      height: 100%;
+      top: 80px;
+      padding-right: 1%;
+      position: sticky;
+      border-right: 1px solid #e5e5e5;
+    }
+
+    .rightReviews {
+      width: 70%;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .view-all-reviews {
+    display: block !important;
+  }
+
+  .cust-reviews-section {
+    background: #fff;
+    margin: 10px auto;
+    padding: 20px 2px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: relative;
+
+    .readall-btn {
+      display: none;
+    }
+
+    .heading-product {
+      padding: 0 0 30px;
+
+      p {
+        font-size: 15px;
+        line-height: 20px;
+        margin-bottom: 0px;
+      }
+    }
+
+    .flexSection {
+      display: block;
+
+      .leftReviews {
+        width: 100%;
+        display: flex;
+        border-right: 0px;
+        padding-right: 0px;
+        justify-content: space-between;
+        align-items: center;
+        padding-bottom: 15px;
+        position: relative;
+        top: 0px;
+      }
+
+      .rightReviews {
+        width: 100%;
+      }
+    }
+  }
+}

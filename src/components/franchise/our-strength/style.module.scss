@@ -1,0 +1,417 @@
+.strength-section {
+  padding: 50px 0;
+  position: relative;
+  z-index: 0;
+
+  .heading {
+    max-width: 750px;
+    margin: auto;
+    h2 {
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 24px;
+      letter-spacing: 0.3px;
+      color: #333333;
+      margin: 0 0 10px 0;
+      text-align: center;
+      font-family: 'pangrammedium';
+    }
+
+    p {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+      letter-spacing: 0.5px;
+      color: #646464;
+      text-align: center;
+      font-family: 'pangramregular';
+      span {
+        display: inline-block;
+        color: #333333;
+        font-family: 'pangrammedium';
+        font-weight: 500;
+        margin-right: 2px;
+      }
+    }
+  }
+
+  .services-main {
+    margin-top: 30px;
+    position: relative;
+
+    .service-card {
+      overflow: hidden;
+      width: 100%;
+
+      img {
+        display: block;
+        width: 100% !important;
+        transition: all 0.3s linear;
+      }
+
+      h5 {
+        font-size: 17px;
+        line-height: 21px;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+        text-align: center;
+        color: #333333;
+        margin: 0;
+        font-family: 'pangrammedium';
+      }
+    }
+  }
+
+  .button-main {
+    margin-top: 47px;
+
+    .join-btn {
+      height: 45px;
+      width: 280px;
+      border-radius: 100px;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 20px;
+      letter-spacing: 0.5px;
+      color: #fff;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      margin: 0 auto;
+      justify-content: center;
+    }
+  }
+
+  .logisctic-main {
+    margin-top: 60px;
+  }
+
+  .logistic-common {
+    .logisctic-content {
+      padding-right: 50px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      height: 100%;
+      h3 {
+        font-size: 22px;
+        line-height: 32px;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+        margin: 0 0 20px 0;
+        color: #333333;
+        font-family: 'pangrammedium';
+      }
+      p {
+        font-size: 14px;
+        line-height: 20px;
+        font-weight: 400;
+        letter-spacing: 0.5px;
+        margin: 0 0 27px 0;
+        color: #646464;
+        font-family: 'pangramregular';
+      }
+      h6 {
+        font-size: 16px;
+        line-height: 20px;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+        margin: 0 0 27px 0;
+        color: #333333;
+        font-family: 'pangrammedium';
+      }
+
+      .strength {
+        font-size: 16px;
+        line-height: 20px;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+        margin: 0 0 27px 0;
+        color: #333333;
+        font-family: 'pangrammedium';
+      }
+    }
+    .logisctic-card {
+      .logisctic-flex {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        .logisctic-item {
+          width: calc(33.33% - 15px);
+
+          img {
+            height: 190px;
+            border-radius: 3px;
+            width: 100%;
+            object-fit: cover;
+            display: block;
+          }
+        }
+      }
+      .warehousing-flex {
+        gap: 15px;
+      }
+    }
+  }
+
+  .strength-main {
+    margin-top: 28px;
+    .logisctic-card {
+      .logisctic-flex {
+        .logisctic-item {
+          width: calc(25% - 15px);
+          .img-main {
+            img {
+              object-fit: cover;
+              height: 271px;
+              border-radius: 3px;
+              width: 100%;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .Register-main {
+    display: none;
+    margin-top: 20px;
+    text-align: center;
+
+    .join-btn {
+      height: 45px;
+      border-radius: 100px;
+      font-size: 16px;
+      max-width: 180px;
+      display: inline-block;
+      font-weight: 500;
+      line-height: 20px;
+      letter-spacing: 0.5px;
+      color: #fff;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      margin: 0 auto;
+      justify-content: center;
+    }
+    p {
+      font-size: 13px;
+      line-height: 20px;
+      padding: 10px 0;
+      color: #333333;
+      font-family: 'pangramregular';
+    }
+    span {
+      display: block;
+      font-size: 13px;
+      line-height: 20px;
+      color: #333333;
+    }
+    .mail {
+      font-size: 13px;
+      line-height: 20px;
+      color: #e27a34;
+    }
+  }
+}
+
+.button-main {
+  margin-top: 47px;
+  display: flex;
+  &.register-main {
+    display: none;
+  }
+  .join-btn {
+    height: 52px;
+    min-width: 281px;
+    border-radius: 100px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0.5px;
+    color: #fff;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-align: center;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'pangramregular';
+    background-color: #e27a34;
+    border-color: #e27a34;
+    &:hover {
+      background-color: #e27a34;
+      border-color: #e27a34;
+    }
+  }
+}
+
+// Responsive ==============================================
+@media (max-width: 991px) {
+  .button-main {
+    display: none !important;
+  }
+  .Register-main {
+    display: block !important;
+    margin: 20px auto 0 auto;
+    width: 50%;
+  }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+  .strength-section {
+    .logistic-common {
+      .logisctic-card {
+        .logisctic-flex {
+          .logisctic-item {
+            width: calc(50% - 15px);
+          }
+        }
+      }
+    }
+  }
+}
+@media (max-width: 767px) {
+  .strength-section {
+    padding: 20px 10px;
+    background-color: #f5f5f5;
+    overflow: hidden;
+
+    .heading {
+      h2 {
+        font-size: 22px;
+        line-height: 30px;
+        margin-bottom: 5px;
+      }
+
+      p {
+        font-size: 13px;
+        line-height: 20px;
+      }
+    }
+    .strength-main {
+      margin-top: 15px;
+    }
+
+    .services-main {
+      margin-top: 15px;
+
+      .service-card {
+        h5 {
+          font-size: 13px;
+          line-height: 18px;
+          font-weight: 400;
+        }
+      }
+    }
+
+    .logistic-common {
+      .logisctic-content {
+        padding-right: 0px;
+        h3 {
+          font-size: 20px;
+          line-height: 20px;
+          margin-bottom: 10px;
+        }
+        p {
+          font-size: 13px;
+          line-height: 20px;
+          margin-bottom: 10px;
+        }
+        h6 {
+          font-size: 13px;
+          line-height: 20px;
+          margin-bottom: 2px;
+        }
+
+        .strength {
+          font-size: 13px;
+          line-height: 20px;
+          margin-bottom: 2px;
+        }
+      }
+      .logisctic-card {
+        .logisctic-flex {
+          display: flex;
+          flex-wrap: nowrap;
+          overflow-x: auto;
+          gap: 8px;
+          margin-right: -10px;
+          &::-webkit-scrollbar {
+            width: 5px;
+            display: none;
+          }
+
+          &::-webkit-scrollbar-thumb {
+            background-color: transparent;
+            border-radius: 6px;
+            display: none;
+          }
+
+          &::-webkit-scrollbar-track {
+            background-color: transparent;
+            display: none;
+          }
+          .logisctic-item {
+            width: calc(50% - 15px);
+            flex-shrink: 0;
+
+            .img-main {
+              img {
+                height: 236px;
+              }
+            }
+          }
+        }
+      }
+    }
+    .logisctic-main {
+      margin-top: 15px;
+    }
+
+    .Register-main {
+      display: block;
+      .mail {
+        color: #e27a34;
+      }
+      .join-btn {
+        background-color: #e27a34;
+        border-color: #e27a34;
+        &:hover {
+          background-color: #e27a34;
+          color: #e27a34;
+        }
+      }
+    }
+  }
+  .button-main {
+    display: none !important;
+  }
+  .button-main.register-main {
+    display: block !important;
+    margin: 20px auto;
+    width: 50%;
+  }
+}
+
+@media (max-width: 575px) {
+  .strength-section {
+    .logistic-common {
+      .logisctic-card {
+        .logisctic-flex {
+          .logisctic-item {
+            width: calc(60% - 15px);
+            .img-main {
+              img {
+                height: 171px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

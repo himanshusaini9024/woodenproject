@@ -1,0 +1,287 @@
+.textExpandWrapper {
+  position: relative;
+  font-family: pangramregular;
+  line-height: 21px;
+  color: #515151;
+  // width: 61%;
+  // margin: 0 auto;
+}
+
+.textContainerCategory {
+  width: 80%;
+  //height: 40px !important;
+  text-align: center !important;
+  white-space: normal !important;
+
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    text-align: center !important;
+  }
+
+  &.expanded {
+    height: auto !important;
+  }
+
+  .read-more-btn {
+    top: 3px;
+    right: 100px;
+  }
+}
+
+.textContainer {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  height: 22px;
+  margin: 5px auto 0;
+  letter-spacing: 0.01em;
+
+  &.font-style {
+    font-size: 0.875rem;
+    line-height: 22px;
+    letter-spacing: 0.02em;
+    color: #646464;
+    font-family: 'pangramregular';
+  }
+
+  h2 {
+    font-size: 14px;
+    line-height: 20px;
+    font-family: 'pangrammedium';
+    margin: 0 0 5px;
+    letter-spacing: 0.01em;
+  }
+
+  table {
+    tbody {
+      tr {
+        &:first-child {
+          td {
+            text-align: left;
+            width: 50%;
+          }
+        }
+      }
+
+      td,
+      th {
+        font-size: 14px;
+        color: #333;
+        line-height: 23px;
+        font-family: 'pangramregular';
+        border: 1px solid #e7e7e7;
+        padding: 3px 10px;
+        text-align: center !important;
+
+        &:nth-child(even) {
+          text-align: center;
+        }
+
+        a {
+          color: #e27a34;
+        }
+      }
+    }
+  }
+
+  a {
+    color: #e37a24;
+  }
+
+  p {
+    text-align: center !important;
+    margin-bottom: 5px;
+  }
+}
+
+.textContainer.expanded {
+  // -webkit-line-clamp: unset;
+  white-space: normal;
+  height: auto;
+
+  p {
+    width: auto !important;
+  }
+}
+
+.read-more-btn {
+  color: #e27a34;
+  z-index: 1;
+  padding: 0;
+  position: absolute;
+  max-width: none;
+  overflow: inherit;
+  height: auto;
+  right: 0px;
+  top: 3px;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 14px;
+  // padding: 4px;
+  font-family: 'pangramregular';
+  background-color: #fff;
+}
+
+// .read-less {
+//   position: relative;
+//   right: -2px;
+//   top: 0px;
+// }
+
+.read-more.has-symbols:after {
+  content: '+';
+  font-size: 30px;
+  line-height: 8px;
+  padding: 2px;
+}
+
+// .read-less.has-symbols {
+//   position: unset !important;
+// }
+
+.read-less.has-symbols:after {
+  content: '-';
+  font-size: 30px;
+  padding: 2px;
+  margin: 0 auto;
+  position: unset !important;
+}
+
+.textContainer p {
+  max-width: unset;
+}
+
+@media (max-width: 767px) {
+  .textExpandWrapper {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .textContainer {
+    line-height: 19px;
+    font-size: 13px;
+    margin-top: 0;
+    margin-left: 0px;
+
+    p {
+      margin: 0;
+
+      strong {
+        font-size: 13px;
+      }
+    }
+  }
+
+  .textContainerCategory {
+    width: 95% !important;
+    height: 20px !important;
+
+    .read-more-btn {
+      right: 0;
+      // padding: 0 5px;
+      display: block;
+    }
+
+    h2 {
+      text-align: left !important;
+    }
+
+    p {
+      text-align: left !important;
+    }
+
+    table {
+      tbody {
+        th,
+        td {
+          text-align: left !important;
+        }
+      }
+    }
+  }
+
+  .textExpandWrapper {
+    margin-bottom: 0;
+  }
+
+  .read-more.has-symbols:after {
+    line-height: 12px;
+    font-size: 28px;
+  }
+
+  .textContainer {
+    h2 {
+      color: #515151;
+      font-family: 'pangramregular';
+      font-size: 14px;
+    }
+
+    table {
+      tbody {
+        td {
+          font-family: 'pangramregular';
+
+          &:first-child {
+            width: 80% !important;
+          }
+
+          &:last-child {
+            width: 20% !important;
+            color: #515151;
+          }
+        }
+      }
+    }
+  }
+
+  .textContainer.expanded {
+    // -webkit-line-clamp: unset;
+    white-space: normal;
+    height: auto;
+
+    h2 {
+      font-size: 14px;
+      margin: 10px 0px;
+    }
+
+    p {
+      width: auto !important;
+    }
+
+    @media screen and (max-width: 768px) {
+      h2 {
+        margin-top: 0px;
+      }
+    }
+  }
+
+  .supply-read-more {
+    height: 63px;
+    -webkit-line-clamp: 3;
+    white-space: normal;
+
+    .read-more-btn {
+      margin-top: 0px;
+      top: auto;
+      bottom: 4px;
+    }
+
+    // .read-less {
+    //   bottom: 1px;
+    // }
+  }
+
+  .read-more-btn {
+    top: 4px;
+    font-size: 13px;
+  }
+}
+
+.mx-650 {
+  width: 650px;
+  margin: 0 auto;
+  position: relative;
+}

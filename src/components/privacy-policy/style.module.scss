@@ -1,0 +1,54 @@
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+
+    .content {
+        padding: 10px;
+        border: 1px solid #eee;
+        text-align: left;
+        margin: 30px 0 0;
+
+        h1 {
+            font-size: 30px;
+            font-weight: 300;
+        }
+
+        h1,
+        h2 {
+            margin: 25px 0;
+            font-family: robotomedium;
+            color: #464545;
+            text-transform: uppercase;
+            text-align: center;
+        }
+
+        p {
+            font-size: 14px;
+            color: #000;
+            font-weight: 300;
+            margin: 10px 0;
+        }
+
+        ol li,
+        p {
+            line-height: 25px;
+        }
+
+        h3 {
+            font-size: 18px;
+            color: #bb5d1d;
+        }
+
+        h3,
+        h4 {
+            margin: 15px 0;
+            font-weight: 400;
+        }
+
+         ol {
+            margin: 0 0 0 20px;
+            padding: 0;
+        }
+    }
+
+}
